@@ -7,7 +7,7 @@ from zoneinfo import ZoneInfo
 import httpx
 import pytest
 
-from backend.collectors import collect, extract_page, load_sources, normalize_url, parse_date, titles_match
+from backend.collectors import collect, extract_page, feed_candidates, load_sources, normalize_url, parse_date, titles_match
 from backend.models import Source
 
 NOW = datetime(2026, 12, 2, 0, 17, tzinfo=UTC)
@@ -76,6 +76,12 @@ def test_parse_dates_and_structured_article_metadata():
     assert not titles_match(TITLE, TITLE.replace('3.1', '3.2'))
 
 
+def test_event_date_is_included_only_when_explicit_and_relevant():
+    event = '<script type="application/ld+json">{"@type":"Event","name":"Example Lab Releases Orion 3.1","startDate":"2026-11-25T08:00:00-05:00"}</script>'
+    assert extract_page(page(extra_head=event), ZoneInfo('UTC')).event_at == datetime(2026, 11, 25, 13, tzinfo=UTC)
+    assert extract_page(page(extra_head=event.replace('Orion 3.1', 'Orion 4.5')), ZoneInfo('UTC')).event_at is None
+
+
 def test_collects_gzip_feed_and_validates_original_html():
     requests = []
 
@@ -119,6 +125,15 @@ def test_old_rss_entry_skips_fetch_and_explicit_recovery_window_can_include_it()
     assert len(articles) == 1
 
 
+def test_atom_update_timestamp_is_not_a_publication_timestamp():
+    atom = f'''<feed xmlns="http://www.w3.org/2005/Atom"><title>Example Lab</title><entry>
+      <title>{TITLE}</title><link href="https://news.example.com/story"/>
+      <updated>2026-12-01T22:17:00Z</updated></entry></feed>'''
+    [candidate] = feed_candidates(atom.encode(), 'https://news.example.com/feed', ZoneInfo('UTC'))
+    assert candidate.published_at is None
+    assert candidate.updated_at == NOW - timedelta(hours=2)
+
+
 def test_html_listing_combines_dates_and_titles_from_repeated_links():
     listing = f'''<a href="/story">December 2, 2026</a><a href="/story"><h2>{TITLE}</h2></a>'''
 
@@ -132,7 +147,7 @@ def test_html_listing_combines_dates_and_titles_from_repeated_links():
     assert articles[0].published_at == datetime(2026, 12, 2, tzinfo=UTC)
 
 
-@pytest.mark.parametrize('mode', ['headline mismatch', 'paywall', 'robots', 'external redirect', 'network'])
+@pytest.mark.parametrize('mode', ['headline mismatch', 'paywall', 'visible subscription restriction', 'robots', 'external redirect', 'network'])
 def test_drops_restricted_unrelated_or_unavailable_pages(mode):
     def handler(request):
         assert request.url.host == 'news.example.com'
@@ -148,6 +163,10 @@ def test_drops_restricted_unrelated_or_unavailable_pages(mode):
             return httpx.Response(302, headers={'Location': 'https://outside.example.com/elsewhere'})
         if mode == 'network':
             raise httpx.ReadTimeout('unreachable', request=request)
+        if mode == 'visible subscription restriction':
+            return httpx.Response(200, headers={'Content-Type': 'text/html'}, text=page().replace(
+                '</article>', '<p>Available only for MIT Technology Review subscribers.</p></article>',
+            ))
         body = page(title='Company X Changes Products') if mode == 'headline mismatch' else page(extra_head='''
           <script type="application/ld+json">{"headline":"Example Lab Releases Orion 3.1","isAccessibleForFree":false}</script>''')
         return httpx.Response(200, headers={'Content-Type': 'text/html'}, text=body)

@@ -41,6 +41,14 @@ def test_source_tiers_and_invalid_material():
     assert verify_article(article(url='https://example.com.attacker.invalid/news'), source()) is None
 
 
+def test_skips_subscriber_teaser_and_selects_document_evidence():
+    assert verify_article(article(body='Available only for MIT Technology Review subscribers. ' + article().body),
+                          source(tier='A')) is None
+    prefix = 'Please read through and acknowledge the Terms & Conditions before downloading.\n'
+    news = verify_article(article(body=prefix + article().body), source())
+    assert news.evidence[0].excerpt.startswith('Acme has announced')
+
+
 def test_preprint_and_launch_qualification():
     preprint = verify_article(article(article_kind='preprint'), source())
     assert preprint.status == 'preliminary'

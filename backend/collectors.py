@@ -12,6 +12,7 @@ from email.utils import parsedate_to_datetime
 from hashlib import sha256
 from ipaddress import ip_address
 from pathlib import Path
+from html import unescape
 from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 from urllib.robotparser import RobotFileParser
 from zoneinfo import ZoneInfo
@@ -27,6 +28,7 @@ LOGGER = logging.getLogger(__name__)
 USER_AGENT = 'AIGlobalDaily/1.0'
 MAX_RESPONSE_BYTES = 4 * 1024 * 1024
 MAX_ARTICLE_ATTEMPTS = 14
+SOURCE_TIMEOUT_SECONDS = 90
 MAX_UPDATE_AGE = timedelta(days=14)
 AI_TERMS = re.compile(
     r'\b(?:ai|llms?|genai|gpt[\w-]*|chatgpt|gemini|claude|copilot|codex|grok|qwen|deepseek|'
@@ -38,6 +40,13 @@ AI_TERMS = re.compile(
 )
 TRACKING_PARAMS = {'fbclid', 'gclid', 'dclid', 'igshid', 'msclkid', 'msockid', 'mc_cid', 'mc_eid'}
 REDIRECTS = {301, 302, 303, 307, 308}
+PAYWALL_TEXT = re.compile(
+    r'\b(?:available\s+only\s+(?:for|to)\s+[^.\n]{0,65}\bsubscribers?\b|'
+    r'(?:this\s+(?:article|story|content)\s+is\s+)?for\s+subscribers?\s+only|'
+    r'(?:subscribe|sign\s+in)\s+to\s+(?:continue\s+reading|read\s+(?:the\s+)?full\s+article)|'
+    r'you(?:.ve|\s+have)\s+reached\s+(?:your\s+)?(?:free\s+)?article\s+limit)\b|'
+    r'仅限.{0,12}(?:付费|订阅|会员).{0,8}(?:阅读|浏览)', re.IGNORECASE,
+)
 
 
 class CollectionError(Exception):
@@ -51,6 +60,7 @@ class Candidate:
     published_at: datetime | None = None
     updated_at: datetime | None = None
     summary: str = ''
+    public_listing_date: bool = False
 
 
 @dataclass(frozen=True)
@@ -60,6 +70,7 @@ class ExtractedPage:
     published_at: datetime | None
     updated_at: datetime | None
     restricted: bool
+    event_at: datetime | None = None
 
 
 def normalize_url(url: str) -> str:
@@ -206,6 +217,13 @@ def extract_page(html: str, timezone: ZoneInfo, expected: str = '') -> Extracted
     )), {})
     labels = [x for x in (heading, metadata_title, data.get('headline'), text_at(soup, 'title')) if x]
     title = next((label for label in labels if titles_match(expected, label)), labels[0] if labels else '')
+    event_at = next((instant for item in structured_items(soup)
+        if item.get('@type') in ('Event', 'https://schema.org/Event')
+        and isinstance(item.get('name'), str)
+        and (titles_match(item['name'], title) or titles_match(title, item['name']))
+        and str(item.get('eventStatus', '')).rsplit('/', 1)[-1] not in {'EventCancelled', 'EventPostponed', 'EventRescheduled'}
+        if (instant := parse_date(item.get('startDate'), timezone)) is not None
+    ), None)
 
     content = next((node for selector in (
         'blockquote.abstract', '[itemprop="articleBody"]', '.release-main-section', 'article', 'main', '#content',
@@ -243,7 +261,9 @@ def extract_page(html: str, timezone: ZoneInfo, expected: str = '') -> Extracted
     if not body:
         body = clean_text(content.get_text(' ', strip=True))
     body = re.sub(r'^Abstract:\s*', '', body)
-    return ExtractedPage(title, body[:16000], published, updated, restricted)
+    if PAYWALL_TEXT.search(body) or PAYWALL_TEXT.search(clean_text(content.get_text(' ', strip=True))[:6000]):
+        return ExtractedPage(title, '', published, updated, True)
+    return ExtractedPage(title, body[:16000], published, updated, restricted, event_at)
 
 
 class PublicFetcher:
@@ -321,7 +341,7 @@ class PublicFetcher:
             origin = f'{parts.scheme}://{parts.netloc}'
             if origin not in self.robots:
                 self.robots[origin] = asyncio.create_task(self.robots_for(origin))
-            robots = await self.robots[origin]
+            robots = await asyncio.shield(self.robots[origin])
             if not robots.can_fetch(USER_AGENT, url):
                 raise CollectionError('path disallowed by robots.txt')
             host = parts.hostname or ''
@@ -340,13 +360,29 @@ def feed_candidates(data: bytes, url: str, timezone: ZoneInfo) -> list[Candidate
     feed = feedparser.parse(data)
     if not feed.version or (feed.bozo and not feed.entries):
         raise CollectionError('response is not valid RSS or Atom')
-    return [Candidate(
-        urljoin(url, entry.get('link', '')),
-        clean_text(BeautifulSoup(entry.get('title', ''), 'html.parser').get_text(' ', strip=True)),
-        parse_date(entry.get('published') or entry.get('created'), timezone),
-        parse_date(entry.get('updated'), timezone),
-        clean_text(BeautifulSoup(entry.get('summary', '')[:8000], 'html.parser').get_text(' ', strip=True)),
-    ) for entry in feed.entries[:300] if entry.get('link') and entry.get('title')]
+    candidates = []
+    for entry in feed.entries[:300]:
+        link, title = entry.get('link'), entry.get('title')
+        if not link or not title:
+            continue
+        summary = entry.get('summary', '')[:8000]
+        arxiv_announcement = dict.get(entry, 'arxiv_announce_type')
+        if arxiv_announcement and arxiv_announcement != 'new':
+            continue
+        # FeedParser's compatibility aliases can substitute published for updated
+        # and vice versa. Read the explicit fields to keep the two dates distinct.
+        candidates.append(Candidate(
+            urljoin(url, link), feed_text(title),
+            parse_date(dict.get(entry, 'published') or dict.get(entry, 'created'), timezone),
+            parse_date(dict.get(entry, 'updated'), timezone), feed_text(summary), arxiv_announcement == 'new',
+        ))
+    return candidates
+
+
+def feed_text(value: str) -> str:
+    return clean_text(
+        BeautifulSoup(value, 'html.parser').get_text(' ', strip=True) if '<' in value else unescape(value)
+    )
 
 
 def html_candidates(html: str, url: str, source: Source, timezone: ZoneInfo) -> list[Candidate]:
@@ -424,7 +460,11 @@ async def fetch_article(
         raise CollectionError('article body or headline could not be extracted')
 
     published = page.published_at or candidate.published_at
-    if page.published_at and candidate.published_at:
+    if candidate.public_listing_date and candidate.published_at:
+        # arXiv's first announcement is the public posting; the abstract's
+        # dateline records the prior submission and is not a publication date.
+        published = candidate.published_at
+    elif page.published_at and candidate.published_at:
         site_date = page.published_at.astimezone(timezone)
         feed_date = candidate.published_at.astimezone(timezone)
         if not any((site_date.hour, site_date.minute, site_date.second)) and site_date.date() == feed_date.date():
@@ -444,6 +484,7 @@ async def fetch_article(
         article_id='art_' + sha256(url.encode('utf-8')).hexdigest()[:24], source_id=source.source_id,
         title=page.title, published_at=published, updated_at=updated, url=url, fetched_at=now,
         body=page.body, extraction_status='full', article_kind=source.article_kind,
+        event_at=page.event_at if page.event_at and page.event_at <= now else None,
     )
 
 
@@ -454,8 +495,10 @@ async def collect_source(
     if not source.enabled:
         return [], SourceStatus(**status_fields, status='disabled', detail=source.note)
     timezone = ZoneInfo(source.timezone)
+    deadline = asyncio.get_running_loop().time() + SOURCE_TIMEOUT_SECONDS
     try:
-        url, response = await fetcher.get(source.url, source)
+        async with asyncio.timeout_at(deadline):
+            url, response = await fetcher.get(source.url, source)
         if source.kind == 'html':
             entries = html_candidates(response.text, url, source, timezone)
         elif source.kind == 'json':
@@ -464,6 +507,8 @@ async def collect_source(
             entries = feed_candidates(response.content, url, timezone)
     except CollectionError as exc:
         return [], SourceStatus(**status_fields, status='unavailable', detail=str(exc))
+    except TimeoutError:
+        return [], SourceStatus(**status_fields, status='unavailable', detail='source time limit reached')
 
     seen = set()
     selected = []
@@ -481,14 +526,18 @@ async def collect_source(
         if source.ai_filter and source.kind != 'html' and not AI_TERMS.search(f'{entry.title} {entry.summary[:1800]}'):
             continue
         selected.append(entry)
-        if len(selected) >= MAX_ARTICLE_ATTEMPTS:
+        if len(selected) >= (5 if source.article_kind == 'preprint' else MAX_ARTICLE_ATTEMPTS):
             break
 
     articles = []
     failures = {}
     for entry in selected:
         try:
-            article = await fetch_article(entry, source, fetcher, timezone, since, now)
+            async with asyncio.timeout_at(deadline):
+                article = await fetch_article(entry, source, fetcher, timezone, since, now)
+        except TimeoutError:
+            failures['source time limit reached'] = 1
+            break
         except CollectionError as exc:
             reason = str(exc)
             failures[reason] = failures.get(reason, 0) + 1

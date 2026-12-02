@@ -33,6 +33,7 @@ const timeFormatter = new Intl.DateTimeFormat('zh-CN', {
   hour: '2-digit', minute: '2-digit', hourCycle: 'h23',
 });
 const digestRequests = new Map();
+const liveAnalyses = new Map();
 let site;
 let returnFocus;
 let routeSequence = 0;
@@ -580,6 +581,11 @@ function detailFacts(title, facts, evidenceById) {
 }
 
 function openArticle(article) {
+  const existing = liveAnalyses.get(article.event_id);
+  if (!article.analysis && existing) {
+    const available = new Set(article.evidence.map((entry) => entry.evidence_id));
+    if (existing.evidence_ids.every((id) => available.has(id))) article = { ...article, analysis: existing };
+  }
   returnFocus = document.activeElement;
   const caption = element('div', 'article-labels');
   caption.append(badge(article.status), element('span', 'meta', categories[articleCategory(article)] || 'AI 资讯'));
@@ -717,6 +723,15 @@ async function loadSite() {
       archive: Array.isArray(result.archive) ? [...result.archive].sort((a, b) => b.date.localeCompare(a.date)) : [],
       usage: Array.isArray(result.usage) ? result.usage : [],
     };
+    const latest = site.latest_digest || site.archive[0]?.path;
+    liveAnalyses.clear();
+    if (latest) {
+      digestAt(latest).then((digest) => {
+        for (const article of digest.articles ?? []) {
+          if (article.analysis?.evidence_ids?.length) liveAnalyses.set(article.event_id, article.analysis);
+        }
+      }).catch(() => {});
+    }
     route();
   } catch {
     const failure = empty('资讯暂时无法读取', '网页仍可访问。请稍后重试。');

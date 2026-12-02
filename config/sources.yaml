@@ -264,13 +264,13 @@ sources:
     kind: html
     category: coding
     tier: S
-    url: https://claude.com/product/claude-code
+    url: https://www.anthropic.com/news
     publisher: anthropic
-    domains: [claude.com, www.anthropic.com]
-    selector: 'a[href*="/blog/"], a[href*="/news/"]'
-    path_pattern: '^/(?:blog|news)/[^/]+/?$'
+    domains: [www.anthropic.com]
+    selector: 'a[href*="claude-code"]'
+    path_pattern: '^/(?:features|news)/[^/]*claude-code[^/]*/?$'
     timezone: America/Los_Angeles
-    note: GitHub 版本 Atom 入口有 robots.txt 限制，使用 Claude Code 官方产品页链接的公告。
+    note: GitHub 版本 Atom 入口有 robots.txt 限制；产品站文章出现区域限制时，使用 Anthropic 官方新闻中 Claude Code 相关原文。
     updated_at: 2026-12-02
 
   - source_id: cursor
