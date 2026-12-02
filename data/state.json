@@ -1,0 +1,1043 @@
+{
+  "updated_at": "2026-12-02T15:39:28.593929Z",
+  "collected_at": "2026-12-02T15:39:28.593929Z",
+  "articles": [
+    {
+      "event_id": "evt_912da8083d9137676420",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6503645054147925b200",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_7d4139058d1a8eb8366d"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7d4139058d1a8eb8366d",
+          "article_id": "art_2aeb103a05f0a20720ee6f02",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T13:10:00Z",
+          "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "After repeatedly dismissing claims that Nvidia's chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2c8a7a899847d897d46f",
+      "title": "SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-02T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f1746608993adb1cb691",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_56c05f6864d19b5c5db2"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_56c05f6864d19b5c5db2",
+          "article_id": "art_a2bbf5c33bb348e531849273",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00005",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Daily rainfall analyses for Bangladesh must reconcile coarse gauge analyses, satellite retrievals and two uneven national gauge networks."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_955ffeac7562c82e0256",
+      "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-02T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c276b6a454d86c9267cc",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_96e0811220855960f576"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_6cf77c82ae7c4cc2a739",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_e46b2ff92a8140741295"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_96e0811220855960f576",
+          "article_id": "art_c921e88872496aa27d22bd3d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00018",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata alone."
+        },
+        {
+          "evidence_id": "ev_e46b2ff92a8140741295",
+          "article_id": "art_c921e88872496aa27d22bd3d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00018",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We then test contrastive activation steering, which improves selection accuracy by only 1.6 points on average."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9f5495d0a10a4feb6099",
+      "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-02T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9dbd599447f7d75ecb50",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_fad1546250c5052794dd"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_fad1546250c5052794dd",
+          "article_id": "art_b8dbb578a9698d435b5b41fd",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00012",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b338c4494e3f58efdcb8",
+      "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-02T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_52c06e9fae274fdef1ff",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_33751df3309a117699a3"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_61f161859a794f0c7238",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_762acd1995060732bc72"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_33751df3309a117699a3",
+          "article_id": "art_749e64eba150975d700954e4",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00003",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Sparse autoencoders (SAEs) have produced important insights in language model interpretability, but their utility on transformers trained on scientific data remains underexplored."
+        },
+        {
+          "evidence_id": "ev_762acd1995060732bc72",
+          "article_id": "art_749e64eba150975d700954e4",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00003",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We find a depth-stratified context representation: context-specific features grow 3.8-fold from early to late layer (57 $\\to$ 215 Bonferroni-significant), mirroring the late-layer concentration of high-level features in language model SAEs."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_cd8757e838faeece393e",
+      "title": "Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-02T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dbaa27ba0f4c8f8808b4",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_2d14177e3d7bafe69b38"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2d14177e3d7bafe69b38",
+          "article_id": "art_71dfc15c0fd4a228f84232ef",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00011",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Multi-agent reinforcement learning (MARL) with centralised training and decentralised execution (CTDE) can synthesise decentralised policies feasible for on-board execution."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4861fb5794c5625041c8",
+      "title": "Children, AI, and chatbots",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T22:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a6d7657ecc0ce987ae74",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_dbb3ba47cdc1ec5140fa"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_dbb3ba47cdc1ec5140fa",
+          "article_id": "art_613560cffec55174fc37e7a9",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T22:00:00Z",
+          "title": "Children, AI, and chatbots",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Medina drew a sharp contrast between recent “smart” children’s devices like Furbies and Tamagotchis, and toys being produced with AI-enabled features."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ad11f0d2c774b0707997",
+      "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
+      "category": "chips",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T21:38:59.309000Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4a9146e6f26d4a3962d1",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_2aa592415571d313f075"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2aa592415571d313f075",
+          "article_id": "art_6167e1e3e10fd28be1e80ad8",
+          "source_id": "amd",
+          "url": "https://newsroom.amd.com/news/amd-appoints-jeff-wittich-lead-data-center-gpu-business/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T21:38:59.309000Z",
+          "title": "AMD Appoints Jeff Wittich to Lead Data Center GPU Business",
+          "source_name": "AMD Newsroom",
+          "tier": "S",
+          "publisher": "amd",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Wittich will lead the AMD data center GPU product and solutions business, working closely with engineering teams, customers and ecosystem partners to drive roadmap execution and accelerate adoption of AMD Instinct™ solutions."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fa567685c7670bcad2bc",
+      "title": "A new form of memory helps robots learn complex skills",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T21:35:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_54431c75d94f7aa50e7b",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_09a64098476466958e12"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_7d0356d620b8ffa5d6ef",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4dae2ae57195bf659c8e"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_09a64098476466958e12",
+          "article_id": "art_1fa1935d31dccbd04f3fad30",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T21:35:00Z",
+          "title": "A new form of memory helps robots learn complex skills",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Recent approaches use AI agents, which are semi-autonomous programs based on VLMs, that, in this case, decide when robots should interpret specific details from a long history of camera frames."
+        },
+        {
+          "evidence_id": "ev_4dae2ae57195bf659c8e",
+          "article_id": "art_1fa1935d31dccbd04f3fad30",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T21:35:00Z",
+          "title": "A new form of memory helps robots learn complex skills",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Their experiments show the performance upgrade Workspace Models give robots."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3f37113e6cfced3f9788",
+      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+      "category": "chips",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T20:34:30.535000Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a7260123c34e78e351e3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_68503907d28e771be288"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_68503907d28e771be288",
+          "article_id": "art_ed74aa9af53273c5b1b0885a",
+          "source_id": "amd",
+          "url": "https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T20:34:30.535000Z",
+          "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+          "source_name": "AMD Newsroom",
+          "tier": "S",
+          "publisher": "amd",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "AMD and HPE expand their rack-scale collaboration, with HPE becoming the latest OEM to ship the AMD Helios™ rackscale solution to scale AI training and inference."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b60c0c3f1e00fa44af14",
+      "title": "Forget the hyperbole. Here’s what Anthropic’s encryption paper really means.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T19:17:08Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T23:28:38Z",
+      "facts": [
+        {
+          "fact_id": "fact_c7553b8a811d613109ec",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1022dab87f9539d6ebb6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1022dab87f9539d6ebb6",
+          "article_id": "art_47caaf12ea237bb7acd17487",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T19:17:08Z",
+          "title": "Forget the hyperbole. Here’s what Anthropic’s encryption paper really means.",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant “ It’s the End of the World as We Know It .” Now that the paper has been published, another song comes to mind: “ Is That…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4a3a8636c585bd6d3c90",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T17:45:45.124606Z",
+      "facts": [
+        {
+          "fact_id": "fact_a59251644af5ca4b5ee9",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_a166efd3be0d86ff3835"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a166efd3be0d86ff3835",
+          "article_id": "art_055d22012f22f68eac1fb1d4",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T17:00:00Z",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7c1e7ca49cfd7e4b3a6a",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T20:50:51.044370Z",
+      "facts": [
+        {
+          "fact_id": "fact_6795599af36f489aa782",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_4a4252be9317ecf2a94b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_0bd568e1da58d296cccc",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_19ecfdfeea21e7c89ddf"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4a4252be9317ecf2a94b",
+          "article_id": "art_8865f1872d6a4d13141ec0cb",
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T17:00:00Z",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "With the latest models and customizations in Antigravity, dataset curation with Gemini is more accurate, scalable and trustworthy than ever before."
+        },
+        {
+          "evidence_id": "ev_19ecfdfeea21e7c89ddf",
+          "article_id": "art_8865f1872d6a4d13141ec0cb",
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T17:00:00Z",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Our two new Literature customizations are now available as part of the Scientific Literature plugin, a suite of skills and visualizers for interacting with papers and preprints."
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "openai",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "anthropic",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "deepmind",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 2,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "meta-ai",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×5",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "meta-newsroom",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "microsoft-ai",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "deepseek",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×7",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "xai",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "qwen",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "disabled",
+      "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云官方博客作为补充入口。",
+      "collected": 0,
+      "last_success_at": null
+    },
+    {
+      "source_id": "alibaba-cloud",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "degraded",
+      "detail": "article body or headline could not be extracted ×14",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "baidu-ernie",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "tencent-hunyuan",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "unavailable",
+      "detail": "robots.txt HTTP 567",
+      "collected": 0,
+      "last_success_at": null
+    },
+    {
+      "source_id": "arxiv-ai",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 5,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "hugging-face",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "nvidia-research",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "disabled",
+      "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
+      "collected": 0,
+      "last_success_at": null
+    },
+    {
+      "source_id": "google-research",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "microsoft-research",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "mit-news",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 2,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "stanford-hai",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×1",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "codex",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "claude-code",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "cursor",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "github-copilot",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "windsurf-devin",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "nvidia",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "amd",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 2,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "google-cloud-tpu",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "aws",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "azure",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "degraded",
+      "detail": "source time limit reached ×1",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "us-white-house",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "us-nist",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "european-commission",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "degraded",
+      "detail": "URL outside source allowlist ×2",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "china-cac",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×2",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "oecd-ai",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "reuters",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "disabled",
+      "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
+      "collected": 0,
+      "last_success_at": null
+    },
+    {
+      "source_id": "associated-press",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "disabled",
+      "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
+      "collected": 0,
+      "last_success_at": null
+    },
+    {
+      "source_id": "financial-times",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "disabled",
+      "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
+      "collected": 0,
+      "last_success_at": null
+    },
+    {
+      "source_id": "mit-technology-review",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "degraded",
+      "detail": "article restricted by publisher ×1",
+      "collected": 1,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    },
+    {
+      "source_id": "ars-technica",
+      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 1,
+      "last_success_at": "2026-12-02T15:39:28.593929Z"
+    }
+  ],
+  "usage": {
+    "2026-12-02": {
+      "date": "2026-12-02",
+      "requests": 1,
+      "prompt_tokens": 2762,
+      "completion_tokens": 2442,
+      "total_tokens": 5204
+    }
+  },
+  "analysis_cache": {
+    "79c26e5b8009997c89b45ac79e2b49d6082294798f8373b5a1070df125d033f8": {
+      "event_id": "evt_2c8a7a899847d897d46f",
+      "title": "SURMA-Flow：面向孟加拉国5公里日尺度降水的深度学习校正流先验",
+      "summary": "一篇预印本提出SURMA-Flow，一种结合雨量计与卫星引导的深度学习校正流降水先验，用于孟加拉国5公里日降水分析。作者指出该国日降水分析需协调粗分辨率雨量计分析、卫星反演和两个不均衡的国家雨量计网络。",
+      "background": "校正流（rectified flow）是一种生成建模方法；降水分析需融合雨量计与卫星观测。该研究为预印本，结论未经同行评审。",
+      "importance": "针对特定区域的数据融合问题，可能对区域降水分析有参考价值，但尚属初步研究。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_56c05f6864d19b5c5db2"
+      ]
+    },
+    "2a2ce30c96e21444c8f140dd8a1745a0082b4306c16f15b5dc05c21508782c3a": {
+      "event_id": "evt_3f37113e6cfced3f9788",
+      "title": "AMD与HPE扩大机架级合作，加速AI部署与企业现代化",
+      "summary": "AMD宣布与HPE扩大机架级合作，HPE成为最新一家出货AMD Helios机架级解决方案的OEM，用于扩展AI训练与推理。",
+      "background": "机架级解决方案指将计算节点以整机架形式集成交付；OEM为原始设备制造商。该信息为发布方公告，未涉及具体性能数据。",
+      "importance": "反映AMD在数据中心AI基础设施生态中的合作扩展，对关注AI硬件供应链的开发者有一定参考意义。",
+      "score": 5,
+      "category": "chips",
+      "evidence_ids": [
+        "ev_68503907d28e771be288"
+      ]
+    },
+    "0db7b9579d3f7a329c8b6f473ac2686d0781e1c057df6aa7200e6b73f266524d": {
+      "event_id": "evt_4861fb5794c5625041c8",
+      "title": "儿童、AI与聊天机器人",
+      "summary": "MIT News报道中，Medina将Furbies和Tamagotchi等近期“智能”儿童设备与具备AI功能的玩具进行了鲜明对比。",
+      "background": "报道讨论儿童与AI聊天机器人及AI玩具的互动，属于研究视角的讨论，未给出具体研究结论或数据。",
+      "importance": "涉及儿童与AI交互的社会议题，但证据仅为观点对比，信息量有限。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_dbb3ba47cdc1ec5140fa"
+      ]
+    },
+    "33d7f7efeeb965f209165dc561bfe931276ea7fb7f0974fb05f55fd1e06e536c": {
+      "event_id": "evt_4a3a8636c585bd6d3c90",
+      "title": "CellGemma：预测细胞反应以助力癌症研究",
+      "summary": "Google DeepMind发布CellGemma，称其为下一代开放基础模型，用于预测细胞对候选治疗的反应。",
+      "background": "基础模型指在大规模数据上预训练、可适配多种下游任务的模型；开放基础模型通常指权重或接口可获取。该信息为发布方公告。",
+      "importance": "面向生物医学的开放基础模型可能对癌症研究中的计算筛选有实用价值，但尚无独立验证的性能数据。",
+      "score": 6,
+      "category": "models",
+      "evidence_ids": [
+        "ev_a166efd3be0d86ff3835"
+      ]
+    },
+    "b8917e536af6df08a84736a9b49d1993118414b5dd97c62a8ef98e4391087ee5": {
+      "event_id": "evt_7c1e7ca49cfd7e4b3a6a",
+      "title": "利用Google Antigravity进行科学数据整理与引用核验",
+      "summary": "Google DeepMind表示，借助Antigravity中的最新模型与定制功能，使用Gemini进行数据集整理比以往更准确、可扩展且可信。两个新的Literature定制功能现已作为Scientific Literature插件的一部分提供，该插件包含用于与论文和预印本交互的技能与可视化工具。",
+      "background": "Antigravity为Google DeepMind相关产品环境；插件中的技能与可视化工具用于处理论文和预印本。上述为发布方公告，未提供量化对比。",
+      "importance": "面向科研数据整理与引用核验的工具化能力，对研究者和开发者有潜在实用性。",
+      "score": 6,
+      "category": "models",
+      "evidence_ids": [
+        "ev_4a4252be9317ecf2a94b",
+        "ev_19ecfdfeea21e7c89ddf"
+      ]
+    },
+    "770d5f0697ece08cff26f73b41cecc0e0a43201468f00f02144bd8d775b51906": {
+      "event_id": "evt_912da8083d9137676420",
+      "title": "The Download：Nvidia芯片走私承认与危害动物的噪声",
+      "summary": "据MIT Technology Review报道，在多次否认有关Nvidia芯片被转运至中国的说法后，Jensen Huang昨日首次承认发生了走私。",
+      "background": "该内容为媒体报告，涉及芯片出口与转运问题；报道未提供走私规模或具体细节。",
+      "importance": "涉及AI芯片供应链与出口管制的敏感议题，但当前证据仅为媒体转述，需谨慎看待。",
+      "score": 6,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_7d4139058d1a8eb8366d"
+      ]
+    },
+    "8f2fc430bed7faa38c8cb12bddc1981ecbdaa6a27b640ceabaa88ceb58521791": {
+      "event_id": "evt_955ffeac7562c82e0256",
+      "title": "从内部证据到行为承诺的具身技能选择",
+      "summary": "一篇预印本讨论Agent Skills在加载任何流程前仅暴露名称和简短描述，智能体仅凭这些元数据选择技能。作者随后测试对比激活引导，称选择准确率平均仅提升1.6个点。",
+      "background": "Agent Skills指以名称和描述元数据暴露的技能；对比激活引导是一种通过激活干预影响模型行为的方法。该研究为预印本，结果为作者报告。",
+      "importance": "对智能体技能选择机制的研究有参考价值，但提升幅度有限且属初步结果。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_96e0811220855960f576",
+        "ev_e46b2ff92a8140741295"
+      ]
+    },
+    "903e53eb364512f4f95ca429e70719ce3634671dc04bed72ed7de7254dbfdad3": {
+      "event_id": "evt_9f5495d0a10a4feb6099",
+      "title": "当道路ID无法迁移：跨城市道路集合自适应轨迹恢复",
+      "summary": "一篇预印本讨论道路级轨迹恢复，即从稀疏GPS观测重建所经过的道路段，以支持基于位置的Web服务，并关注跨城市时道路ID无法迁移的问题。",
+      "background": "道路级轨迹恢复用于从稀疏GPS数据推断实际路径；跨城市迁移面临道路标识体系不一致的挑战。该研究为预印本。",
+      "importance": "对位置服务中的轨迹恢复有潜在应用价值，但尚属初步研究。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_fad1546250c5052794dd"
+      ]
+    },
+    "6aa9f65b2f5f90c0a101bab37f4cdada5629608990ee747babf42b897277a722": {
+      "event_id": "evt_ad11f0d2c774b0707997",
+      "title": "AMD任命Jeff Wittich领导数据中心GPU业务",
+      "summary": "AMD宣布Jeff Wittich将领导AMD数据中心GPU产品与解决方案业务，与工程团队、客户和生态伙伴紧密合作，推动路线图执行并加速AMD Instinct解决方案的采用。",
+      "background": "AMD Instinct为AMD的数据中心GPU产品线。该信息为发布方公告，未涉及具体产品路线或业绩数据。",
+      "importance": "人事任命反映AMD对数据中心GPU业务的组织安排，对关注AI芯片竞争格局者有一般参考意义。",
+      "score": 4,
+      "category": "chips",
+      "evidence_ids": [
+        "ev_2aa592415571d313f075"
+      ]
+    },
+    "7d6aacab18b82cee6da47e713f49ebd2a578f6268ca37a97b3a95ab58aa10fdc": {
+      "event_id": "evt_b60c0c3f1e00fa44af14",
+      "title": "抛开夸张说法：Anthropic加密论文究竟意味着什么",
+      "summary": "据Ars Technica报道，周末安全界因一篇AI辅助研究论文描述的新型加密攻击而议论纷纷，担忧其意味着“世界末日”；论文现已发表，报道认为应重新审视其实际含义。",
+      "background": "该内容为媒体对一篇加密攻击论文的解读，涉及AI辅助研究；报道未在摘录中给出攻击的具体技术细节或影响范围。",
+      "importance": "涉及AI辅助安全研究与加密攻击议题，但当前证据仅为媒体评论，需以论文本身为准。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_1022dab87f9539d6ebb6"
+      ]
+    },
+    "bfb435d7dcb4b8ca6b8512abfb9dd8451f66f9e79501e6207c9b617a2d29aeaf": {
+      "event_id": "evt_fa567685c7670bcad2bc",
+      "title": "一种新型记忆形式帮助机器人学习复杂技能",
+      "summary": "MIT News报道，近期方法使用基于VLM的AI智能体，由其在长历史相机帧中决定机器人何时应解读特定细节。作者实验显示Workspace Models为机器人带来性能提升。",
+      "background": "VLM指视觉语言模型；Workspace Models为文中提出的记忆形式。性能提升为作者报告，未在摘录中给出具体数值。",
+      "importance": "机器人技能学习中的记忆机制研究有潜在价值，但结果仅为作者报告。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_09a64098476466958e12",
+        "ev_4dae2ae57195bf659c8e"
+      ]
+    }
+  }
+}

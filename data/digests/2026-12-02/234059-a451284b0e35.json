@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:40:59.221539+00:00",
+  "window_start": "2026-12-01T15:40:59.221539+00:00",
+  "window_end": "2026-12-02T15:40:59.221539+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "a451284b0e35fe67c8d1a7788fb9436e95619714756f8c4f318ba5b2870a2ad4",
+  "overview": [
+    "evt_4a3a8636c585bd6d3c90",
+    "evt_7c1e7ca49cfd7e4b3a6a",
+    "evt_912da8083d9137676420",
+    "evt_3f37113e6cfced3f9788",
+    "evt_fa567685c7670bcad2bc"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_912da8083d9137676420",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6503645054147925b200",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_7d4139058d1a8eb8366d"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7d4139058d1a8eb8366d",
+          "article_id": "art_2aeb103a05f0a20720ee6f02",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T13:10:00Z",
+          "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "After repeatedly dismissing claims that Nvidia's chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_912da8083d9137676420",
+        "title": "The Download：Nvidia芯片走私承认与危害动物的噪声",
+        "summary": "据MIT Technology Review报道，在多次否认有关Nvidia芯片被转运至中国的说法后，Jensen Huang昨日首次承认发生了走私。",
+        "background": "该内容为媒体报告，涉及芯片出口与转运问题；报道未提供走私规模或具体细节。",
+        "importance": "涉及AI芯片供应链与出口管制的敏感议题，但当前证据仅为媒体转述，需谨慎看待。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_7d4139058d1a8eb8366d"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_4a3a8636c585bd6d3c90",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T17:45:45.124606Z",
+      "facts": [
+        {
+          "fact_id": "fact_a59251644af5ca4b5ee9",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_a166efd3be0d86ff3835"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a166efd3be0d86ff3835",
+          "article_id": "art_055d22012f22f68eac1fb1d4",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T17:00:00Z",
+          "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we are introducing CellGemma, Google DeepMind's next-generation open foundation model for predicting cellular responses to candidate treatments."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_4a3a8636c585bd6d3c90",
+        "title": "CellGemma：预测细胞反应以助力癌症研究",
+        "summary": "Google DeepMind发布CellGemma，称其为下一代开放基础模型，用于预测细胞对候选治疗的反应。",
+        "background": "基础模型指在大规模数据上预训练、可适配多种下游任务的模型；开放基础模型通常指权重或接口可获取。该信息为发布方公告。",
+        "importance": "面向生物医学的开放基础模型可能对癌症研究中的计算筛选有实用价值，但尚无独立验证的性能数据。",
+        "score": 6,
+        "category": "models",
+        "evidence_ids": [
+          "ev_a166efd3be0d86ff3835"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_7c1e7ca49cfd7e4b3a6a",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T20:50:51.044370Z",
+      "facts": [
+        {
+          "fact_id": "fact_6795599af36f489aa782",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_4a4252be9317ecf2a94b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_0bd568e1da58d296cccc",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_19ecfdfeea21e7c89ddf"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4a4252be9317ecf2a94b",
+          "article_id": "art_8865f1872d6a4d13141ec0cb",
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T17:00:00Z",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "With the latest models and customizations in Antigravity, dataset curation with Gemini is more accurate, scalable and trustworthy than ever before."
+        },
+        {
+          "evidence_id": "ev_19ecfdfeea21e7c89ddf",
+          "article_id": "art_8865f1872d6a4d13141ec0cb",
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T17:00:00Z",
+          "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Our two new Literature customizations are now available as part of the Scientific Literature plugin, a suite of skills and visualizers for interacting with papers and preprints."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_7c1e7ca49cfd7e4b3a6a",
+        "title": "利用Google Antigravity进行科学数据整理与引用核验",
+        "summary": "Google DeepMind表示，借助Antigravity中的最新模型与定制功能，使用Gemini进行数据集整理比以往更准确、可扩展且可信。两个新的Literature定制功能现已作为Scientific Literature插件的一部分提供，该插件包含用于与论文和预印本交互的技能与可视化工具。",
+        "background": "Antigravity为Google DeepMind相关产品环境；插件中的技能与可视化工具用于处理论文和预印本。上述为发布方公告，未提供量化对比。",
+        "importance": "面向科研数据整理与引用核验的工具化能力，对研究者和开发者有潜在实用性。",
+        "score": 6,
+        "category": "models",
+        "evidence_ids": [
+          "ev_4a4252be9317ecf2a94b",
+          "ev_19ecfdfeea21e7c89ddf"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_fa567685c7670bcad2bc",
+      "title": "A new form of memory helps robots learn complex skills",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T21:35:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_54431c75d94f7aa50e7b",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_09a64098476466958e12"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_7d0356d620b8ffa5d6ef",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4dae2ae57195bf659c8e"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_09a64098476466958e12",
+          "article_id": "art_1fa1935d31dccbd04f3fad30",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T21:35:00Z",
+          "title": "A new form of memory helps robots learn complex skills",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Recent approaches use AI agents, which are semi-autonomous programs based on VLMs, that, in this case, decide when robots should interpret specific details from a long history of camera frames."
+        },
+        {
+          "evidence_id": "ev_4dae2ae57195bf659c8e",
+          "article_id": "art_1fa1935d31dccbd04f3fad30",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T21:35:00Z",
+          "title": "A new form of memory helps robots learn complex skills",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Their experiments show the performance upgrade Workspace Models give robots."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_fa567685c7670bcad2bc",
+        "title": "一种新型记忆形式帮助机器人学习复杂技能",
+        "summary": "MIT News报道，近期方法使用基于VLM的AI智能体，由其在长历史相机帧中决定机器人何时应解读特定细节。作者实验显示Workspace Models为机器人带来性能提升。",
+        "background": "VLM指视觉语言模型；Workspace Models为文中提出的记忆形式。性能提升为作者报告，未在摘录中给出具体数值。",
+        "importance": "机器人技能学习中的记忆机制研究有潜在价值，但结果仅为作者报告。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_09a64098476466958e12",
+          "ev_4dae2ae57195bf659c8e"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_3f37113e6cfced3f9788",
+      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+      "category": "chips",
+      "status": "verified_primary",
+      "published_at": "2026-12-01T20:34:30.535000Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a7260123c34e78e351e3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_68503907d28e771be288"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_68503907d28e771be288",
+          "article_id": "art_ed74aa9af53273c5b1b0885a",
+          "source_id": "amd",
+          "url": "https://newsroom.amd.com/news/amd-hpe-accelerate-ai-deployment-enterprise-modernization/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T20:34:30.535000Z",
+          "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+          "source_name": "AMD Newsroom",
+          "tier": "S",
+          "publisher": "amd",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "AMD and HPE expand their rack-scale collaboration, with HPE becoming the latest OEM to ship the AMD Helios™ rackscale solution to scale AI training and inference."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_3f37113e6cfced3f9788",
+        "title": "AMD与HPE扩大机架级合作，加速AI部署与企业现代化",
+        "summary": "AMD宣布与HPE扩大机架级合作，HPE成为最新一家出货AMD Helios机架级解决方案的OEM，用于扩展AI训练与推理。",
+        "background": "机架级解决方案指将计算节点以整机架形式集成交付；OEM为原始设备制造商。该信息为发布方公告，未涉及具体性能数据。",
+        "importance": "反映AMD在数据中心AI基础设施生态中的合作扩展，对关注AI硬件供应链的开发者有一定参考意义。",
+        "score": 5,
+        "category": "chips",
+        "evidence_ids": [
+          "ev_68503907d28e771be288"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_b60c0c3f1e00fa44af14",
+      "title": "Forget the hyperbole. Here’s what Anthropic’s encryption paper really means.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T19:17:08Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T23:28:38Z",
+      "facts": [
+        {
+          "fact_id": "fact_c7553b8a811d613109ec",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1022dab87f9539d6ebb6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1022dab87f9539d6ebb6",
+          "article_id": "art_47caaf12ea237bb7acd17487",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-01T19:17:08Z",
+          "title": "Forget the hyperbole. Here’s what Anthropic’s encryption paper really means.",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant “ It’s the End of the World as We Know It .” Now that the paper has been published, another song comes to mind: “ Is That…"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_b60c0c3f1e00fa44af14",
+        "title": "抛开夸张说法：Anthropic加密论文究竟意味着什么",
+        "summary": "据Ars Technica报道，周末安全界因一篇AI辅助研究论文描述的新型加密攻击而议论纷纷，担忧其意味着“世界末日”；论文现已发表，报道认为应重新审视其实际含义。",
+        "background": "该内容为媒体对一篇加密攻击论文的解读，涉及AI辅助研究；报道未在摘录中给出攻击的具体技术细节或影响范围。",
+        "importance": "涉及AI辅助安全研究与加密攻击议题，但当前证据仅为媒体评论，需以论文本身为准。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_1022dab87f9539d6ebb6"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "本期多项事件为发布方公告或媒体报告，涉及性能与影响的主张尚缺独立验证，宜区分公告、预印本与报道。",
+      "event_ids": [
+        "evt_4a3a8636c585bd6d3c90",
+        "evt_7c1e7ca49cfd7e4b3a6a",
+        "evt_912da8083d9137676420"
+      ]
+    }
+  ],
+  "version": "234059-a451284b0e35"
+}
