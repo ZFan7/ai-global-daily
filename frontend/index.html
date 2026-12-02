@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AI Global Daily 全球 AI 情报，中文日报、原始证据、分类资讯与历史档案。">
+  <meta name="theme-color" content="#0b1017">
+  <title>AI Global Daily · 全球 AI 情报</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="module" src="./assets/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="AI Global Daily 首页">
+        <span class="brand-mark" aria-hidden="true"><i></i></span>
+        <span>AI Global Daily</span>
+      </a>
+      <nav class="primary-nav" aria-label="主导航">
+        <a href="#home" data-nav="home" aria-current="page">首页</a>
+        <a href="#category/all" data-nav="category">分类浏览</a>
+        <a href="#archive" data-nav="archive">历史日报</a>
+        <a href="#sources" data-nav="sources">信息源</a>
+      </nav>
+      <span class="header-clock">北京时间</span>
+    </div>
+  </header>
+  <main id="main" class="shell main" tabindex="-1">
+    <section class="empty-state" aria-live="polite"><h1>正在读取全球 AI 情报</h1></section>
+    <noscript>请开启 JavaScript 以浏览新闻详情和历史日报。</noscript>
+  </main>
+  <footer class="footer"><div class="shell footer-inner"><a href="#home">AI Global Daily</a><span>日报计划于北京时间 08:17 生成</span><a href="#sources">信息源与运行状态</a></div></footer>
+  <dialog id="article-dialog" class="article-dialog" aria-labelledby="article-title">
+    <div class="dialog-bar"><span>新闻详情</span><button class="close-button" type="button" aria-label="关闭新闻详情">×</button></div>
+    <div id="article-detail"></div>
+  </dialog>
+</body>
+</html>

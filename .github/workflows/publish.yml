@@ -1,0 +1,193 @@
+name: AI Global Daily
+
+'on':
+  schedule:
+    - cron: '7,37 * * * *'
+      timezone: Asia/Shanghai
+    - cron: '17 8 * * *'
+      timezone: Asia/Shanghai
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 运行模式（collect 仅采集，digest 仅生成，full 完整执行）
+        type: choice
+        required: true
+        default: collect
+        options:
+          - collect
+          - digest
+          - full
+
+permissions: {}
+
+concurrency:
+  group: daily-publish
+  queue: max
+
+jobs:
+  update:
+    name: 验证、生成和保存数据
+    if: github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      pipeline_failed: ${{ steps.result.outputs.failed }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: 读取默认分支最新数据
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: refs/heads/${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: 设置 Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+      - name: 安装依赖并测试
+        run: |
+          python -m pip install -r requirements-dev.txt
+          python -m pytest
+      - name: 确定运行步骤
+        id: route
+        shell: python
+        env:
+          EVENT: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          import os
+
+          routes = {
+              ("schedule", "7,37 * * * *"): (True, False, False),
+              ("schedule", "17 8 * * *"): (True, True, True),
+              ("workflow_dispatch", "collect"): (True, False, False),
+              ("workflow_dispatch", "digest"): (False, True, False),
+              ("workflow_dispatch", "full"): (True, True, False),
+          }
+          event = os.environ["EVENT"]
+          selection = os.environ["CRON" if event == "schedule" else "MODE"]
+          if (event, selection) not in routes:
+              raise SystemExit("Unknown workflow mode")
+          collect, digest, scheduled = routes[event, selection]
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              print(f"collect={str(collect).lower()}", file=output)
+              print(f"digest={str(digest).lower()}", file=output)
+              print(f"scheduled={str(scheduled).lower()}", file=output)
+      - name: 采集并核查证据
+        id: collect
+        if: steps.route.outputs.collect == 'true'
+        continue-on-error: true
+        timeout-minutes: 8
+        env:
+          SCHEDULED: ${{ steps.route.outputs.scheduled }}
+        run: |
+          if [[ "$SCHEDULED" == true ]]; then
+            python -m backend collect --scheduled
+          else
+            python -m backend collect
+          fi
+      - name: 生成正式日报
+        id: digest
+        if: steps.route.outputs.digest == 'true' && steps.collect.outcome != 'failure'
+        continue-on-error: true
+        timeout-minutes: 6
+        env:
+          SCHEDULED: ${{ steps.route.outputs.scheduled }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
+          DEEPSEEK_BASE_URL: https://api.deepseek.com
+        run: |
+          if [[ "$SCHEDULED" == true ]]; then
+            python -m backend digest --scheduled
+          else
+            python -m backend digest
+          fi
+      - name: 记录处理结果
+        id: result
+        env:
+          COLLECT: ${{ steps.collect.outcome }}
+          DIGEST: ${{ steps.digest.outcome }}
+        run: |
+          printf '采集：%s\n\n日报：%s\n' "$COLLECT" "$DIGEST" >> "$GITHUB_STEP_SUMMARY"
+          if [[ "$COLLECT" == failure || "$DIGEST" == failure ]]; then
+            echo 'failed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: 保存变更至默认分支
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- data/
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          gh auth setup-git --hostname github.com
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          base=$(git rev-parse HEAD)
+          git commit -m 'Update AI Global Daily data'
+          for delay in 0 2 5; do
+            sleep "$delay"
+            if git push origin "HEAD:refs/heads/$BRANCH"; then
+              exit 0
+            fi
+            if git fetch --depth=1 origin "refs/heads/$BRANCH"; then
+              remote=$(git rev-parse FETCH_HEAD)
+              if [[ "$remote" == "$(git rev-parse HEAD)" ]]; then
+                exit 0
+              fi
+              if [[ "$remote" != "$base" ]]; then
+                # A human can update main while the serialized workflow runs.
+                git rebase --onto "$remote" "$base"
+                base="$remote"
+              fi
+            fi
+          done
+          echo 'Unable to persist the new data to GitHub' >&2
+          exit 1
+      - name: 检查 GitHub Pages 设置
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - name: 构建静态网站
+        run: python -m backend build
+      - name: 上传静态网站
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
+        with:
+          path: dist/
+
+  deploy:
+    name: 发布 GitHub Pages
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: 发布静态网站
+        id: publish
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4
+
+  report:
+    name: 报告采集或日报故障
+    needs: [update, deploy]
+    if: needs.update.outputs.pipeline_failed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: 标记部分失败
+        run: |
+          echo '::error::采集或日报生成失败。已发布可用数据，请查看生成任务日志。'
+          exit 1

@@ -1,0 +1,11 @@
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+dist/
+node_modules/
+test-results/
+*.tmp
+data/*.lock

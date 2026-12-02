@@ -1,0 +1,495 @@
+# 仅收录机构公开入口。域名列表用于限制请求和重定向。
+# updated_at 记录本表的现场核验日期，运行状态与最后成功时间由采集任务维护。
+sources:
+  - source_id: openai
+    name: OpenAI
+    kind: rss
+    category: models
+    tier: S
+    url: https://openai.com/news/rss.xml
+    publisher: openai
+    domains: [openai.com, www.openai.com]
+    updated_at: 2026-12-02
+
+  - source_id: anthropic
+    name: Anthropic Newsroom
+    kind: html
+    category: models
+    tier: S
+    url: https://www.anthropic.com/news
+    publisher: anthropic
+    domains: [www.anthropic.com, anthropic.com]
+    selector: 'a[href^="/news/"]'
+    path_pattern: '^/news/(?!announcements/?$|features/?$|research/?$|policy/?$)[^/]+/?$'
+    timezone: America/Los_Angeles
+    updated_at: 2026-12-02
+
+  - source_id: deepmind
+    name: Google DeepMind
+    kind: rss
+    category: models
+    tier: S
+    url: https://deepmind.google/blog/rss.xml
+    publisher: alphabet
+    domains: [deepmind.google, blog.google]
+    updated_at: 2026-12-02
+
+  - source_id: meta-ai
+    name: Meta AI
+    kind: html
+    category: models
+    tier: S
+    url: https://ai.meta.com/blog/
+    publisher: meta
+    domains: [ai.meta.com, www.meta.com]
+    selector: 'a[href*="/blog/"]'
+    path_pattern: '^/blog/[^/]+/?$'
+    timezone: America/Los_Angeles
+    updated_at: 2026-12-02
+
+  - source_id: meta-newsroom
+    name: Meta Newsroom
+    kind: rss
+    category: industry
+    tier: S
+    url: https://about.fb.com/news/feed/
+    publisher: meta
+    domains: [about.fb.com]
+    ai_filter: true
+    updated_at: 2026-12-02
+
+  - source_id: microsoft-ai
+    name: Microsoft Cloud Blog
+    kind: html
+    category: models
+    tier: S
+    url: https://www.microsoft.com/en-us/microsoft-cloud/blog/
+    publisher: microsoft
+    domains: [www.microsoft.com]
+    selector: 'a[href*="/microsoft-cloud/blog/"]'
+    path_pattern: '/microsoft-cloud/blog/\d{4}/\d{2}/\d{2}/'
+    ai_filter: true
+    timezone: America/Los_Angeles
+    updated_at: 2026-12-02
+
+  - source_id: deepseek
+    name: DeepSeek API 更新日志
+    kind: html
+    category: models
+    tier: S
+    url: https://api-docs.deepseek.com/updates/
+    publisher: deepseek
+    domains: [api-docs.deepseek.com]
+    selector: 'main a[href^="/news/"]'
+    path_pattern: '^/news/[^/]+/?$'
+    article_kind: changelog
+    timezone: Asia/Shanghai
+    updated_at: 2026-12-02
+
+  - source_id: xai
+    name: xAI / SpaceX Super Intelligence News
+    kind: html
+    category: models
+    tier: S
+    url: https://spacexsi.com/news
+    publisher: spacex
+    domains: [spacexsi.com, x.ai]
+    selector: 'a[href^="/news/"], a[href^="https://x.ai/news/"]'
+    path_pattern: '^/news/[^/]+/?$'
+    timezone: America/Los_Angeles
+    note: x.ai/news 公开跳转至此入口。
+    updated_at: 2026-12-02
+
+  - source_id: qwen
+    name: 阿里通义 Qwen 官方动态
+    kind: html
+    category: models
+    tier: S
+    url: https://qwen.ai/news
+    publisher: alibaba
+    domains: [qwen.ai]
+    enabled: false
+    note: 入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云官方博客作为补充入口。
+    timezone: Asia/Shanghai
+    updated_at: 2026-12-02
+
+  - source_id: alibaba-cloud
+    name: Alibaba Cloud Blog
+    kind: html
+    category: models
+    tier: S
+    url: https://www.alibabacloud.com/blog
+    publisher: alibaba
+    domains: [www.alibabacloud.com]
+    selector: 'a[href^="/blog/"]'
+    path_pattern: '^/blog/[^/]+_\d+/?$'
+    ai_filter: true
+    timezone: Asia/Shanghai
+    updated_at: 2026-12-02
+
+  - source_id: baidu-ernie
+    name: 百度文心
+    kind: html
+    category: models
+    tier: S
+    url: https://ernie.baidu.com/zh/news/
+    publisher: baidu
+    domains: [ernie.baidu.com]
+    selector: 'a[href*="/release/"], a[href*="/research/posts/"]'
+    path_pattern: '^/(?:zh/)?(?:release|research/posts)/[^/]+/?$'
+    timezone: Asia/Shanghai
+    updated_at: 2026-12-02
+
+  - source_id: tencent-hunyuan
+    name: 腾讯新闻与混元模型
+    kind: html
+    category: models
+    tier: S
+    url: https://www.tencent.com/zh-cn/newsroom/all-news/
+    publisher: tencent
+    domains: [www.tencent.com]
+    selector: 'a[href*="/zh-cn/"]'
+    path_pattern: '^/zh-cn/(?:tencent-|hunyuan-)[^/]+/?$'
+    ai_filter: true
+    language: zh
+    timezone: Asia/Shanghai
+    updated_at: 2026-12-02
+
+  - source_id: arxiv-ai
+    name: arXiv 人工智能、计算语言学、机器学习和机器人
+    kind: rss
+    category: research
+    tier: S
+    url: https://rss.arxiv.org/rss/cs.AI+cs.CL+cs.LG+cs.RO
+    publisher: arxiv
+    domains: [rss.arxiv.org, arxiv.org]
+    path_pattern: '^/abs/'
+    article_kind: preprint
+    ai_filter: true
+    note: 仅证明作者发布的预印本及作者报告，不据此认定同行评审、复现或性能领先。
+    updated_at: 2026-12-02
+
+  - source_id: hugging-face
+    name: Hugging Face 技术博客
+    kind: rss
+    category: research
+    tier: S
+    url: https://huggingface.co/blog/feed.xml
+    publisher: hugging-face
+    domains: [huggingface.co]
+    path_pattern: '^/blog/[^/]+/?$'
+    note: 只采集团队博客路径，社区作者路径不进入该来源。
+    updated_at: 2026-12-02
+
+  - source_id: nvidia-research
+    name: NVIDIA Research Publications
+    kind: html
+    category: research
+    tier: S
+    url: https://research.nvidia.com/publications
+    publisher: nvidia
+    domains: [research.nvidia.com]
+    selector: 'a[href*="/publication/"]'
+    path_pattern: '^/publication/'
+    article_kind: research
+    enabled: false
+    note: 开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。
+    updated_at: 2026-12-02
+
+  - source_id: google-research
+    name: Google Research
+    kind: html
+    category: research
+    tier: S
+    url: https://research.google/blog/
+    publisher: alphabet
+    domains: [research.google]
+    selector: 'a[href^="/blog/"]'
+    path_pattern: '^/blog/[^/]+/?$'
+    timezone: America/Los_Angeles
+    article_kind: research
+    updated_at: 2026-12-02
+
+  - source_id: microsoft-research
+    name: Microsoft Research
+    kind: rss
+    category: research
+    tier: S
+    url: https://www.microsoft.com/en-us/research/feed/
+    publisher: microsoft
+    domains: [www.microsoft.com]
+    article_kind: research
+    ai_filter: true
+    updated_at: 2026-12-02
+
+  - source_id: mit-news
+    name: MIT News 人工智能
+    kind: rss
+    category: research
+    tier: S
+    url: https://news.mit.edu/rss/topic/artificial-intelligence2
+    publisher: mit
+    domains: [news.mit.edu]
+    updated_at: 2026-12-02
+
+  - source_id: stanford-hai
+    name: Stanford HAI
+    kind: html
+    category: research
+    tier: S
+    url: https://hai.stanford.edu/news
+    publisher: stanford
+    domains: [hai.stanford.edu]
+    selector: 'a[href^="/news/"]'
+    path_pattern: '^/news/[^/]+/?$'
+    timezone: America/Los_Angeles
+    updated_at: 2026-12-02
+
+  - source_id: codex
+    name: OpenAI Developers · Codex
+    kind: html
+    category: coding
+    tier: S
+    url: https://developers.openai.com/blog/topic/codex
+    publisher: openai
+    domains: [developers.openai.com]
+    selector: 'a[href^="/blog/"]'
+    path_pattern: '^/blog/[^/]+/?$'
+    timezone: America/Los_Angeles
+    note: GitHub 版本 Atom 入口有 robots.txt 限制，使用 OpenAI 官方 Codex 文章入口。
+    updated_at: 2026-12-02
+
+  - source_id: claude-code
+    name: Claude Code 产品更新
+    kind: html
+    category: coding
+    tier: S
+    url: https://claude.com/product/claude-code
+    publisher: anthropic
+    domains: [claude.com, www.anthropic.com]
+    selector: 'a[href*="/blog/"], a[href*="/news/"]'
+    path_pattern: '^/(?:blog|news)/[^/]+/?$'
+    timezone: America/Los_Angeles
+    note: GitHub 版本 Atom 入口有 robots.txt 限制，使用 Claude Code 官方产品页链接的公告。
+    updated_at: 2026-12-02
+
+  - source_id: cursor
+    name: Cursor Changelog
+    kind: html
+    category: coding
+    tier: S
+    url: https://cursor.com/changelog
+    publisher: cursor
+    domains: [cursor.com, www.cursor.com]
+    selector: 'a[href^="/changelog/"]'
+    path_pattern: '^/(?:[a-z]{2}(?:-[A-Z]{2})?/)?changelog/[^/]+/?$'
+    article_kind: changelog
+    timezone: America/Los_Angeles
+    updated_at: 2026-12-02
+
+  - source_id: github-copilot
+    name: GitHub Changelog / Copilot
+    kind: rss
+    category: coding
+    tier: S
+    url: https://blog.github.com/changelog/feed/
+    publisher: microsoft
+    domains: [blog.github.com, github.blog]
+    path_pattern: '^/changelog/[^/]*copilot[^/]*/?$'
+    article_kind: changelog
+    updated_at: 2026-12-02
+
+  - source_id: windsurf-devin
+    name: Windsurf / Devin Desktop
+    kind: html
+    category: coding
+    tier: S
+    url: https://devin.ai/blog
+    publisher: cognition
+    domains: [devin.ai, windsurf.com, cognition.ai, cognition.com]
+    selector: 'a[href^="/blog/"]'
+    path_pattern: '^/blog/(?!category|page)[^/]+/?$'
+    timezone: America/Los_Angeles
+    note: Windsurf 官方博客公开跳转至 Devin；桌面更新、发布和兼容调整以各篇原文为准。
+    updated_at: 2026-12-02
+
+  - source_id: nvidia
+    name: NVIDIA Newsroom
+    kind: rss
+    category: chips
+    tier: S
+    url: https://nvidianews.nvidia.com/releases.xml
+    publisher: nvidia
+    domains: [nvidianews.nvidia.com]
+    updated_at: 2026-12-02
+
+  - source_id: amd
+    name: AMD Newsroom
+    kind: rss
+    category: chips
+    tier: S
+    url: https://newsroom.amd.com/rss.xml
+    publisher: amd
+    domains: [newsroom.amd.com, ir.amd.com, www.amd.com]
+    ai_filter: true
+    updated_at: 2026-12-02
+
+  - source_id: google-cloud-tpu
+    name: Google Cloud AI 基础设施与 TPU
+    kind: html
+    category: chips
+    tier: S
+    url: https://cloud.google.com/blog/products/compute
+    publisher: alphabet
+    domains: [cloud.google.com]
+    selector: 'a[href*="/blog/topics/ai-infrastructure/"], a[href*="/blog/products/compute/"]'
+    path_pattern: '^/blog/(?:topics/ai-infrastructure|products/compute)/[^/]+/?$'
+    ai_filter: true
+    timezone: America/Los_Angeles
+    updated_at: 2026-12-02
+
+  - source_id: aws
+    name: AWS Artificial Intelligence Blog
+    kind: rss
+    category: agents
+    tier: S
+    url: https://aws.amazon.com/blogs/machine-learning/feed/
+    publisher: amazon
+    domains: [aws.amazon.com]
+    updated_at: 2026-12-02
+
+  - source_id: azure
+    name: Microsoft Azure Blog
+    kind: html
+    category: chips
+    tier: S
+    url: https://azure.microsoft.com/en-us/blog/
+    publisher: microsoft
+    domains: [azure.microsoft.com]
+    selector: 'a[href*="/en-us/blog/"]'
+    path_pattern: '^/en-us/blog/(?!feed|category|tag|page)[^/]+/?$'
+    ai_filter: true
+    timezone: America/Los_Angeles
+    updated_at: 2026-12-02
+
+  - source_id: us-white-house
+    name: 美国白宫简报与声明
+    kind: rss
+    category: policy
+    tier: S
+    url: https://www.whitehouse.gov/briefings-statements/feed/
+    publisher: us-white-house
+    domains: [www.whitehouse.gov]
+    ai_filter: true
+    updated_at: 2026-12-02
+
+  - source_id: us-nist
+    name: 美国国家标准与技术研究院 NIST
+    kind: rss
+    category: policy
+    tier: S
+    url: https://www.nist.gov/news-events/news/rss.xml
+    publisher: us-nist
+    domains: [www.nist.gov]
+    ai_filter: true
+    updated_at: 2026-12-02
+
+  - source_id: european-commission
+    name: 欧盟委员会数字政策新闻
+    kind: html
+    category: policy
+    tier: S
+    url: https://digital-strategy.ec.europa.eu/en/news
+    publisher: european-commission
+    domains: [digital-strategy.ec.europa.eu]
+    selector: 'a[href^="/en/news/"]'
+    path_pattern: '^/en/news/[^/]+/?$'
+    ai_filter: true
+    timezone: Europe/Brussels
+    updated_at: 2026-12-02
+
+  - source_id: china-cac
+    name: 中国网信网
+    kind: html
+    category: policy
+    tier: S
+    url: https://www.cac.gov.cn/
+    publisher: china-cac
+    domains: [www.cac.gov.cn]
+    selector: 'a[href*="_c_"], a[href*="/c_"]'
+    path_pattern: '^/\d{4}-\d{2}/\d{2}/c_\d+\.htm$'
+    ai_filter: true
+    language: zh
+    timezone: Asia/Shanghai
+    updated_at: 2026-12-02
+
+  - source_id: oecd-ai
+    name: OECD.AI Wonk
+    kind: html
+    category: policy
+    tier: S
+    url: https://oecd.ai/en/wonk
+    publisher: oecd
+    domains: [oecd.ai]
+    selector: 'a[href^="/en/wonk/"]'
+    path_pattern: '^/en/wonk/[^/]+/?$'
+    timezone: Europe/Paris
+    note: 仅证明文章或作者报告已经发布，文中观点需明确归因，不能视为 OECD 或成员国决定。
+    updated_at: 2026-12-02
+
+  - source_id: reuters
+    name: Reuters AI
+    kind: html
+    category: industry
+    tier: A
+    url: https://www.reuters.com/technology/artificial-intelligence/
+    publisher: reuters
+    domains: [www.reuters.com]
+    enabled: false
+    note: 公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。
+    updated_at: 2026-12-02
+
+  - source_id: associated-press
+    name: Associated Press AI
+    kind: html
+    category: industry
+    tier: A
+    url: https://apnews.com/hub/artificial-intelligence
+    publisher: associated-press
+    domains: [apnews.com]
+    enabled: false
+    note: 公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。
+    updated_at: 2026-12-02
+
+  - source_id: financial-times
+    name: Financial Times AI
+    kind: rss
+    category: industry
+    tier: A
+    url: https://www.ft.com/artificial-intelligence?format=rss
+    publisher: financial-times
+    domains: [www.ft.com]
+    enabled: false
+    note: 栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。
+    updated_at: 2026-12-02
+
+  - source_id: mit-technology-review
+    name: MIT Technology Review
+    kind: rss
+    category: industry
+    tier: A
+    url: https://www.technologyreview.com/feed/
+    publisher: mit-technology-review
+    domains: [www.technologyreview.com]
+    ai_filter: true
+    updated_at: 2026-12-02
+
+  - source_id: ars-technica
+    name: Ars Technica AI
+    kind: rss
+    category: industry
+    tier: A
+    url: https://arstechnica.com/ai/feed/
+    publisher: conde-nast
+    domains: [arstechnica.com]
+    updated_at: 2026-12-02
