@@ -78,3 +78,15 @@ def test_window_distinguishes_publication_event_update():
     old_event = verify_article(article(article_id='old', event_at=old), source())
     future = verify_article(article(article_id='future', published_at=NOW + timedelta(seconds=1)), source())
     assert in_window([news, reprint, old_event, future], NOW) == [news]
+
+
+def test_same_page_can_prove_a_material_launch_update():
+    published = NOW - timedelta(days=2)
+    old = verify_article(article(published_at=published, fetched_at=published,
+                                 body='Acme has announced a language model for developers.'), source())
+    assert in_window([old], NOW) == []
+    launch = verify_article(article(published_at=published, updated_at=NOW), source())
+    assert in_window([launch], NOW) == []
+    merged = merge_events([old], [launch])[0]
+    assert merged.material_update_at == NOW
+    assert in_window([merged], NOW) == [merged]

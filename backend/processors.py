@@ -55,6 +55,13 @@ def merge_news(old: News, new: News) -> News:
     primary = next((item for item in (old, new) if item.status == 'verified_primary'), old)
     event_at = primary.event_at or old.event_at or new.event_at
     status = primary.status
+    material_update_at = old.material_update_at
+    old_launch = any(fact.kind == 'availability' for fact in old.facts)
+    new_launch = any(fact.kind == 'availability' for fact in new.facts)
+    if new.updated_at and new_launch and not old_launch:
+        prior_samples = {item.article_id for item in old.evidence if item.fetched_at < new.updated_at}
+        if prior_samples & {item.article_id for item in new.evidence}:
+            material_update_at = new.updated_at
 
     # Cross-check only the same narrow claim. Independent reporting cannot promote author benchmarks.
     for fact in list(facts.values()):
@@ -79,7 +86,8 @@ def merge_news(old: News, new: News) -> News:
     return old.model_copy(update={
         'status': status, 'title': primary.title, 'category': primary.category,
         'published_at': min(old.published_at, new.published_at), 'event_at': event_at,
-        'updated_at': max(updates, default=None), 'facts': list(facts.values()), 'evidence': list(evidence.values()),
+        'updated_at': max(updates, default=None), 'material_update_at': material_update_at,
+        'facts': list(facts.values()), 'evidence': list(evidence.values()),
     })
 
 
@@ -90,6 +98,9 @@ def in_window(events: list[News], cutoff: datetime) -> list[News]:
         if event.status == 'unverified':
             continue
         if start <= event.published_at <= cutoff and (event.event_at is None or event.event_at >= start):
+            selected.append(event)
+            continue
+        if event.material_update_at and start <= event.material_update_at <= cutoff:
             selected.append(event)
             continue
         official_availability = {key for fact in event.facts if fact.kind == 'availability'

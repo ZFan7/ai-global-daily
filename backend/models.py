@@ -94,5 +94,6 @@ class News(Record):
     published_at: AwareDatetime
     event_at: AwareDatetime | None = None
     updated_at: AwareDatetime | None = None
+    material_update_at: AwareDatetime | None = None
     facts: list[Fact] = Field(min_length=1)
     evidence: list[Evidence] = Field(min_length=1)

@@ -152,6 +152,17 @@ def test_independently_rejects_bad_event_without_losing_safe_results(tmp_path):
     assert load_state(tmp_path).usage['2026-12-02'].requests == 1
 
 
+def test_overlapping_issue_does_not_repeat_same_event(tmp_path):
+    event = verify_article(article(), source())
+    state = State(articles=[event], collected_at=NOW)
+    with mock_client(lambda request: httpx.Response(200, json=fake_completion(json.dumps(valid_response(event))))) as client:
+        assert generate(tmp_path, state, NOW, NOW, client=client)
+    following = NOW + timedelta(hours=17)
+    with mock_client(lambda request: pytest.fail('A repeat should not be sent back to the API')) as client:
+        assert generate(tmp_path, state, following, following, client=client)
+    assert json.loads((tmp_path / 'digests/2026-12-03.json').read_text(encoding='utf-8'))['articles'] == []
+
+
 def test_unqualified_input_cannot_reach_model(tmp_path):
     state = State()
     result = collect_state(tmp_path, state, [article(extraction_status='feed_only')], [

@@ -74,10 +74,38 @@ def markdown(digest: dict) -> str:
     return '\n'.join(lines).rstrip() + '\n'
 
 
+def exclude_repeats(events, directory: Path, day: str, cutoff: datetime):
+    earlier = sorted((path for path in (directory / 'digests').glob('????-??-??.json') if path.stem < day),
+                     reverse=True)[:7]
+    published = {}
+    for file in earlier:
+        digest = json.loads(file.read_text(encoding='utf-8'))
+        for row in digest['articles']:
+            published.setdefault(row['event_id'], row)
+
+    result = []
+    start = cutoff - timedelta(hours=24)
+    for event in events:
+        previous = published.get(event.event_id)
+        if previous is None:
+            result.append(event)
+            continue
+        confirmed_launch = {'verified_primary', 'corroborated'}
+        if any(fact['kind'] == 'availability' and fact['status'] in confirmed_launch for fact in previous['facts']):
+            continue
+        availability_refs = {key for fact in event.facts if fact.kind == 'availability' and fact.status in confirmed_launch
+                             for key in fact.evidence_ids}
+        new_launch = any(item.evidence_id in availability_refs and item.tier == 'S' and start <= item.published_at <= cutoff
+                         for item in event.evidence)
+        if new_launch or (event.material_update_at and start <= event.material_update_at <= cutoff):
+            result.append(event)
+    return result
+
+
 def generate(directory: Path, state: State, cutoff: datetime, now: datetime, *, client=None) -> bool:
     model = model_name()
     day = cutoff.astimezone(SHANGHAI).date().isoformat()
-    events = in_window(state.articles, cutoff)
+    events = exclude_repeats(in_window(state.articles, cutoff), directory, day, cutoff)
     selected, _, _ = prepare_events(events, model, state.analysis_cache)
     fingerprint = sha256('\n'.join([model, day, *sorted(event_fingerprint(event, model)
                                                           for event in selected.values())]).encode()).hexdigest()
