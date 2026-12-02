@@ -136,6 +136,22 @@ def test_network_failure_and_no_new_digest_preserve_existing(tmp_path, monkeypat
     assert not (tmp_path / 'digests/2026-12-03.json').exists()
 
 
+def test_independently_rejects_bad_event_without_losing_safe_results(tmp_path):
+    event = verify_article(article(), source())
+    other = verify_article(article(article_id='different', title='A separate language model'), source())
+    rows = valid_response(event)
+    fake = valid_response(other)['analyses'][0]
+    fake['evidence_ids'] = rows['analyses'][0]['evidence_ids']
+    rows['analyses'].append(fake)
+    rows['overview'].append(other.event_id)
+    state = State(articles=[event, other], collected_at=NOW)
+    with mock_client(lambda request: httpx.Response(200, json=fake_completion(json.dumps(rows)))) as client:
+        assert generate(tmp_path, state, NOW, NOW, client=client)
+    digest = json.loads((tmp_path / 'digests/2026-12-02.json').read_text(encoding='utf-8'))
+    assert [row['event_id'] for row in digest['articles']] == digest['overview'] == [event.event_id]
+    assert load_state(tmp_path).usage['2026-12-02'].requests == 1
+
+
 def test_unqualified_input_cannot_reach_model(tmp_path):
     state = State()
     result = collect_state(tmp_path, state, [article(extraction_status='feed_only')], [

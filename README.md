@@ -43,6 +43,7 @@ GitHub Actions 在北京时间每小时第 07 分钟和第 37 分钟采集，在
 | `frontend/` | 中文静态网站 |
 | `.github/workflows/publish.yml` | 采集、生成、持久化和发布 |
 | `tests/` | Python 回归测试和隔离的端到端数据测试 |
+| `scripts/frontend-smoke.cjs` | Playwright 桌面、移动端和部署路径验收 |
 
 技术维护可用 Python 3.13 安装 `requirements-dev.txt`，再运行以下命令。只有 `digest` 在有合格事件时需要 DeepSeek 密钥，本地可通过忽略的 `.env` 注入。所有模拟输入只存在于测试临时目录。
 

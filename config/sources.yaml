@@ -109,22 +109,22 @@ sources:
     publisher: alibaba
     domains: [qwen.ai]
     enabled: false
-    note: 入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云官方博客作为补充入口。
+    note: 入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。
     timezone: Asia/Shanghai
     updated_at: 2026-12-02
 
   - source_id: alibaba-cloud
-    name: Alibaba Cloud Blog
+    name: 阿里云 Model Studio · Qwen
     kind: html
     category: models
     tier: S
-    url: https://www.alibabacloud.com/blog
+    url: https://www.alibabacloud.com/help/en/model-studio/newly-released-models
     publisher: alibaba
     domains: [www.alibabacloud.com]
-    selector: 'a[href^="/blog/"]'
-    path_pattern: '^/blog/[^/]+_\d+/?$'
-    ai_filter: true
+    selector: 'a[href*="/help/en/model-studio/qwen"]'
+    path_pattern: '^/help/en/model-studio/qwen[^/]+/?$'
     timezone: Asia/Shanghai
+    note: 只采集阿里云产品文档中可验证发布时间的通义条目，页面修订时间不作发布时间使用。
     updated_at: 2026-12-02
 
   - source_id: baidu-ernie
@@ -492,4 +492,15 @@ sources:
     url: https://arstechnica.com/ai/feed/
     publisher: conde-nast
     domains: [arstechnica.com]
+    updated_at: 2026-12-02
+
+  - source_id: techcrunch-ai
+    name: TechCrunch AI
+    kind: rss
+    category: industry
+    tier: A
+    url: https://techcrunch.com/category/artificial-intelligence/feed/
+    publisher: techcrunch
+    domains: [techcrunch.com]
+    note: 独立行业媒体。付费或受限原文跳过，媒体报道需按证据规则标注。
     updated_at: 2026-12-02
