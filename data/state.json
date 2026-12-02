@@ -1,7 +1,81 @@
 {
-  "updated_at": "2026-12-02T15:39:28.593929Z",
-  "collected_at": "2026-12-02T15:39:28.593929Z",
+  "updated_at": "2026-12-02T15:44:31.908550Z",
+  "collected_at": "2026-12-02T15:44:31.908550Z",
   "articles": [
+    {
+      "event_id": "evt_67e3bf10ffe7e274155e",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T14:35:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b425a62d2a6d7e73dc19",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_3e202920efb80a98a9e8"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3e202920efb80a98a9e8",
+          "article_id": "art_b2e297b851d6969d2b018c9b",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-02T14:35:00Z",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "OpenAI said on Wednesday that subscribers to ChatGPT Plus will be able to use its Dots agent, which first launched in September in response to other popular AI assistants such as Instinct, Meta’s Muse, and Fo."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dabe40ac8490d6a0a5a2",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T14:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3aa71f62acbfd7ece35a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5189511dd7b32174cf4a"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5189511dd7b32174cf4a",
+          "article_id": "art_48e73841b742e24868596ea2",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-02T14:00:00Z",
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "AWS is making Anthropic Claude available on-premises for the first time"
+        }
+      ]
+    },
     {
       "event_id": "evt_912da8083d9137676420",
       "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
@@ -36,6 +110,117 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "After repeatedly dismissing claims that Nvidia's chips were being diverted to China, Jensen Huang yesterday acknowledged for the first time that smuggling had occurred."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a8d5e653823590ad10ab",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T13:01:50Z",
+      "event_at": null,
+      "updated_at": "2026-12-02T13:01:56Z",
+      "facts": [
+        {
+          "fact_id": "fact_b01a72132ea2fdbacab5",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_2754ad3ad70f04fa8791"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2754ad3ad70f04fa8791",
+          "article_id": "art_eb890834b9db8071e77c42b3",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-02T13:01:50Z",
+          "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Jio Platforms, a subsidiary of Indian billionaire Mukesh Ambani’s Reliance Industries, is teaming up with Accenture to set up a $480 million joint venture that will develop AI products for automating operations at enterprises in the U.S."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_004b96156150ea1826e9",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T13:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b3ab416568c5b30d8289",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_477741426dffb4d3e7f6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_477741426dffb4d3e7f6",
+          "article_id": "art_155d82526fe9c0d3458940f1",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-02T13:00:00Z",
+          "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Ora , a San Francisco-based startup, has emerged from stealth with $75 million in funding from marquee investors including Sequoia Capital, Index Ventures, and Bessemer Venture Partners to address that challenge."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1b515522e6202b38894f",
+      "title": "Motional goes driverless in Las Vegas",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T13:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8d4c95a4568b36d4618b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_a1014f0ebc76509dc4b6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a1014f0ebc76509dc4b6",
+          "article_id": "art_50927a770eb83096052002d7",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-02T13:00:00Z",
+          "title": "Motional goes driverless in Las Vegas",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, is launching a fully driverless robotaxi service on Wednesday in Las Vegas through Uber."
         }
       ]
     },
@@ -273,6 +458,80 @@
       ]
     },
     {
+      "event_id": "evt_f7a01895590f3b85a8a1",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T23:45:58Z",
+      "event_at": null,
+      "updated_at": "2026-12-02T00:40:06Z",
+      "facts": [
+        {
+          "fact_id": "fact_2d44e40e689429aebfce",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1d1cea05d00f0612f4f7"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1d1cea05d00f0612f4f7",
+          "article_id": "art_019b4423fc9b0bdff1bbaf1f",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T23:45:58Z",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Nvidia co-founder and CEO Jensen Huang has never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fb2c93f837ba5aaa5002",
+      "title": "You can now use Claude by talking to your Apple Watch",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T23:25:16Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T23:25:23Z",
+      "facts": [
+        {
+          "fact_id": "fact_3ec34aa474587f580c03",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4e8c09561d50a784a49e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4e8c09561d50a784a49e",
+          "article_id": "art_0f0a03a9cc046df39c599081",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T23:25:16Z",
+          "title": "You can now use Claude by talking to your Apple Watch",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Anthropic has launched a new dedicated Claude app for Apple Watch, allowing users to communicate with the chatbot by simply talking to their device."
+        }
+      ]
+    },
+    {
       "event_id": "evt_4861fb5794c5625041c8",
       "title": "Children, AI, and chatbots",
       "category": "research",
@@ -408,6 +667,117 @@
       ]
     },
     {
+      "event_id": "evt_d3e8ab1af42ab88040f8",
+      "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T21:31:12Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T21:38:37Z",
+      "facts": [
+        {
+          "fact_id": "fact_9856a46496948309f3ec",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c733bb55066c58fe36dc"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c733bb55066c58fe36dc",
+          "article_id": "art_a6ccc727bec6311a06ac3830",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T21:31:12Z",
+          "title": "SpaceX is planning to launch $19 billion of chips into space every year",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "SpaceX is planning a terrestrial data center in Cameron County, Texas, where the company plans to install “specialized space-optimized GPUs” to train an AI model “capable of supporting the Starmind computer, a planned super-computing constellation,” according to an environmental…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_70c313a0c683ff778603",
+      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T21:21:29Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T21:21:53Z",
+      "facts": [
+        {
+          "fact_id": "fact_8a72749d64b7c4e29798",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_aad66a4db79b49d5d824"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_aad66a4db79b49d5d824",
+          "article_id": "art_8608788bddf028dd0a5b6e54",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T21:21:29Z",
+          "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Jackson and 41 other attorneys general previously filed an objection against the sale on the grounds that it is removing protections for users, arguing that once the data is sold, the buyer will not have to honor Character.AI’s privacy policy."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8870d7a6d3cc8a9f9e97",
+      "title": "There’s a lot of open-source robotics data all of a sudden",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T20:50:04Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T20:50:10Z",
+      "facts": [
+        {
+          "fact_id": "fact_79118c4457216ba16a05",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c71cdc3231804b70ee3e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c71cdc3231804b70ee3e",
+          "article_id": "art_0ca25331429cb07329c1283d",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T20:50:04Z",
+          "title": "There’s a lot of open-source robotics data all of a sudden",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Hugging Face released its semi-annual State of Open Source report on Tuesday, and one nugget of data stood out: robotics data is now the second most popular form of dataset on the platform in 2026, beating out every other category except text generation."
+        }
+      ]
+    },
+    {
       "event_id": "evt_3f37113e6cfced3f9788",
       "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
       "category": "chips",
@@ -445,6 +815,80 @@
       ]
     },
     {
+      "event_id": "evt_a905a0bc7d00e6aeb6a3",
+      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T20:16:23Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T20:16:29Z",
+      "facts": [
+        {
+          "fact_id": "fact_41ffdb27ef579a91d9b9",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6a945b34a82de9945c63"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6a945b34a82de9945c63",
+          "article_id": "art_df997dde80897a4114f284d6",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T20:16:23Z",
+          "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "SpaceX will power its Starmind data center in Texas using 4.3 gigawatts worth of Bloom fuel cells, and the air pollution permits it has applied for hinge on a detailed legal interpretation of federal air pollution regulations."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a0435d782d139f54807e",
+      "title": "Meta’s Muse Charm is officially on sale",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T20:11:18Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T20:11:25Z",
+      "facts": [
+        {
+          "fact_id": "fact_f45f2758027f73f89653",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d83446964cf30a596626"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d83446964cf30a596626",
+          "article_id": "art_dadeae11be2c4e138b13f8c1",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T20:11:18Z",
+          "title": "Meta’s Muse Charm is officially on sale",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Muse Charm, Meta’s new Tamagotchi-like AI device , officially goes on sale this week, CEO Mark Zuckerberg said Tuesday, posting on Threads that the device was available to order."
+        }
+      ]
+    },
+    {
       "event_id": "evt_b60c0c3f1e00fa44af14",
       "title": "Forget the hyperbole. Here’s what Anthropic’s encryption paper really means.",
       "category": "industry",
@@ -478,6 +922,80 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Over the weekend, much of the security world was in a tizzy over the possibility that an AI-assisted research paper describing a new encryption attack meant “ It’s the End of the World as We Know It .” Now that the paper has been published, another song comes to mind: “ Is That…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e35d659a32d133bd5e16",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T18:59:25Z",
+      "event_at": null,
+      "updated_at": "2026-12-01T18:59:35Z",
+      "facts": [
+        {
+          "fact_id": "fact_f1a7375a6bad0e284d8f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_02f9b196974f4a6187f7"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_02f9b196974f4a6187f7",
+          "article_id": "art_0c3d488698036a3dddc4e439",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T18:59:25Z",
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "As companies increasingly rely on AI agents to operate autonomously, new research suggests the latest models from OpenAI and Anthropic are far less likely to cheat while carrying out complex tasks."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e82b955ab884b613452f",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-01T17:45:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_47a40611ecd6d0d03f02",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_7e9dee282efaa30ccc4b"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7e9dee282efaa30ccc4b",
+          "article_id": "art_6065a881a06355cd91a961db",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+          "fetched_at": "2026-12-02T15:44:31.908550Z",
+          "published_at": "2026-12-01T17:45:00Z",
+          "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "More importantly, Amazon designed its first open-weight model to address the need for a U.S.-made model that allows enterprises to protect their prompts and data, otherwise known as “context exhaust.”"
         }
       ]
     },
@@ -583,95 +1101,95 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "disabled",
-      "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云官方博客作为补充入口。",
+      "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
       "last_success_at": null
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "degraded",
-      "detail": "article body or headline could not be extracted ×14",
+      "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -679,23 +1197,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -703,159 +1221,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "degraded",
       "detail": "source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "degraded",
-      "detail": "URL outside source allowlist ×2",
+      "detail": "HTTP 429 ×3；URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -863,7 +1381,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -871,7 +1389,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -879,19 +1397,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "degraded",
       "detail": "article restricted by publisher ×1",
       "collected": 1,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-02T15:39:28.593929Z",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-02T15:39:28.593929Z"
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
+    },
+    {
+      "source_id": "techcrunch-ai",
+      "checked_at": "2026-12-02T15:44:31.908550Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 14,
+      "last_success_at": "2026-12-02T15:44:31.908550Z"
     }
   ],
   "usage": {
