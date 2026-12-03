@@ -1,7 +1,245 @@
 {
-  "updated_at": "2026-12-03T04:11:17.990864Z",
-  "collected_at": "2026-12-03T04:11:17.990864Z",
+  "updated_at": "2026-12-03T07:02:55.688383Z",
+  "collected_at": "2026-12-03T07:02:55.688383Z",
   "articles": [
+    {
+      "event_id": "evt_81c05a26b6f7c4c70cac",
+      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-03T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7ec91a836ba58a63ddac",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_de4f1d1abc40a352ea2a"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_de4f1d1abc40a352ea2a",
+          "article_id": "art_5117fd0ec4d0a219b71ded21",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.02459",
+          "fetched_at": "2026-12-03T07:02:55.688383Z",
+          "published_at": "2026-12-03T05:00:00Z",
+          "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a1638981a9c04f9423ce",
+      "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-03T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_909c7ac828fc28ba01d0",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_cba41e98257c252cc8c6"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_b25e8008f85b678d0dfc",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_551b4a7e795fbcd12264"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cba41e98257c252cc8c6",
+          "article_id": "art_2b7cd68f83ca637fa65dbb44",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.02464",
+          "fetched_at": "2026-12-03T07:02:55.688383Z",
+          "published_at": "2026-12-03T05:00:00Z",
+          "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Unsupervised machine learning methods have played a prominent role in hyperspectral mineral exploration, where labelled geological data are scarce and expensive to acquire."
+        },
+        {
+          "evidence_id": "ev_551b4a7e795fbcd12264",
+          "article_id": "art_2b7cd68f83ca637fa65dbb44",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.02464",
+          "fetched_at": "2026-12-03T07:02:55.688383Z",
+          "published_at": "2026-12-03T05:00:00Z",
+          "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "The results show that overall accuracy favours the dimentionality reduction with $k$-means approaches (0.879--0.897), largely reflecting the dominance of the Cenozoic cover."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_cf0d63dee8003704f13a",
+      "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-03T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3d869377625beade8251",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_3d2a81590770f75ecc06"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3d2a81590770f75ecc06",
+          "article_id": "art_930bdbcf057a7cbda2f2df78",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.02461",
+          "fetched_at": "2026-12-03T07:02:55.688383Z",
+          "published_at": "2026-12-03T05:00:00Z",
+          "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "To address the limitations of traditional Item Response Theory (IRT) in Computerized Adaptive Testing (CAT), such as insufficient parameter estimation accuracy, poor adaptability to small-sample data, and lagging response to dynamic assessment, this study proposes a novel fusion…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d6bbee020bd00146072e",
+      "title": "Bipartite Edge Recovery in Formalized Mathematics",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-03T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_59a52cb7acebe021180f",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_33455ad9acfa4fa72172"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_33455ad9acfa4fa72172",
+          "article_id": "art_805c6d090dac768092c4f9a2",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.02458",
+          "fetched_at": "2026-12-03T07:02:55.688383Z",
+          "published_at": "2026-12-03T05:00:00Z",
+          "title": "Bipartite Edge Recovery in Formalized Mathematics",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f295021084fc894f330a",
+      "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-03T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_95ae3f2cf3cb05c39087",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_6f1568ce69e4be96cbb7"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_baacab5ae5727d4a3861",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_5d462e015371d97d6927"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6f1568ce69e4be96cbb7",
+          "article_id": "art_8c78ea2e900efaabcfa484d1",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.02462",
+          "fetched_at": "2026-12-03T07:02:55.688383Z",
+          "published_at": "2026-12-03T05:00:00Z",
+          "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We propose an intrinsically structure-preserving symplectic neural operator for learning the flow maps of Hamiltonian PDEs."
+        },
+        {
+          "evidence_id": "ev_5d462e015371d97d6927",
+          "article_id": "art_8c78ea2e900efaabcfa484d1",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.02462",
+          "fetched_at": "2026-12-03T07:02:55.688383Z",
+          "published_at": "2026-12-03T05:00:00Z",
+          "title": "SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Originally designed for finite-dimensional Hamiltonian ODEs, G-SympNet performs poorly in our experiments when applied to spatial discretizations of Hamiltonian PDEs."
+        }
+      ]
+    },
     {
       "event_id": "evt_c5ebaf245e9e8bd10ca1",
       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
@@ -1656,71 +1894,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -1728,23 +1966,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -1752,23 +1990,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -1776,159 +2014,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
-      "status": "ok",
-      "detail": "",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
+      "status": "unavailable",
+      "detail": "request failed (ReadTimeout)",
       "collected": 0,
       "last_success_at": "2026-12-03T04:11:17.990864Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "degraded",
-      "detail": "source time limit reached ×1",
+      "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -1936,7 +2174,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -1944,7 +2182,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -1952,27 +2190,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "degraded",
       "detail": "article restricted by publisher ×1",
       "collected": 1,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-03T04:11:17.990864Z",
+      "checked_at": "2026-12-03T07:02:55.688383Z",
       "status": "ok",
       "detail": "",
       "collected": 11,
-      "last_success_at": "2026-12-03T04:11:17.990864Z"
+      "last_success_at": "2026-12-03T07:02:55.688383Z"
     }
   ],
   "usage": {
