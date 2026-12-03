@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:30:13.673964+00:00",
+  "window_start": "2026-12-02T00:17:00+00:00",
+  "window_end": "2026-12-03T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "64c16892f3c221e1c21079115fdb6d281c1f2695d9e1e68e2fbd509f2c19c930",
+  "overview": [
+    "evt_2296cfad8f753c9805fc",
+    "evt_7daee2094a708730db6b",
+    "evt_acab04bbb69d78dba4de",
+    "evt_b338c4494e3f58efdcb8"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_7daee2094a708730db6b",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T19:21:36Z",
+      "event_at": null,
+      "updated_at": "2026-12-02T19:28:55Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dd8fde85a54a7c34a95f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f3c0682b88e1119d91ba"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f3c0682b88e1119d91ba",
+          "article_id": "art_ace6b6732f4a34e3a1c69d9c",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+          "fetched_at": "2026-12-02T19:29:34.388135Z",
+          "published_at": "2026-12-02T19:21:36Z",
+          "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Google claims Gemini 4 Live Translate is running near the Pareto frontier, meaning it offers the best possible mix of speed and latency in today’s AI translation models."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_7daee2094a708730db6b",
+        "title": "Google 公布 Gemini 4 Live 与 Gemini 4 Live Translate，称速度大幅提升",
+        "summary": "据 Ars Technica 报道，Google 声称 Gemini 4 Live Translate 接近帕累托前沿，即在当前 AI 翻译模型中提供速度与延迟的最佳组合。",
+        "background": "帕累托前沿指在多项指标间无法在不牺牲一项的情况下改进另一项的组合边界；此处为 Google 的自我声称。",
+        "importance": "实时翻译的速度与延迟对交互体验有实际意义，但性能主张尚未独立验证。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_f3c0682b88e1119d91ba"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_2296cfad8f753c9805fc",
+      "title": "Introducing Devin in AWS Transform: From modernized code to production on AWS",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-02T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c13781bb4ec41e4765d9",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_f3f39d94acd15f87bb42"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f3f39d94acd15f87bb42",
+          "article_id": "art_73dce394c561046138d09a45",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/devin-in-aws-transform",
+          "fetched_at": "2026-12-03T01:31:45.954772Z",
+          "published_at": "2026-12-02T08:00:00Z",
+          "title": "Introducing Devin in AWS Transform: From modernized code to production on AWS",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The orchestrator runs in a container on Amazon Bedrock AgentCore Runtime in your AWS account and connects AWS Transform to the Devin API."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_2296cfad8f753c9805fc",
+        "title": "Devin 接入 AWS Transform：从现代化代码到 AWS 生产环境",
+        "summary": "据 Windsurf/Devin 发布方公告，其编排器运行在用户 AWS 账户内 Amazon Bedrock AgentCore Runtime 的容器中，并将 AWS Transform 连接到 Devin API。",
+        "background": "Amazon Bedrock AgentCore Runtime 是承载代理运行时的容器环境；Devin API 是 Devin 的编程接口。公告描述的是集成架构，未给出性能或效果数据。",
+        "importance": "对使用 AWS 的开发者可能提供将代码现代化与部署衔接的路径，但实际效果尚未披露。",
+        "score": 6,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_f3f39d94acd15f87bb42"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_eaedccd3f27bab8a8669",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T20:46:53Z",
+      "event_at": null,
+      "updated_at": "2026-12-03T00:04:59Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7c8f967014878d38dfdb",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_57700f212e111074fb3a"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_57700f212e111074fb3a",
+          "article_id": "art_92c8a776335a37becf0ccd45",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+          "fetched_at": "2026-12-02T21:35:03.356563Z",
+          "published_at": "2026-12-02T20:46:53Z",
+          "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Senator Bernie Sanders (I-VT) spoke on the Senate floor on Wednesday to declare AI a national emergency."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_eaedccd3f27bab8a8669",
+        "title": "Bernie Sanders 称 AI 为“国家紧急状态”，呼吁国会防止“人类灾难”",
+        "summary": "据 TechCrunch 报道，参议员 Bernie Sanders 周三在参议院发言，宣布 AI 为国家紧急状态。",
+        "background": "报道仅记录其发言立场，未涉及具体立法提案或政策细节。",
+        "importance": "反映政策层面对 AI 风险的关注升温，但目前仅为个别议员的表态。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_57700f212e111074fb3a"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_acab04bbb69d78dba4de",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-02T17:02:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-02T17:51:32Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7643fccb5693bc998b9f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6bf944a92fe45cf57731"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6bf944a92fe45cf57731",
+          "article_id": "art_11c889721f6161ad869039cf",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+          "fetched_at": "2026-12-02T17:33:51.317369Z",
+          "published_at": "2026-12-02T17:02:00Z",
+          "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "One of the sharpest voices at the conference was Sonar CEO Tariq Shaukat, who used his opening talk to highlight a growing problem in AI-driven development: confidence in the code it produces."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_acab04bbb69d78dba4de",
+        "title": "Sonar CEO：AI 软件工厂仍需人类协助",
+        "summary": "据 TechCrunch 报道，Sonar CEO Tariq Shaukat 在大会开场演讲中指出 AI 驱动开发中的一个日益突出的问题：对生成代码的信心。",
+        "background": "报道聚焦于 AI 生成代码的可信度问题，未提供具体数据或解决方案细节。",
+        "importance": "触及 AI 编程落地的核心信任问题，但属于会议观点而非实证结论。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_6bf944a92fe45cf57731"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_eba9e27085459779132c",
+      "title": "Devin Gets a GPU",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-02T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1a5ad546bcdd5e67cab6",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_cce3ba9635b9d658ca68"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cce3ba9635b9d658ca68",
+          "article_id": "art_d7b36b1008b5f27e1280d4ad",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/devin-gets-a-gpu",
+          "fetched_at": "2026-12-02T19:29:34.388135Z",
+          "published_at": "2026-12-02T08:00:00Z",
+          "title": "Devin Gets a GPU",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re launching GPU support for Devin’s Cloud VMs."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_eba9e27085459779132c",
+        "title": "Devin 云虚拟机获得 GPU 支持",
+        "summary": "据 Windsurf/Devin 发布方公告，其今日为 Devin 的云虚拟机推出 GPU 支持。",
+        "background": "云虚拟机 GPU 支持通常用于加速模型训练或推理类工作负载；公告未说明可用范围或限制。",
+        "importance": "对使用 Devin 进行 GPU 相关任务的开发者有实用性，但细节有限。",
+        "score": 5,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_cce3ba9635b9d658ca68"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_b338c4494e3f58efdcb8",
+      "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-02T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_52c06e9fae274fdef1ff",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_33751df3309a117699a3"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_61f161859a794f0c7238",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_762acd1995060732bc72"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_33751df3309a117699a3",
+          "article_id": "art_749e64eba150975d700954e4",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00003",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Sparse autoencoders (SAEs) have produced important insights in language model interpretability, but their utility on transformers trained on scientific data remains underexplored."
+        },
+        {
+          "evidence_id": "ev_762acd1995060732bc72",
+          "article_id": "art_749e64eba150975d700954e4",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.00003",
+          "fetched_at": "2026-12-02T15:39:28.593929Z",
+          "published_at": "2026-12-02T05:00:00Z",
+          "title": "Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We find a depth-stratified context representation: context-specific features grow 3.8-fold from early to late layer (57 $\\to$ 215 Bonferroni-significant), mirroring the late-layer concentration of high-level features in language model SAEs."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_b338c4494e3f58efdcb8",
+        "title": "稀疏自编码器在染色质基础模型中发现因果、谱系特异的上下文特征",
+        "summary": "预印本作者报告称，稀疏自编码器在科学数据训练的 transformer 上仍具解释价值，并发现深度分层的上下文表示：上下文特异特征从早期到晚期层增长 3.8 倍（57 到 215 个 Bonferroni 显著特征）。",
+        "background": "稀疏自编码器（SAE）此前主要用于语言模型可解释性；染色质基础模型是在基因组数据上训练的 transformer。上述数字为作者在预印本中的报告。",
+        "importance": "将可解释性方法扩展到生物基础模型，对相关研究有参考价值，但属初步结果。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_33751df3309a117699a3",
+          "ev_762acd1995060732bc72"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "AI 编程工具生态持续扩展，同时业界对生成代码可信度的讨论同步出现。",
+      "event_ids": [
+        "evt_eba9e27085459779132c",
+        "evt_acab04bbb69d78dba4de"
+      ]
+    }
+  ],
+  "version": "103013-64c16892f3c2"
+}
