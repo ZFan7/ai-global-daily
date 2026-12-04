@@ -1,7 +1,121 @@
 {
-  "updated_at": "2026-12-03T22:46:21.633977Z",
-  "collected_at": "2026-12-03T22:46:21.633977Z",
+  "updated_at": "2026-12-04T01:17:17.784430Z",
+  "collected_at": "2026-12-04T01:17:17.784430Z",
   "articles": [
+    {
+      "event_id": "evt_13534ccf14e186ead444",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-04T00:35:52Z",
+      "event_at": null,
+      "updated_at": "2026-12-04T00:35:58Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b69991ba85a2bf9f0049",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e9fd38946eb726b2bd3c"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e9fd38946eb726b2bd3c",
+          "article_id": "art_458d16cbba8b2a9d7539fefa",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "fetched_at": "2026-12-04T01:17:17.784430Z",
+          "published_at": "2026-12-04T00:35:52Z",
+          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_821c3f2ef53f240278a3",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-04T00:14:12Z",
+      "event_at": null,
+      "updated_at": "2026-12-04T01:08:28Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e04cfa188811fcc6d9ce",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f986f602324fbf468916"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f986f602324fbf468916",
+          "article_id": "art_e8cc8d69a1654c133c3bf1a5",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "fetched_at": "2026-12-04T01:17:17.784430Z",
+          "published_at": "2026-12-04T00:14:12Z",
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“Jensen Huang, in my view, demonstrably lied to Congress,” Senator Elizabeth Warren told a reporter for MS NOW."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a1ca2050af4eb6b1b41c",
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-03T23:47:58Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bb9a6666599cc46151e9",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_0c1219271ef6206d0659"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0c1219271ef6206d0659",
+          "article_id": "art_ffd7ee15e29c5e6136beec30",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "fetched_at": "2026-12-04T01:17:17.784430Z",
+          "published_at": "2026-12-03T23:47:58Z",
+          "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "In your organization or repository Settings , click Copilot , then Code review , and turn on Dependency vulnerabilities , License compliance , or both."
+        }
+      ]
+    },
     {
       "event_id": "evt_449794978071707bd864",
       "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
@@ -607,6 +721,44 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Ahmed Bashir, CTO of enterprise software firm DevRev, believes the line between assistance and autonomy should be less of a hard boundary and strike more of a balance between two complementary modes of AI work, which he calls teammates and operators."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_571bb058fc94748a4f66",
+      "title": "How Cognition is preparing for the cryptographic future",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-03T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_2dfd64cacace55d748cd",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d9452ee48deb7a4a55f3"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d9452ee48deb7a4a55f3",
+          "article_id": "art_0c2c5964ae995605a902711d",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/preparing-for-the-cryptographic-future",
+          "fetched_at": "2026-12-04T01:17:17.784430Z",
+          "published_at": "2026-12-03T08:00:00Z",
+          "title": "How Cognition is preparing for the cryptographic future",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Even before these announcements, Cognition was preparing for the transition to post-quantum cryptography."
         }
       ]
     },
@@ -1811,7 +1963,7 @@
       "status": "verified_primary",
       "published_at": "2026-12-02T00:00:00Z",
       "event_at": null,
-      "updated_at": "2026-12-03T03:17:19.526000Z",
+      "updated_at": "2026-12-03T23:14:46.823000Z",
       "material_update_at": null,
       "facts": [
         {
@@ -2502,71 +2654,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -2574,23 +2726,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -2598,23 +2750,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -2622,159 +2774,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "collected": 2,
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "collected": 1,
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "degraded",
       "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×3",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -2782,7 +2934,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -2790,7 +2942,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -2798,27 +2950,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-03T22:46:21.633977Z",
+      "checked_at": "2026-12-04T01:17:17.784430Z",
       "status": "ok",
       "detail": "",
-      "collected": 10,
-      "last_success_at": "2026-12-03T22:46:21.633977Z"
+      "collected": 12,
+      "last_success_at": "2026-12-04T01:17:17.784430Z"
     }
   ],
   "usage": {
