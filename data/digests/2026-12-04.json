@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T02:26:10.403783+00:00",
+  "window_start": "2026-12-03T00:17:00+00:00",
+  "window_end": "2026-12-04T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "d103dd7cfffdda64f58c14af12d3639c7a8c4991ec4139b32cfe54f93128efb1",
+  "overview": [
+    "evt_8e760d7ef3147c5270c6",
+    "evt_226dc11f637ddc9f6726",
+    "evt_81c05a26b6f7c4c70cac",
+    "evt_93884fa89fb81c4c011b",
+    "evt_a1ca2050af4eb6b1b41c"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_226dc11f637ddc9f6726",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-03T21:38:30Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0a47e8af79c5fadcd446",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_22c8f6b0b03b8eaa20e1"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_22c8f6b0b03b8eaa20e1",
+          "article_id": "art_a644c4e08a673cd6018e24b0",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+          "fetched_at": "2026-12-03T22:46:21.633977Z",
+          "published_at": "2026-12-03T21:38:30Z",
+          "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amazon has begun requiring that AI-enabled children’s toys go through an “enhanced safety listing compliance” pre-approval process before they can be sold on the platform."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_226dc11f637ddc9f6726",
+        "title": "AI 玩具教孩子刀具与性内容后，亚马逊收紧安全规则",
+        "summary": "据 Ars Technica 报道，亚马逊已开始要求 AI 儿童玩具在平台上销售前通过“增强型安全上架合规”预审批流程。",
+        "background": "报道称该要求针对 AI 儿童玩具的上架前合规审查，具体审查标准未在摘录中说明。",
+        "importance": "平台对 AI 儿童玩具加强上架前审查，可能影响相关品类卖家的合规流程。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_22c8f6b0b03b8eaa20e1"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_8e760d7ef3147c5270c6",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-03T19:52:11Z",
+      "event_at": null,
+      "updated_at": "2026-12-03T19:52:19Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9749aa1d9b9e94d9ad43",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ffc607fbadf66ea2df2f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ffc607fbadf66ea2df2f",
+          "article_id": "art_6c88cc0705e85188ea43fc17",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+          "fetched_at": "2026-12-03T21:05:29.521537Z",
+          "published_at": "2026-12-03T19:52:11Z",
+          "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Nvidia CEO Jensen Huang was questioned aggressively by the Senate Banking Committee on Thursday over how his company’s powerful chips wound up in China in violation of export bans."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_8e760d7ef3147c5270c6",
+        "title": "英伟达 CEO 黄仁勋将芯片走私归咎于供应链“泄漏”",
+        "summary": "据 TechCrunch 报道，英伟达 CEO Jensen Huang 周四在参议院银行委员会就该公司芯片违反出口禁令流入中国一事受到严厉质询，并将芯片走私归咎于供应链“泄漏”。",
+        "background": "报道涉及美国芯片出口禁令与供应链管控问题，具体质询内容与“泄漏”细节未在摘录中展开。",
+        "importance": "出口管制与供应链合规是 AI 芯片行业的重要议题，该事件可能影响监管关注度。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_ffc607fbadf66ea2df2f"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_81c05a26b6f7c4c70cac",
+      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-03T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7ec91a836ba58a63ddac",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_de4f1d1abc40a352ea2a"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_de4f1d1abc40a352ea2a",
+          "article_id": "art_5117fd0ec4d0a219b71ded21",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.02459",
+          "fetched_at": "2026-12-03T07:02:55.688383Z",
+          "published_at": "2026-12-03T05:00:00Z",
+          "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_81c05a26b6f7c4c70cac",
+        "title": "Born Attention is Linear：精确亚二次注意力与量子测量下的常数状态推理",
+        "summary": "一篇预印本指出，Softmax 注意力因指数核没有有限特征映射而在序列长度上代价为 O(T^2)，线性时间变体只是对其近似；该文提出精确亚二次注意力与常数状态推理。",
+        "background": "Softmax 注意力的二次复杂度是长序列建模的瓶颈，线性注意力变体通常以近似换取效率；该预印本声称可在保持精确性的同时实现亚二次复杂度，但尚待同行评审验证。",
+        "importance": "若方法成立，可能影响长序列模型效率，但当前仅为预印本，需谨慎看待。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_de4f1d1abc40a352ea2a"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_821c3f2ef53f240278a3",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-04T00:14:12Z",
+      "event_at": null,
+      "updated_at": "2026-12-04T01:08:28Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e04cfa188811fcc6d9ce",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f986f602324fbf468916"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f986f602324fbf468916",
+          "article_id": "art_e8cc8d69a1654c133c3bf1a5",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "fetched_at": "2026-12-04T01:17:17.784430Z",
+          "published_at": "2026-12-04T00:14:12Z",
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“Jensen Huang, in my view, demonstrably lied to Congress,” Senator Elizabeth Warren told a reporter for MS NOW."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_821c3f2ef53f240278a3",
+        "title": "沃伦称黄仁勋向国会撒谎应被起诉",
+        "summary": "据 TechCrunch 报道，参议员 Elizabeth Warren 对 MS NOW 记者称，她认为 Jensen Huang“明显向国会撒谎”。",
+        "background": "该表述为参议员的个人指控，报道未提供国会作证的具体内容或法律程序信息。",
+        "importance": "涉及英伟达高管与国会关系，但当前仅为政治人物表态，事实需进一步核实。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_f986f602324fbf468916"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_93884fa89fb81c4c011b",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-04T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d6368529fc85d211e25d",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_99d92b91298ec86d606b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_99d92b91298ec86d606b",
+          "article_id": "art_5eca8860eaebf67e99754b5d",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/qwen4",
+          "fetched_at": "2026-12-04T02:24:39.725645Z",
+          "published_at": "2026-12-04T00:00:00Z",
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Image-Text-to-Text • 57B • Updated 30 minutes ago • 12 • 226"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_93884fa89fb81c4c011b",
+        "title": "欢迎 Qwen 4：端侧前沿智能",
+        "summary": "Hugging Face 页面显示一个图像-文本到文本模型，规模 57B，更新于 30 分钟前，页面标注 12 和 226；标题称其为 Qwen 4 并强调端侧智能。",
+        "background": "该条目来自模型托管页面，摘录仅包含模型类型、规模与更新时间等元数据，未提供能力评测或端侧部署细节。",
+        "importance": "新模型发布对开发者有潜在价值，但当前证据仅为页面元数据，实际能力未知。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_99d92b91298ec86d606b"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_a1ca2050af4eb6b1b41c",
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-03T23:47:58Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bb9a6666599cc46151e9",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_0c1219271ef6206d0659"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0c1219271ef6206d0659",
+          "article_id": "art_ffd7ee15e29c5e6136beec30",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+          "fetched_at": "2026-12-04T01:17:17.784430Z",
+          "published_at": "2026-12-03T23:47:58Z",
+          "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "In your organization or repository Settings , click Copilot , then Code review , and turn on Dependency vulnerabilities , License compliance , or both."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_a1ca2050af4eb6b1b41c",
+        "title": "Copilot 代码审查：依赖漏洞与许可证合规扫描",
+        "summary": "GitHub Copilot 文档称，在组织或仓库设置中点击 Copilot，再点击 Code review，可开启依赖漏洞、许可证合规或两者。",
+        "background": "该功能为 Copilot 代码审查增加依赖漏洞与许可证合规扫描选项，具体覆盖范围与限制未在摘录中说明。",
+        "importance": "对使用 Copilot 的团队具有实用价值，属于功能扩展而非突破性创新。",
+        "score": 5,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_0c1219271ef6206d0659"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_6f88a35fe77086541fe0",
+      "title": "Could AI be used to predict pregnancy complications?",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-03T22:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_84a5ae5c89ceef84ba4e",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_42cdddca2208c50b5feb"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_42cdddca2208c50b5feb",
+          "article_id": "art_12d55e7e931a1f396931bb60",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+          "fetched_at": "2026-12-03T22:46:21.633977Z",
+          "published_at": "2026-12-03T22:00:00Z",
+          "title": "Could AI be used to predict pregnancy complications?",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A team of researchers from MIT’s Abdul Latif Jameel Clinic for Machine Learning in Health (MIT Jameel Clinic) and Kaiser Permanente Northern California recently explored whether AI could be used to more accurately detect risk to mothers during pregnancy."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_6f88a35fe77086541fe0",
+        "title": "AI 能否用于预测妊娠并发症？",
+        "summary": "据 MIT News 报道，MIT Jameel Clinic 与 Kaiser Permanente Northern California 的研究人员近期探索了 AI 能否更准确地检测孕期母亲面临的风险。",
+        "background": "报道仅说明研究探索方向，未给出方法、数据或结果。",
+        "importance": "医疗 AI 应用探索具有潜在社会价值，但当前仅为研究启动层面的信息。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_42cdddca2208c50b5feb"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_c39da29d033c2cfcb678",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-03T20:05:47Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bf921f6a4762818322a1",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_1c9219cc3c1ef183ebe2"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1c9219cc3c1ef183ebe2",
+          "article_id": "art_3a8c722919c513c8a9b4c0f4",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+          "fetched_at": "2026-12-03T21:05:29.521537Z",
+          "published_at": "2026-12-03T20:05:47Z",
+          "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "For example, you can ask Copilot to implement an Azure DevOps work item, or have it find out why a test failed in Cypress Cloud and fix the code in the same session."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c39da29d033c2cfcb678",
+        "title": "将 Azure DevOps、Trello、Cypress 等连接至 Copilot",
+        "summary": "GitHub Copilot 文档举例称，可以要求 Copilot 实现一个 Azure DevOps 工作项，或让它查明 Cypress Cloud 中测试失败的原因并在同一会话中修复代码。",
+        "background": "该功能将 Copilot 与外部开发工具连接，支持跨工具的任务执行与调试；具体集成范围与限制未在摘录中说明。",
+        "importance": "扩展 Copilot 的工作流集成能力，对开发者日常使用有实际意义。",
+        "score": 5,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_1c9219cc3c1ef183ebe2"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_17ce735695ecd0ebabf5",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-03T19:59:55Z",
+      "event_at": null,
+      "updated_at": "2026-12-03T20:09:51Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ceca7ebcaac6bc54c6a0",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5156868b2b57fa29b657"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5156868b2b57fa29b657",
+          "article_id": "art_d2473b0fef1d2773184b2148",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+          "fetched_at": "2026-12-03T21:05:29.521537Z",
+          "published_at": "2026-12-03T19:59:55Z",
+          "title": "The most important indicator in AI hasn’t turned red yet",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The AI industry has been reeling in the wake of Nvidia’s scandals, raising concerns about a bubble-popping moment for the economics of GPUs."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_17ce735695ecd0ebabf5",
+        "title": "AI 行业最重要的指标尚未转红",
+        "summary": "据 TechCrunch 报道，在英伟达相关风波之后，AI 行业持续震荡，引发了对 GPU 经济出现泡沫破裂时刻的担忧；报道称 AI 行业最重要的指标尚未转红。",
+        "background": "报道提及 GPU 经济与泡沫担忧，但未给出具体指标定义或数据。",
+        "importance": "该报道以媒体观察呈现行业情绪，未提供可独立核实的指标数据，影响判断需谨慎。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_5156868b2b57fa29b657"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "英伟达相关的国会质询与参议员指控同时出现，显示芯片出口管制与高管作证正受到更多政治关注，但相关指控仍属表态层面。",
+      "event_ids": [
+        "evt_8e760d7ef3147c5270c6",
+        "evt_821c3f2ef53f240278a3",
+        "evt_17ce735695ecd0ebabf5"
+      ]
+    },
+    {
+      "text": "Copilot 同时扩展代码审查合规扫描与外部工具集成，反映编码助手正从补全向工作流与治理环节延伸。",
+      "event_ids": [
+        "evt_a1ca2050af4eb6b1b41c",
+        "evt_c39da29d033c2cfcb678"
+      ]
+    }
+  ],
+  "version": "102610-d103dd7cfffd"
+}
