@@ -1,7 +1,335 @@
 {
-  "updated_at": "2026-12-04T17:53:03.120819Z",
-  "collected_at": "2026-12-04T17:53:03.120819Z",
+  "updated_at": "2026-12-05T00:52:05.659652Z",
+  "collected_at": "2026-12-05T00:52:05.659652Z",
   "articles": [
+    {
+      "event_id": "evt_71ac86085c27047822b8",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-05T00:14:47Z",
+      "event_at": null,
+      "updated_at": "2026-12-05T00:14:57Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f590e242b3fe90bfe86d",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c4dd9bd2f4274c4df0b3"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c4dd9bd2f4274c4df0b3",
+          "article_id": "art_8070e13f8298167de8bf94c6",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-05T00:14:47Z",
+          "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4082fc28046be04c41f7",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-04T22:38:42Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7dab2b970aae73f4256e",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_ad05b2145aac959b2668"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_90fee4522df914426fe3",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_8fe321f48026a81d1686"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ad05b2145aac959b2668",
+          "article_id": "art_7f08f357c5049ee74ec785fc",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-04T22:38:42Z",
+          "title": "Copilot usage metrics API adds user pull request activity",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations."
+        },
+        {
+          "evidence_id": "ev_8fe321f48026a81d1686",
+          "article_id": "art_7f08f357c5049ee74ec785fc",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-04T22:38:42Z",
+          "title": "Copilot usage metrics API adds user pull request activity",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Per-user counts let you compare pull request throughput and Copilot-assisted work across users and teams without combining data from separate API calls."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bfe72be4ede730b5c534",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-04T22:07:35Z",
+      "event_at": null,
+      "updated_at": "2026-12-04T22:07:39Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4f0069cff9315bff06a7",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_8c6713c703f342249b4e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_8c6713c703f342249b4e",
+          "article_id": "art_805c523ed4bf278e45997c6b",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-04T22:07:35Z",
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The Taiwanese chip giant, the world’s leading maker of advanced chips, is here to provide."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8925326f5971091dc454",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-04T21:02:42Z",
+      "event_at": null,
+      "updated_at": "2026-12-04T22:57:06Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1979345baac93eee8023",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0f3b9165ec8f69b61558"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0f3b9165ec8f69b61558",
+          "article_id": "art_01d91e532b58ddf318b4485a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-04T21:02:42Z",
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "An independent evaluator chosen by OpenAI to test the safety of its models last month said the frontier lab is not living up to its promises of access during the pilot program."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_cd69c059bc93c97e9613",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-04T20:53:47Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_cba0647bcca7258fc2cf",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_3efe9f235220c9c242c3"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3efe9f235220c9c242c3",
+          "article_id": "art_ed6a9f1f59f67f23ac393f77",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-04T20:53:47Z",
+          "title": "GitHub Copilot in VS Code, November 2026 releases",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "This changelog highlights key updates from VS Code v1.145 , v1.146 , v1.147 , and v1.148 , shipped throughout November 2026."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c5f7f02f3dba19ea05d5",
+      "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-04T20:37:49Z",
+      "event_at": null,
+      "updated_at": "2026-12-04T21:40:19Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_96b461d9323ad85b577c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0ade644beb1b15a9b1ff"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0ade644beb1b15a9b1ff",
+          "article_id": "art_7de95de3e09f202aba8ce340",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-04T20:37:49Z",
+          "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A third co-founder, Arjun Sethi, has also departed Foundation despite his venture capital firm Tribe Capital being the startup’s lead investor, according to CNBC."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_03b3b5ffe0590ddd72db",
+      "title": "Ars Live: How to make sure AI benefits society",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-04T19:48:39Z",
+      "event_at": null,
+      "updated_at": "2026-12-04T19:51:02Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_87e04fd2dc907563e10a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e95b0d04660703ef80f3"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e95b0d04660703ef80f3",
+          "article_id": "art_f2210d108895ddbade991339",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-04T19:48:39Z",
+          "title": "Ars Live: How to make sure AI benefits society",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On December 8, Ars will be fortunate to have Alondra Nelson share her thoughts on what might be done to better align AI developments with the needs of society."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_81d2084919df3a202fd0",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-04T18:52:15Z",
+      "event_at": null,
+      "updated_at": "2026-12-04T20:41:21Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d89ee4de8a6202ff1ebe",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d3ec608875cb816a6606"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d3ec608875cb816a6606",
+          "article_id": "art_d62c8719f3858e8cd1519689",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+          "fetched_at": "2026-12-05T00:52:05.659652Z",
+          "published_at": "2026-12-04T18:52:15Z",
+          "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Containment is so important because when it fails, the mess just keeps getting bigger."
+        }
+      ]
+    },
     {
       "event_id": "evt_55ce423c74c4d94d16ab",
       "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
@@ -109,7 +437,7 @@
       "status": "reported",
       "published_at": "2026-12-04T13:00:00Z",
       "event_at": null,
-      "updated_at": null,
+      "updated_at": "2026-12-04T18:26:19Z",
       "material_update_at": null,
       "facts": [
         {
@@ -3321,71 +3649,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "collected": 0,
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -3393,23 +3721,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -3417,23 +3745,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "collected": 0,
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -3441,159 +3769,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "collected": 0,
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
-      "status": "degraded",
-      "detail": "source time limit reached ×1",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
+      "status": "unavailable",
+      "detail": "request failed (ReadTimeout)",
       "collected": 0,
       "last_success_at": "2026-12-04T17:53:03.120819Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
-      "status": "degraded",
-      "detail": "URL outside source allowlist ×3",
-      "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
-    },
-    {
-      "source_id": "china-cac",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
-      "status": "degraded",
-      "detail": "article title does not match the listing ×2",
-      "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
-    },
-    {
-      "source_id": "oecd-ai",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
+    },
+    {
+      "source_id": "china-cac",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×2",
+      "collected": 0,
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
+    },
+    {
+      "source_id": "oecd-ai",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -3601,7 +3929,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -3609,7 +3937,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -3617,27 +3945,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-04T17:53:03.120819Z",
+      "checked_at": "2026-12-05T00:52:05.659652Z",
       "status": "ok",
       "detail": "",
-      "collected": 6,
-      "last_success_at": "2026-12-04T17:53:03.120819Z"
+      "collected": 5,
+      "last_success_at": "2026-12-05T00:52:05.659652Z"
     }
   ],
   "usage": {
