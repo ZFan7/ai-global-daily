@@ -1,7 +1,83 @@
 {
-  "updated_at": "2026-12-05T17:54:21.163673Z",
-  "collected_at": "2026-12-05T17:54:21.163673Z",
+  "updated_at": "2026-12-05T23:58:56.850288Z",
+  "collected_at": "2026-12-05T23:58:56.850288Z",
   "articles": [
+    {
+      "event_id": "evt_2d947f209692e51d2c49",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-05T20:22:40Z",
+      "event_at": null,
+      "updated_at": "2026-12-05T23:06:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e6d1fe7158b56db677ce",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_cd8a20a85464400b5cec"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cd8a20a85464400b5cec",
+          "article_id": "art_30dcb36e482c6904992c35d6",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "fetched_at": "2026-12-05T23:58:56.850288Z",
+          "published_at": "2026-12-05T20:22:40Z",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "They said researchers at both companies had “separately found weaknesses in some of the cryptography that protects the internet.” However, they said these weaknesses “are in the underlying mathematics and have always existed,” and that their discoveries “aren’t an immediate thre…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_72b55e8f91d74bdec941",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-05T18:51:03Z",
+      "event_at": null,
+      "updated_at": "2026-12-05T18:51:11Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_42abe657b22fa95fe386",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0f74a7be211a2ea3a8a1"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0f74a7be211a2ea3a8a1",
+          "article_id": "art_5b5935909a68680576d4b613",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "fetched_at": "2026-12-05T23:58:56.850288Z",
+          "published_at": "2026-12-05T18:51:03Z",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists."
+        }
+      ]
+    },
     {
       "event_id": "evt_939a41805baff511ae56",
       "title": "Jensen Huang does not recall",
@@ -9,7 +85,7 @@
       "status": "reported",
       "published_at": "2026-12-05T16:45:11Z",
       "event_at": null,
-      "updated_at": "2026-12-05T17:29:02Z",
+      "updated_at": "2026-12-05T23:10:23Z",
       "material_update_at": null,
       "facts": [
         {
@@ -123,7 +199,7 @@
       "status": "verified_primary",
       "published_at": "2026-12-05T00:00:00Z",
       "event_at": null,
-      "updated_at": "2026-12-05T17:20:17.324000Z",
+      "updated_at": "2026-12-05T19:47:04.749000Z",
       "material_update_at": null,
       "facts": [
         {
@@ -3763,71 +3839,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -3835,23 +3911,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -3859,23 +3935,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -3883,159 +3959,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "collected": 0,
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
-      "status": "unavailable",
-      "detail": "request failed (ReadTimeout)",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
+      "status": "degraded",
+      "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-05T08:57:15.526400Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×3",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -4043,7 +4119,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -4051,7 +4127,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -4059,27 +4135,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "collected": 0,
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-05T17:54:21.163673Z",
+      "checked_at": "2026-12-05T23:58:56.850288Z",
       "status": "ok",
       "detail": "",
-      "collected": 6,
-      "last_success_at": "2026-12-05T17:54:21.163673Z"
+      "collected": 5,
+      "last_success_at": "2026-12-05T23:58:56.850288Z"
     }
   ],
   "usage": {
