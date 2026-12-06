@@ -1,0 +1,235 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:27:05.104319+00:00",
+  "window_start": "2026-12-05T00:17:00+00:00",
+  "window_end": "2026-12-06T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "c1005e37d42ed15fcc8f52513f1ca9bee49dbf3ee3e46da2d5d52a6216fc6e08",
+  "overview": [
+    "evt_2d947f209692e51d2c49",
+    "evt_72b55e8f91d74bdec941",
+    "evt_939a41805baff511ae56",
+    "evt_91c05377d1384d537388"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_2d947f209692e51d2c49",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-05T20:22:40Z",
+      "event_at": null,
+      "updated_at": "2026-12-05T23:06:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e6d1fe7158b56db677ce",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_cd8a20a85464400b5cec"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cd8a20a85464400b5cec",
+          "article_id": "art_30dcb36e482c6904992c35d6",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "fetched_at": "2026-12-05T23:58:56.850288Z",
+          "published_at": "2026-12-05T20:22:40Z",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "They said researchers at both companies had “separately found weaknesses in some of the cryptography that protects the internet.” However, they said these weaknesses “are in the underlying mathematics and have always existed,” and that their discoveries “aren’t an immediate thre…"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_2d947f209692e51d2c49",
+        "title": "OpenAI 与 Anthropic 称新发现的密码学漏洞“并非迫在眉睫的威胁”",
+        "summary": "据媒体报道，OpenAI 与 Anthropic 表示，两家公司的研究人员“分别发现了保护互联网的部分密码学存在弱点”；他们同时称这些弱点“存在于底层数学之中，且一直存在”，其发现“并非迫在眉睫的威胁”。",
+        "background": "密码学是保护互联网通信的基础技术；报道中提到的弱点被归因于底层数学层面，而非某个具体实现。",
+        "importance": "可能影响",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_cd8a20a85464400b5cec"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_72b55e8f91d74bdec941",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-05T18:51:03Z",
+      "event_at": null,
+      "updated_at": "2026-12-05T18:51:11Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_42abe657b22fa95fe386",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0f74a7be211a2ea3a8a1"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0f74a7be211a2ea3a8a1",
+          "article_id": "art_5b5935909a68680576d4b613",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "fetched_at": "2026-12-05T23:58:56.850288Z",
+          "published_at": "2026-12-05T18:51:03Z",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Instead, YouTube said it will exclude any music that’s “fully AI” when it pays out subscription revenue to artists."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_72b55e8f91d74bdec941",
+        "title": "YouTube 称将把“完全由 AI 生成”的曲目排除在订阅分成之外",
+        "summary": "据媒体报道，YouTube 表示在向艺人支付订阅收入时，将排除任何“完全由 AI”生成的音乐。",
+        "background": "订阅分成是平台向音乐创作者分配订阅收入的方式；报道所述规则针对“完全由 AI”生成的音乐。",
+        "importance": "可能影响",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_0f74a7be211a2ea3a8a1"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_939a41805baff511ae56",
+      "title": "Jensen Huang does not recall",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-05T16:45:11Z",
+      "event_at": null,
+      "updated_at": "2026-12-05T23:10:23Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_389916c75d0056a79eb2",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0e3c03ab0557af80192c"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0e3c03ab0557af80192c",
+          "article_id": "art_d713d88d2fef15b8559f3bec",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "fetched_at": "2026-12-05T17:54:21.163673Z",
+          "published_at": "2026-12-05T16:45:11Z",
+          "title": "Jensen Huang does not recall",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door testimony with the House Foreign Affairs Committee, according to a new statement from the committee."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_939a41805baff511ae56",
+        "title": "黄仁勋称“不记得”",
+        "summary": "据媒体报道，众议院外交事务委员会发布的新声明称，Nvidia CEO 黄仁勋在向该委员会作闭门作证时，138 次表示“我不记得”，122 次表示“我不知道”。",
+        "background": "闭门作证指非公开的委员会问询；报道中的次数来自委员会声明。",
+        "importance": "值得关注",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_0e3c03ab0557af80192c"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_91c05377d1384d537388",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-05T01:29:08Z",
+      "event_at": null,
+      "updated_at": "2026-12-05T06:51:14Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_65ab4d970ee1b3409ad2",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5dfd9b16b0aeda1d018a"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5dfd9b16b0aeda1d018a",
+          "article_id": "art_39c310c23ba3fb012435f791",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "fetched_at": "2026-12-05T01:31:59.024591Z",
+          "published_at": "2026-12-05T01:29:08Z",
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_91c05377d1384d537388",
+        "title": "Nvidia 在新 SEC 文件中将问题归咎于自身高管，黄仁勋调查仍在继续",
+        "summary": "据媒体报道，Nvidia 于周五正式错过了提交 10-Q 的常规截止期限；10-Q 是上市公司向 SEC 提交的季度财务报告。",
+        "background": "10-Q 是上市公司向美国证券交易委员会提交的季度财务报告；报道称 Nvidia 错过了该报告的常规提交期限。",
+        "importance": "值得关注",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_5dfd9b16b0aeda1d018a"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "上述事件均来自媒体报道，相关说法应视为发布方或媒体的表述，而非独立证实。",
+      "event_ids": [
+        "evt_2d947f209692e51d2c49",
+        "evt_72b55e8f91d74bdec941",
+        "evt_939a41805baff511ae56",
+        "evt_91c05377d1384d537388"
+      ]
+    },
+    {
+      "text": "Nvidia 相关的两条报道分别涉及黄仁勋的闭门作证表述和公司错过 10-Q 提交期限，二者在证据中未显示直接因果关系。",
+      "event_ids": [
+        "evt_939a41805baff511ae56",
+        "evt_91c05377d1384d537388"
+      ]
+    }
+  ],
+  "version": "152705-c1005e37d42e"
+}
