@@ -1,7 +1,83 @@
 {
-  "updated_at": "2026-12-06T22:55:05.935165Z",
-  "collected_at": "2026-12-06T22:55:05.935165Z",
+  "updated_at": "2026-12-07T04:11:17.668194Z",
+  "collected_at": "2026-12-07T04:11:17.668194Z",
   "articles": [
+    {
+      "event_id": "evt_97d5ef067f040e59b3bc",
+      "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+      "category": "industry",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T03:33:51Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0df1c1b24a410b38d51e",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_574db37883fc07545265"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_574db37883fc07545265",
+          "article_id": "art_2323aa117850a9b9bf55fc38",
+          "source_id": "meta-newsroom",
+          "url": "https://about.fb.com/news/2026/12/one-year-update-on-metas-compliance-with-australias-social-media-ban/",
+          "fetched_at": "2026-12-07T04:11:17.668194Z",
+          "published_at": "2026-12-07T03:33:51Z",
+          "title": "One-year update on Meta’s compliance with Australia’s social media ban",
+          "source_name": "Meta Newsroom",
+          "tier": "S",
+          "publisher": "meta",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Ahead of the first anniversary of Australia’s social media ban on 10 December, we’re sharing our latest account removal figures and the improvements we’ve made this year."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_50836b8218ae8a1dce42",
+      "title": "Multiplayer Agents Everywhere you Work",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4ff9eeaaacb036f164fa",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_51dd501b1aefb98e7ad9"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_51dd501b1aefb98e7ad9",
+          "article_id": "art_e905cdda43e51be50f0679ba",
+          "source_id": "cursor",
+          "url": "https://cursor.com/changelog/multiplayer-slack",
+          "fetched_at": "2026-12-07T04:11:17.668194Z",
+          "published_at": "2026-12-07T00:00:00Z",
+          "title": "Multiplayer Agents Everywhere you Work",
+          "source_name": "Cursor Changelog",
+          "tier": "S",
+          "publisher": "cursor",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Cloud Agents are now built for multiplayer teamwork and steering by default."
+        }
+      ]
+    },
     {
       "event_id": "evt_791cfc61f5ea1275b991",
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -3991,71 +4067,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "collected": 1,
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -4063,47 +4139,47 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
-      "status": "degraded",
-      "detail": "article redirected outside the configured path ×1",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "status": "unavailable",
+      "detail": "robots.txt HTTP 567",
       "collected": 0,
       "last_success_at": "2026-12-06T22:55:05.935165Z"
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -4111,159 +4187,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "collected": 1,
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
-      "status": "unavailable",
-      "detail": "request failed (ReadTimeout)",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "status": "degraded",
+      "detail": "source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-06T16:34:12.579023Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×3",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -4271,7 +4347,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -4279,7 +4355,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -4287,27 +4363,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-06T22:55:05.935165Z",
+      "checked_at": "2026-12-07T04:11:17.668194Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-06T22:55:05.935165Z"
+      "last_success_at": "2026-12-07T04:11:17.668194Z"
     }
   ],
   "usage": {
