@@ -1,7 +1,615 @@
 {
-  "updated_at": "2026-12-07T07:59:06.420149Z",
-  "collected_at": "2026-12-07T07:59:06.420149Z",
+  "updated_at": "2026-12-07T16:06:27.574986Z",
+  "collected_at": "2026-12-07T16:06:27.574986Z",
   "articles": [
+    {
+      "event_id": "evt_8f9215481f38b1a35b3d",
+      "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T16:04:49Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8f0da15c9121f52bfa5f",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6a679b16c01d5649424d"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6a679b16c01d5649424d",
+          "article_id": "art_8944fc9f4e1ae0f064ac777a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T16:04:49Z",
+          "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The Enrichment & Platform API team built it on Amazon Bedrock AgentCore , a platform to build, connect, and optimize agents at scale, with any framework or model."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_63e9c513bfd2aade6a27",
+      "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T16:03:32Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_19b6719ffbd97eeaf37d",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_cf6e8f99985879dd2986"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cf6e8f99985879dd2986",
+          "article_id": "art_3142ec775a2711920d172599",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T16:03:32Z",
+          "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we share the challenge we faced, how we use Amazon Bedrock AgentCore, the results so far, and lessons you can apply to your own agent workloads."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_913c7068d78027d5abeb",
+      "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T16:01:53Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_36d75c74b908464e4ba9",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_f4cc69ae52a7e95aee3f"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f4cc69ae52a7e95aee3f",
+          "article_id": "art_2ee4bc58a0fe0b944c84dc6f",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T16:01:53Z",
+          "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This post shows how to architect cross-agent semantic memory using the namespace system and memory strategies of AgentCore memory."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d8f920969ffa6fb716aa",
+      "title": "How Capital One associates built agentic AI skills in the AWS AI League",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T16:00:44Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1a8f65cb7eaceafce844",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_2cbb12c8f93729813685"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2cbb12c8f93729813685",
+          "article_id": "art_61c40a5b57d8529a6fc1dd1a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-capital-one-associates-built-agentic-ai-skills-in-the-aws-ai-league/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T16:00:44Z",
+          "title": "How Capital One associates built agentic AI skills in the AWS AI League",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we cover why Capital One chose the AWS AI League, how the program fits around the day job, what participants built, and what associates took away from the experience."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d85a72f14bc181e3d8d5",
+      "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T15:58:22Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e10003f24befd964aaba",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_9371770a3a347b6a1b43"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9371770a3a347b6a1b43",
+          "article_id": "art_7c5e086c3c21fe4f75623743",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/building-a-scalable-evaluation-framework-for-intelligent-document-processing-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T15:58:22Z",
+          "title": "Building a scalable evaluation framework for intelligent document processing with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "To validate intelligent document processing (IDP) output at scale, you need an evaluation framework that checks extracted data before a downstream system consumes it."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_aafa18e73c404a0bbc7f",
+      "title": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T15:57:09Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b5208f4dbf1fcd64ea70",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_cb2e974a8bf867adce24"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cb2e974a8bf867adce24",
+          "article_id": "art_e5bf00449e64563a2082d176",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/policy-documents-to-reliable-logic-with-amazon-bedrock-automated-reasoning-checks/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T15:57:09Z",
+          "title": "Policy documents to reliable logic with Amazon Bedrock Automated Reasoning checks",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Automated Reasoning checks (ARc) , a feature of Amazon Bedrock Guardrails, offered exactly that."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c0a7f8ea2055a2b3ef91",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T15:47:33Z",
+      "event_at": null,
+      "updated_at": "2026-12-07T15:47:39Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_773e0bf0a0fd6e43eed4",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ed9514153df83a952889"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ed9514153df83a952889",
+          "article_id": "art_659e4dfa9d3fb8ce6c261a06",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T15:47:33Z",
+          "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "OpenAI asked federal courts on Monday to dismiss lawsuits stemming from the Tumbler Ridge school shooting, arguing that it had no legal duty to alert law enforcement to shooter Jesse Van Rootselaar’s interactions with ChatGPT or her criminal acts."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_171a195e1d8e823a9ad6",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T14:27:44Z",
+      "event_at": null,
+      "updated_at": "2026-12-07T14:38:02Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_23fcbe91a1dcb40370d3",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6d2f9fb573ffec287a60"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6d2f9fb573ffec287a60",
+          "article_id": "art_c600d248489b5dcecec3c0a1",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T14:27:44Z",
+          "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Ircam Amplify claims its false-positive rate is below 0.02 percent, and Tidal lets artists appeal the decision if they believe their songs were incorrectly labeled as fully AI-generated."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a152f18faa69db652bf4",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T14:09:15Z",
+      "event_at": null,
+      "updated_at": "2026-12-07T14:09:22Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_96022f26765104bb9e31",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_2d60e43bee8aa25cffe2"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2d60e43bee8aa25cffe2",
+          "article_id": "art_1649b7dd8847e279a40322df",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T14:09:15Z",
+          "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Elon Musk’s Tesla said on Monday that talks to merge with his other company, SpaceX, have fallen through due to disagreements over valuations."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4049853ecd85b05c9279",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "category": "industry",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T14:00:55Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_cbb914e687eecdc51018",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_fbb8b81a15d5546aef26"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_fbb8b81a15d5546aef26",
+          "article_id": "art_007e22ecd4c3d2e0ff5715a0",
+          "source_id": "meta-newsroom",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T14:00:55Z",
+          "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+          "source_name": "Meta Newsroom",
+          "tier": "S",
+          "publisher": "meta",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "And from today, Meta’s personal AI agent is available in the EU."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20da29e941c5c8e1b5e8",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T14:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-07T14:32:15Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_db8a7cd362895528018a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_76bada0fa7832965d2dc"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_76bada0fa7832965d2dc",
+          "article_id": "art_93be3c001e0b5cd0efa6685f",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T14:00:00Z",
+          "title": "Cohere updates its open-source transcription model, launches a nano version",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bce6fcf144f3f2647591",
+      "title": "What does it mean to be a scientist in a world with AI?",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T14:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c6a9c8de3dc000134351",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_31d59c6e3f6287785f9b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_31d59c6e3f6287785f9b",
+          "article_id": "art_09471ae4077500beb96d161f",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T14:00:00Z",
+          "title": "What does it mean to be a scientist in a world with AI?",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "I think we need some brilliant work done in this area to help guide humanity into what I think will be a new human era,” he said."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c525757e72ac290a3aec",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_98b5b71ead977035423d",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ad1bba32c711a5381268"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ad1bba32c711a5381268",
+          "article_id": "art_b97fdd14b5de543712992304",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T13:10:00Z",
+          "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "To avoid it, he has a big new idea for enforcing an AI slowdown between rival labs."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e10f5f4c1892397ff27c",
+      "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T13:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bbb1d48d1bc3cb9d09a7",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d0d54fce091d20e2f819"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d0d54fce091d20e2f819",
+          "article_id": "art_42799baf7de67689bbcb0e39",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T13:00:00Z",
+          "title": "QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "One company well positioned to capitalize on the current moment of cyber anxiety is QIZ Security."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a506dd1e52fd684dd773",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T11:21:08Z",
+      "event_at": null,
+      "updated_at": "2026-12-07T14:41:47Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_aebba1249c1bec7aab24",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_144c1e503ba4f79a920c"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_144c1e503ba4f79a920c",
+          "article_id": "art_0eef94f89e043963aeb6e997",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T11:21:08Z",
+          "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“We must establish a stopping point,” he said, referring to a limit on how capable we should allow future models to get."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d0f1f7bb24da2e844861",
+      "title": "Introducing Devin Red Teaming: Attack Yourself First",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d4b75c1cba8cd495bb47",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_64148507fd1eb86d1bee"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_64148507fd1eb86d1bee",
+          "article_id": "art_851988c4d59e138871358118",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/red-teaming",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T08:00:00Z",
+          "title": "Introducing Devin Red Teaming: Attack Yourself First",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re launching Devin Red Teaming , an orchestration of agents that test your live systems like an attacker would, powered by frontier cyber models such as Claude Mythos and SWE-2.1 Cyber ."
+        }
+      ]
+    },
     {
       "event_id": "evt_033b486b540c12a54066",
       "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
@@ -295,7 +903,7 @@
       "status": "verified_primary",
       "published_at": "2026-12-07T03:33:51Z",
       "event_at": null,
-      "updated_at": null,
+      "updated_at": "2026-12-07T09:10:49Z",
       "material_update_at": null,
       "facts": [
         {
@@ -4353,71 +4961,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "collected": 2,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -4425,23 +5033,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -4449,23 +5057,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
-      "status": "ok",
-      "detail": "",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
+      "status": "degraded",
+      "detail": "article body or headline could not be extracted ×1",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -4473,159 +5081,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
-    },
-    {
-      "source_id": "stanford-hai",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
-      "status": "degraded",
-      "detail": "article title does not match the listing ×1",
-      "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
-    },
-    {
-      "source_id": "codex",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
-    },
-    {
-      "source_id": "claude-code",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
-    },
-    {
-      "source_id": "cursor",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
+    },
+    {
+      "source_id": "stanford-hai",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×1",
+      "collected": 0,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
+    },
+    {
+      "source_id": "codex",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
+    },
+    {
+      "source_id": "claude-code",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
+    },
+    {
+      "source_id": "cursor",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 1,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "collected": 1,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "collected": 6,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "degraded",
-      "detail": "source time limit reached ×1",
+      "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "degraded",
-      "detail": "URL outside source allowlist ×3",
+      "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -4633,7 +5241,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -4641,7 +5249,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -4649,27 +5257,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "collected": 2,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "collected": 1,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-07T07:59:06.420149Z",
+      "checked_at": "2026-12-07T16:06:27.574986Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-07T07:59:06.420149Z"
+      "collected": 8,
+      "last_success_at": "2026-12-07T16:06:27.574986Z"
     }
   ],
   "usage": {
