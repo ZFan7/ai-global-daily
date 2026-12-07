@@ -1,7 +1,293 @@
 {
-  "updated_at": "2026-12-07T04:11:17.668194Z",
-  "collected_at": "2026-12-07T04:11:17.668194Z",
+  "updated_at": "2026-12-07T07:59:06.420149Z",
+  "collected_at": "2026-12-07T07:59:06.420149Z",
   "articles": [
+    {
+      "event_id": "evt_033b486b540c12a54066",
+      "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-07T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_31b3f27b1b146260215a",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_5a68c1d70c64fecf402d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_501869796a423d4ec542",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_61d685824289ba901235"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5a68c1d70c64fecf402d",
+          "article_id": "art_413c1c83c426620ee80be445",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06331",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition."
+        },
+        {
+          "evidence_id": "ev_61d685824289ba901235",
+          "article_id": "art_413c1c83c426620ee80be445",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06331",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_42d1c0923681f0b3d5eb",
+      "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-07T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9f352aeeec975faf382a",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_9c377bc8f8ede2e5084a"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_f4221b9172aa0bb2f442",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_dfdd54881907c37ec316"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9c377bc8f8ede2e5084a",
+          "article_id": "art_df42cb5128f2918aece0efad",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06332",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Autoregressive large language model decoding advances one token per target-model step, leaving little parallel work within each request."
+        },
+        {
+          "evidence_id": "ev_dfdd54881907c37ec316",
+          "article_id": "art_df42cb5128f2918aece0efad",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06332",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "End-to-end evaluations across multiple target models and diverse datasets show that \\textsc{CoRe-Draft} improves over a fixed 16-token draft-length policy on average for all target models at batch size 32, with \\(12.2\\%\\)--\\(44.6\\%\\) throughput gains."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6e3d7affe7668c558114",
+      "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-07T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a1af68ba11350b32ed02",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_810e69d305e00bdc5937"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_509154906dd110052e15",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_ac68276a91d80fef1036"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_810e69d305e00bdc5937",
+          "article_id": "art_4aa4cb3e885307a6bf55df59",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06330",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization."
+        },
+        {
+          "evidence_id": "ev_ac68276a91d80fef1036",
+          "article_id": "art_4aa4cb3e885307a6bf55df59",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06330",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Experiments on Qwen3.8 and K2 Horizon show that LoD largely preserves aggregate quality."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8dc50393f82b2570b1d8",
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-07T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_cbac575d39ab65c2b338",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_43348f94516aeb236564"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_f110a4f4a53684188a4a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_cba1a11976eb80937057"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_43348f94516aeb236564",
+          "article_id": "art_dff7648d0c6aa951b9d9c72d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06323",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Alignment between a user and a personalized assistant is not a static achievement."
+        },
+        {
+          "evidence_id": "ev_cba1a11976eb80937057",
+          "article_id": "art_dff7648d0c6aa951b9d9c72d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06323",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b3818d8bd8cad5e45454",
+      "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-07T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b364b265597d9d818686",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_56d421bdf2986cf4e89e"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_56d421bdf2986cf4e89e",
+          "article_id": "art_5bf6ba9b9a78018f37f30a38",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06327",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Can a large language model autonomously perform decision analysis correctly?"
+        }
+      ]
+    },
     {
       "event_id": "evt_97d5ef067f040e59b3bc",
       "title": "One-year update on Meta’s compliance with Australia’s social media ban",
@@ -4067,71 +4353,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -4139,23 +4425,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -4163,23 +4449,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "collected": 5,
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -4187,159 +4473,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "degraded",
       "detail": "source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×3",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "degraded",
-      "detail": "article title does not match the listing ×2",
+      "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -4347,7 +4633,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -4355,7 +4641,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -4363,27 +4649,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-07T04:11:17.668194Z",
+      "checked_at": "2026-12-07T07:59:06.420149Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-07T04:11:17.668194Z"
+      "last_success_at": "2026-12-07T07:59:06.420149Z"
     }
   ],
   "usage": {
@@ -4421,6 +4707,13 @@
       "prompt_tokens": 1187,
       "completion_tokens": 800,
       "total_tokens": 1987
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "requests": 1,
+      "prompt_tokens": 1330,
+      "completion_tokens": 961,
+      "total_tokens": 2291
     }
   },
   "analysis_cache": {
@@ -4971,6 +5264,66 @@
       "category": "industry",
       "evidence_ids": [
         "ev_5dfd9b16b0aeda1d018a"
+      ]
+    },
+    "00beaedbde44ec9f0ad05826561db283e31e2ddbb81584b330d6fb15d95eabac": {
+      "event_id": "evt_50836b8218ae8a1dce42",
+      "title": "Cloud Agents 默认支持多人协作与引导",
+      "summary": "Cursor 宣布 Cloud Agents 现已默认面向多人团队协作与引导构建。",
+      "background": "Cloud Agents 是 Cursor 提供的云端代理功能；此次公告强调其默认支持多人协作与引导，但未披露具体范围与限制。",
+      "importance": "对使用 Cursor 的团队开发者可能带来协作方式变化，具体能力与限制尚待官方细节。",
+      "score": 6,
+      "category": "coding",
+      "evidence_ids": [
+        "ev_51dd501b1aefb98e7ad9"
+      ]
+    },
+    "5aaba2aff3e3322e1c080eb76a0bde81119e82209d3cafec84fa4a6f3a384272": {
+      "event_id": "evt_791cfc61f5ea1275b991",
+      "title": "Vibe-coding 创业公司 Anything 关停其 AI 应用构建器",
+      "summary": "据 TechCrunch 报道，旧金山 vibe-coding 创业公司 Anything 在以 100M 美元估值融资一年多后，关停其 AI 驱动的应用构建器。",
+      "background": "vibe-coding 指以自然语言提示驱动生成应用的开发方式；该报道仅说明公司关停产品，未给出原因。",
+      "importance": "反映 AI 应用构建器赛道竞争与商业可持续性的压力，但单一案例不足以判断行业趋势。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_e3a7f69864c2968d1e5e"
+      ]
+    },
+    "da9e931ecc5694b227bb8d4ba11b01d2eb168272254e132378a7b8738a92fdf2": {
+      "event_id": "evt_8275c74d4c9e43ee81c4",
+      "title": "SNL 调侃黄仁勋参议院听证会",
+      "summary": "据 TechCrunch 报道，周六夜现场（SNL）以小品形式开场，调侃 Nvidia CEO 黄仁勋在美国参议院的听证会。",
+      "background": "该报道属于媒体对娱乐节目的描述，未提供听证会本身的具体内容。",
+      "importance": "属于公众文化层面的关注，对开发者实用性影响有限。",
+      "score": 2,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_a8fb9611eb394f554531"
+      ]
+    },
+    "e0e0f6c4a38296ba5be53824d3bde67bc53463633e5e254386f274edade3ad6c": {
+      "event_id": "evt_29baa0fd81d043ea9962",
+      "title": "司法部长 Todd Blanche 称未见 Nvidia 犯罪证据",
+      "summary": "据 TechCrunch 报道，美国司法部长 Todd Blanche 在多个周日新闻节目中表示，他未看到 Nvidia 犯有任何罪行的证据。",
+      "background": "该表态属于官员在媒体节目上的说法，报道未说明相关调查的具体范围或结论。",
+      "importance": "涉及对 Nvidia 的监管关注，但仅为官员表态，尚无正式结论。",
+      "score": 4,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_242a957948adef1557d0"
+      ]
+    },
+    "da9977e01a45ca970753623b162264f5ead8deec5702f2a7a0e412a9819e5fc7": {
+      "event_id": "evt_b7fa0f42ebe3e2a213a9",
+      "title": "Pangram CEO 称不应假装其 AI 检测器“绝对可靠”",
+      "summary": "据 TechCrunch 报道，Pangram CEO Spero 表示，希望外界不要假装 Pangram 绝对可靠，错误可能发生。",
+      "background": "AI 文本检测器用于判断内容是否由 AI 生成；该 CEO 的表态承认检测存在出错可能。",
+      "importance": "提醒使用 AI 检测结果时需谨慎，但仅为公司负责人对自身产品的说明。",
+      "score": 4,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_a5cd348c315b9e17efe8"
       ]
     }
   }

@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T08:00:37.150386+00:00",
+  "window_start": "2026-12-06T00:17:00+00:00",
+  "window_end": "2026-12-07T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "74d9b34c2d6c85f54d55242bfc6321d8b5289e4cab183fa48355094f04bb71eb",
+  "overview": [
+    "evt_50836b8218ae8a1dce42",
+    "evt_791cfc61f5ea1275b991"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_50836b8218ae8a1dce42",
+      "title": "Multiplayer Agents Everywhere you Work",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4ff9eeaaacb036f164fa",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_51dd501b1aefb98e7ad9"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_51dd501b1aefb98e7ad9",
+          "article_id": "art_e905cdda43e51be50f0679ba",
+          "source_id": "cursor",
+          "url": "https://cursor.com/changelog/multiplayer-slack",
+          "fetched_at": "2026-12-07T04:11:17.668194Z",
+          "published_at": "2026-12-07T00:00:00Z",
+          "title": "Multiplayer Agents Everywhere you Work",
+          "source_name": "Cursor Changelog",
+          "tier": "S",
+          "publisher": "cursor",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Cloud Agents are now built for multiplayer teamwork and steering by default."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_50836b8218ae8a1dce42",
+        "title": "Cloud Agents 默认支持多人协作与引导",
+        "summary": "Cursor 宣布 Cloud Agents 现已默认面向多人团队协作与引导构建。",
+        "background": "Cloud Agents 是 Cursor 提供的云端代理功能；此次公告强调其默认支持多人协作与引导，但未披露具体范围与限制。",
+        "importance": "对使用 Cursor 的团队开发者可能带来协作方式变化，具体能力与限制尚待官方细节。",
+        "score": 6,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_51dd501b1aefb98e7ad9"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_791cfc61f5ea1275b991",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-06T21:42:49Z",
+      "event_at": null,
+      "updated_at": "2026-12-06T21:42:56Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_903382c4efc608bfedca",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e3a7f69864c2968d1e5e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e3a7f69864c2968d1e5e",
+          "article_id": "art_2a85c7e34ed3dd7f116b953c",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "fetched_at": "2026-12-06T22:55:05.935165Z",
+          "published_at": "2026-12-06T21:42:49Z",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Anything , a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_791cfc61f5ea1275b991",
+        "title": "Vibe-coding 创业公司 Anything 关停其 AI 应用构建器",
+        "summary": "据 TechCrunch 报道，旧金山 vibe-coding 创业公司 Anything 在以 100M 美元估值融资一年多后，关停其 AI 驱动的应用构建器。",
+        "background": "vibe-coding 指以自然语言提示驱动生成应用的开发方式；该报道仅说明公司关停产品，未给出原因。",
+        "importance": "反映 AI 应用构建器赛道竞争与商业可持续性的压力，但单一案例不足以判断行业趋势。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_e3a7f69864c2968d1e5e"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "Cursor 的公告未披露多人协作的具体范围与限制，实际可用性有待进一步信息。",
+      "event_ids": [
+        "evt_50836b8218ae8a1dce42"
+      ]
+    }
+  ],
+  "version": "160037-74d9b34c2d6c"
+}
