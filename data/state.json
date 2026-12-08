@@ -1,7 +1,349 @@
 {
-  "updated_at": "2026-12-08T10:53:11.722725Z",
-  "collected_at": "2026-12-08T10:53:11.722725Z",
+  "updated_at": "2026-12-08T16:34:05.452782Z",
+  "collected_at": "2026-12-08T16:34:05.452782Z",
   "articles": [
+    {
+      "event_id": "evt_9a80229da001f03db54e",
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-08T16:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-08T16:12:00Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_746ad9417f3fec311b94",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_b7bf201432819bb72953"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b7bf201432819bb72953",
+          "article_id": "art_ce34a5ed73c71f665ada362b",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T16:00:00Z",
+          "title": "Nori launches an AI agent to help families manage their everyday lives",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On Tuesday, San Francisco-based Nori launched its own take on how an agent can help families do everyday tasks like shopping, meal planning and other routines."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a9773fecd821f584c1f1",
+      "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-08T16:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_90499119c644317f7829",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_46155ee0fdad542ec6c4"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_46155ee0fdad542ec6c4",
+          "article_id": "art_3467c8ef0b54133133d5db34",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T16:00:00Z",
+          "title": "Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Against this backdrop, hardware maker Nothing is diversifying its lineup with the launch of its first AI device : a $199 pair of earbuds that can record and transcribe meetings."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_709bc3ca7aa51f4e1637",
+      "title": "Nvidia keeps finding out about chip diversion from journalists",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-08T15:47:40Z",
+      "event_at": null,
+      "updated_at": "2026-12-08T15:47:44Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_cc6e69456c316af9462c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d51a53b2da4e59a020fb"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d51a53b2da4e59a020fb",
+          "article_id": "art_67b290abbf9bd3da9a46996b",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T15:47:40Z",
+          "title": "Nvidia keeps finding out about chip diversion from journalists",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "As it turns out, lawmakers pressed Nvidia’s own general counsel, Tim Teter, on why so much of the relevant information came from newspapers, per the recently released transcript of last week’s testimony."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f769e1735c7fccf044ef",
+      "title": "Roblox brings its AI game creation tool Build to the US",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-08T15:41:08Z",
+      "event_at": null,
+      "updated_at": "2026-12-08T15:41:15Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_fc3c8ae48fed76404f2e",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_447c27c8d87fede966f8"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_447c27c8d87fede966f8",
+          "article_id": "art_8a866b97ebd47b059b1327c4",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T15:41:08Z",
+          "title": "Roblox brings its AI game creation tool Build to the US",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Roblox announced on Tuesday that it’s launching Build , its AI-powered tool for designing games on mobile devices, in the U.S."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7748dffb5b7ada15d915",
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-08T15:01:22Z",
+      "event_at": null,
+      "updated_at": "2026-12-08T15:01:31Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_47351f334e99bc703e8a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c08c8946e5366c45fb76"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c08c8946e5366c45fb76",
+          "article_id": "art_846bd283e62fe1d96591c794",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T15:01:22Z",
+          "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The New York Times filed a lawsuit against Elon Musk’s SpaceXAI on Monday evening, alleging that the Grok chatbot maker trained its AI on copyrighted works from the newspaper."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6bc135a9e5165d9901f6",
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-08T14:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_572869a657217f3a1657",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1b5da4650a1e7eea0a54"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1b5da4650a1e7eea0a54",
+          "article_id": "art_50454235b460d28e9f32effd",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T14:00:00Z",
+          "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Bites , an AI-native food ordering platform, has raised $6 million in a seed funding round led by Google Ventures to fuel its national expansion, even as the company says it doesn’t actually need the capital to grow."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7ea85da5a75888b74c3a",
+      "title": "Creative Strategies’ Research Supports AMD Full-Stack Strategy for Agentic AI",
+      "category": "chips",
+      "status": "verified_primary",
+      "published_at": "2026-12-08T13:58:52.208000Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e32e69c709965a533e0b",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_424e04319476ca50d8f0"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_424e04319476ca50d8f0",
+          "article_id": "art_6b138cfccbdce161d5775be2",
+          "source_id": "amd",
+          "url": "https://newsroom.amd.com/news/creative-strategies-research-supports-amd-full-stack-strategy/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T13:58:52.208000Z",
+          "title": "Creative Strategies’ Research Supports AMD Full-Stack Strategy for Agentic AI",
+          "source_name": "AMD Newsroom",
+          "tier": "S",
+          "publisher": "amd",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The reports from analyst Ben Bajarin offer support for the AMD full-stack strategy as enterprises look beyond simple model performance to a more nuanced infrastructure that will help them complete all their agentic AI tasks."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ca6d1869e99ddd179eb6",
+      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-08T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_20722c60e03d540a5696",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_da06a0e21c343e497365"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_da06a0e21c343e497365",
+          "article_id": "art_410b7bf0ee605a1aeff87e68",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T13:10:00Z",
+          "title": "The Download: The retro tech revival and AI’s communication problem",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Explore the retro tech going mainstream, from cassette players to mechanical keyboards, and what’s driving the revival ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e16e97ccfa5278044870",
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-08T11:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7431b10c1c4c9fcf2a4b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_8f223607e017aef77d0a"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_8f223607e017aef77d0a",
+          "article_id": "art_e197f2b6f671a6ab3dfd3cad",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "fetched_at": "2026-12-08T16:34:05.452782Z",
+          "published_at": "2026-12-08T11:00:00Z",
+          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Inco says it has since improved on DFlash, and uses that base for its AI agents, which tune how Inco serves models to customers in real time."
+        }
+      ]
+    },
     {
       "event_id": "evt_68582b6a33cdfb928ef1",
       "title": "Post-quantum SSH on the Hub",
@@ -2461,7 +2803,7 @@
       "status": "reported",
       "published_at": "2026-12-04T19:48:39Z",
       "event_at": null,
-      "updated_at": "2026-12-07T16:13:57Z",
+      "updated_at": "2026-12-08T14:36:15Z",
       "material_update_at": null,
       "facts": [
         {
@@ -5849,71 +6191,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "collected": 0,
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -5921,23 +6263,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -5945,7 +6287,7 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "unavailable",
       "detail": "response exceeds the size limit",
       "collected": 0,
@@ -5953,15 +6295,15 @@
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -5969,159 +6311,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "collected": 0,
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "collected": 0,
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "collected": 1,
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
-      "collected": 14,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "collected": 4,
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "degraded",
-      "detail": "source time limit reached ×1",
+      "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×4",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -6129,7 +6471,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -6137,7 +6479,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -6145,27 +6487,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "collected": 2,
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "collected": 3,
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-08T10:53:11.722725Z",
+      "checked_at": "2026-12-08T16:34:05.452782Z",
       "status": "ok",
       "detail": "",
-      "collected": 7,
-      "last_success_at": "2026-12-08T10:53:11.722725Z"
+      "collected": 10,
+      "last_success_at": "2026-12-08T16:34:05.452782Z"
     }
   ],
   "usage": {
