@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T10:54:42.405717+00:00",
+  "window_start": "2026-12-07T00:17:00+00:00",
+  "window_end": "2026-12-08T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "435dc58b2e97fc1ce22e5789c6dc4f0038ffe71fef4929115c26df178b5dec60",
+  "overview": [
+    "evt_031b73309440ca9b0797",
+    "evt_4049853ecd85b05c9279",
+    "evt_b94bf1de045005cb44cb",
+    "evt_cc6eea45b4680c5a8cd0",
+    "evt_d0f1f7bb24da2e844861"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_031b73309440ca9b0797",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T21:23:35Z",
+      "event_at": null,
+      "updated_at": "2026-12-07T22:00:26Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_2f0960662cecf7badddb",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_2c8153dbceee1cdcca18"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2c8153dbceee1cdcca18",
+          "article_id": "art_25e08989eeb469a03d4bc17a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "fetched_at": "2026-12-08T04:59:11.623261Z",
+          "published_at": "2026-12-07T21:23:35Z",
+          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "While being grilled by lawmakers last week, Nvidia CEO Jensen Huang memorably explained that a hidden deal between his firm and the Chinese government wasn’t “a secret — it’s a non-public agreement.”"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_031b73309440ca9b0797",
+        "title": "英伟达与北京监管机构的秘密协议助中国AI实验室追赶",
+        "summary": "据TechCrunch报道，英伟达CEO黄仁勋在国会作证时解释，公司与中国政府之间的一项隐藏协议并非“秘密”，而是“非公开协议”。报道称该协议帮助中国AI实验室追赶。",
+        "background": "该报道涉及英伟达与中国监管机构之间的非公开协议，以及中国AI实验室的发展。报道未提供协议具体内容或技术细节。",
+        "importance": "该报道可能影响对英伟达合规与地缘政治风险的讨论，但具体影响需进一步证实。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_2c8153dbceee1cdcca18"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_cc6eea45b4680c5a8cd0",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T21:20:42Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f0ac32cdb1ac4dad233a",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_2bb35517394bb5cb06d4"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2bb35517394bb5cb06d4",
+          "article_id": "art_c6b5fec3df59075d25bde8dd",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+          "fetched_at": "2026-12-08T04:59:11.623261Z",
+          "published_at": "2026-12-07T21:20:42Z",
+          "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We are announcing a new set of developer experience capabilities for Amazon SageMaker HyperPod that bring training job submission, model deployment, and observability directly into Amazon SageMaker Studio ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_cc6eea45b4680c5a8cd0",
+        "title": "为SageMaker Studio中的SageMaker HyperPod EKS引入训练、模型部署和可观测性能力",
+        "summary": "AWS宣布为Amazon SageMaker HyperPod推出一组新的开发者体验能力，将训练作业提交、模型部署和可观测性直接带入Amazon SageMaker Studio。",
+        "background": "SageMaker HyperPod是AWS的机器学习基础设施服务。此次更新将多项功能集成到SageMaker Studio中。",
+        "importance": "该更新可能简化开发者在SageMaker Studio中管理HyperPod训练和部署的工作流程。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_2bb35517394bb5cb06d4"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_b94bf1de045005cb44cb",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T16:54:18Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_2412e0ad91036365c317",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_3146abcfd1885c0744ef"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3146abcfd1885c0744ef",
+          "article_id": "art_f0b7861735bd0c68b0f6ebe9",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+          "fetched_at": "2026-12-08T04:59:11.623261Z",
+          "published_at": "2026-12-07T16:54:18Z",
+          "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amazon Bedrock AgentCore Gateway handles authentication, stores credentials and refreshes tokens automatically, signing outbound requests on the agent’s behalf for each registered backend, so the agent does not touch a credential."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_b94bf1de045005cb44cb",
+        "title": "使用AgentCore Gateway统一AI智能体的多服务认证",
+        "summary": "AWS发布，Amazon Bedrock AgentCore Gateway处理认证、存储凭证并自动刷新令牌，代表智能体为每个注册的后端签名出站请求，使智能体无需接触凭证。",
+        "background": "多服务认证是AI智能体调用多个后端服务时的常见挑战。AgentCore Gateway旨在集中管理认证和凭证。",
+        "importance": "该功能简化了智能体与多服务集成时的认证管理，对开发者有实用性。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_3146abcfd1885c0744ef"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_4049853ecd85b05c9279",
+      "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+      "category": "industry",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T14:00:55Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_cbb914e687eecdc51018",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_fbb8b81a15d5546aef26"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_fbb8b81a15d5546aef26",
+          "article_id": "art_007e22ecd4c3d2e0ff5715a0",
+          "source_id": "meta-newsroom",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T14:00:55Z",
+          "title": "Meet Muse: Your Personal AI Agent, Now in the EU",
+          "source_name": "Meta Newsroom",
+          "tier": "S",
+          "publisher": "meta",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "And from today, Meta’s personal AI agent is available in the EU."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_4049853ecd85b05c9279",
+        "title": "认识Muse：你的个人AI智能体现已在欧盟上线",
+        "summary": "Meta宣布，其个人AI智能体Muse从今天起在欧盟可用。",
+        "background": "Muse是Meta的个人AI智能体。此次公告标志着该产品在欧盟地区的上线。",
+        "importance": "该上线扩大了Meta个人AI智能体的可用范围，对欧盟用户有直接影响。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_fbb8b81a15d5546aef26"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_d0f1f7bb24da2e844861",
+      "title": "Introducing Devin Red Teaming: Attack Yourself First",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d4b75c1cba8cd495bb47",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_64148507fd1eb86d1bee"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_64148507fd1eb86d1bee",
+          "article_id": "art_851988c4d59e138871358118",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/red-teaming",
+          "fetched_at": "2026-12-07T16:06:27.574986Z",
+          "published_at": "2026-12-07T08:00:00Z",
+          "title": "Introducing Devin Red Teaming: Attack Yourself First",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re launching Devin Red Teaming , an orchestration of agents that test your live systems like an attacker would, powered by frontier cyber models such as Claude Mythos and SWE-2.1 Cyber ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_d0f1f7bb24da2e844861",
+        "title": "Devin Red Teaming推出：先攻击自己",
+        "summary": "Windsurf Devin宣布推出Devin Red Teaming，这是一组智能体编排，像攻击者一样测试实时系统，由Claude Mythos和SWE-2.1 Cyber等前沿网络模型驱动。",
+        "background": "红队测试是模拟攻击以发现系统漏洞的安全实践。Devin Red Teaming利用AI智能体自动化这一过程。",
+        "importance": "该产品将AI智能体应用于安全测试，可能对开发者的安全实践有实用价值。",
+        "score": 6,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_64148507fd1eb86d1bee"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_68582b6a33cdfb928ef1",
+      "title": "Post-quantum SSH on the Hub",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-08T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_332dec2e09c1b9ba6493",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_646f9f680b9bbad2fca2"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_646f9f680b9bbad2fca2",
+          "article_id": "art_21baa3a3dd6fd4ff7e596c62",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "fetched_at": "2026-12-08T10:53:11.722725Z",
+          "published_at": "2026-12-08T00:00:00Z",
+          "title": "Post-quantum SSH on the Hub",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "You can optionally use post-quantum SSH keys on your account."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_68582b6a33cdfb928ef1",
+        "title": "Hub上的后量子SSH",
+        "summary": "Hugging Face宣布，用户可以选择在账户上使用后量子SSH密钥。",
+        "background": "后量子SSH密钥旨在抵御未来量子计算机对现有加密算法的潜在威胁。该功能为可选。",
+        "importance": "该可选功能为关注后量子安全的用户提供了提前迁移的途径，但影响范围取决于采用情况。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_646f9f680b9bbad2fca2"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_f0a0592a621d33883371",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T23:21:34Z",
+      "event_at": null,
+      "updated_at": "2026-12-08T00:01:23Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_deb6e5fd676e63b58237",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9d646d1b3c37a07ac9da"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9d646d1b3c37a07ac9da",
+          "article_id": "art_f4bbeef1469b43ded7e2ab83",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+          "fetched_at": "2026-12-08T04:59:11.623261Z",
+          "published_at": "2026-12-07T23:21:34Z",
+          "title": "Instinct and DoorDash team up for agent-led deliveries",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "DoorDash and Instinct, a buzzy startup that makes an AI agent, have teamed up to bring a new layer of automation to deliveries."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_f0a0592a621d33883371",
+        "title": "Instinct与DoorDash合作实现智能体主导的配送",
+        "summary": "据TechCrunch报道，DoorDash与制造AI智能体的初创公司Instinct合作，为配送带来新的自动化层。",
+        "background": "AI智能体在物流配送中的应用。该合作旨在增加自动化。",
+        "importance": "该合作可能推动配送自动化，但具体效果和范围尚未披露。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_9d646d1b3c37a07ac9da"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_c7d711dfd19fb91bbe3b",
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-07T20:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-07T20:40:17Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ad28f2559caec7bf0961",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d1fa4c971f318e9b7af2"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d1fa4c971f318e9b7af2",
+          "article_id": "art_99aa42efd920fcb460fd78d3",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "fetched_at": "2026-12-08T04:59:11.623261Z",
+          "published_at": "2026-12-07T20:00:00Z",
+          "title": "Suno wants to redefine what counts as AI-generated music with new label",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "As music-streaming platforms take a hard stance against AI-generated music, creation platform Suno is pushing for a distinction between songs generated entirely by AI and those created with some human involvement."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c7d711dfd19fb91bbe3b",
+        "title": "Suno希望通过新标签重新定义AI生成音乐的范畴",
+        "summary": "据TechCrunch报道，在音乐流媒体平台对AI生成音乐采取强硬立场之际，创作平台Suno推动区分完全由AI生成的歌曲与有人类参与的歌曲。",
+        "background": "AI生成音乐引发版权和平台政策争议。Suno主张区分全AI生成和人类参与创作的音乐。",
+        "importance": "该动向可能影响AI音乐的分类和平台政策，但具体影响尚待观察。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_d1fa4c971f318e9b7af2"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_1c2ccbf2046b893a54ac",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-07T17:08:31Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_01de9695f4402e445512",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_12f8c3dd328f4edd8f11"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_12f8c3dd328f4edd8f11",
+          "article_id": "art_7a170e9012b89a4df2ce0219",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+          "fetched_at": "2026-12-08T04:59:11.623261Z",
+          "published_at": "2026-12-07T17:08:31Z",
+          "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This post walks through a multi-tiered cache architecture built on Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents at scale, with any framework or model and Amazon ElastiCache that alleviates that repeated work."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_1c2ccbf2046b893a54ac",
+        "title": "使用Amazon Bedrock AgentCore和Amazon ElastiCache的多层缓存实现高性能文档和图像搜索",
+        "summary": "AWS发布博客，介绍一种基于Amazon Bedrock AgentCore和Amazon ElastiCache构建的多层缓存架构，用于减少重复工作，提升文档和图像搜索性能。AgentCore被描述为可跨框架和模型构建、连接和优化智能体的平台。",
+        "background": "多层缓存通过在不同层级存储计算结果来减少重复计算。AgentCore是AWS的智能体构建平台，ElastiCache是托管缓存服务。",
+        "importance": "该架构为智能体应用中的搜索性能优化提供了参考方案，对使用AWS的开发者有实用性。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_12f8c3dd328f4edd8f11"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_033b486b540c12a54066",
+      "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-07T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_31b3f27b1b146260215a",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_5a68c1d70c64fecf402d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_501869796a423d4ec542",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_61d685824289ba901235"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5a68c1d70c64fecf402d",
+          "article_id": "art_413c1c83c426620ee80be445",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06331",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition."
+        },
+        {
+          "evidence_id": "ev_61d685824289ba901235",
+          "article_id": "art_413c1c83c426620ee80be445",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.06331",
+          "fetched_at": "2026-12-07T07:59:06.420149Z",
+          "published_at": "2026-12-07T05:00:00Z",
+          "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_033b486b540c12a54066",
+        "title": "FedRACE-P：异构银行组合下风险校准的个性化联邦学习信用风险模型",
+        "summary": "一篇预印本论文提出FedRACE-P，针对跨机构信用建模中联邦学习标准优化平均预测损失、而贷款方更关注违约概率校准和髙敞口漏判违约的问题。作者报告了该方法的设计动机，但未在摘要中给出量化结果。",
+        "background": "联邦学习允许多机构在不共享原始数据的情况下协作训练模型。信用风险建模中，违约概率估计的校准和髙敞口漏判可能比平均准确率的小幅变化更重要。",
+        "importance": "该预印本针对金融风控中联邦学习的校准问题提出方法，可能对隐私敏感的多机构信用建模有参考价值，但尚需同行评审验证。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_5a68c1d70c64fecf402d",
+          "ev_61d685824289ba901235"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "AWS在本批事件中集中发布了多项智能体相关能力，涵盖认证、缓存、训练部署和可观测性，显示其正在完善智能体开发的基础设施。",
+      "event_ids": [
+        "evt_b94bf1de045005cb44cb",
+        "evt_1c2ccbf2046b893a54ac",
+        "evt_cc6eea45b4680c5a8cd0"
+      ]
+    },
+    {
+      "text": "AI音乐和AI配送等应用领域的合作与政策讨论持续出现，但多数报道未提供具体量化影响。",
+      "event_ids": [
+        "evt_c7d711dfd19fb91bbe3b",
+        "evt_f0a0592a621d33883371"
+      ]
+    }
+  ],
+  "version": "185442-435dc58b2e97"
+}
