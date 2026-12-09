@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-09T11:12:27.461104Z",
-  "collected_at": "2026-12-09T11:12:27.461104Z",
+  "updated_at": "2026-12-09T14:43:48.286827Z",
+  "collected_at": "2026-12-09T14:43:48.286827Z",
   "articles": [
+    {
+      "event_id": "evt_3dd1a206a14b5038e6d1",
+      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T14:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T14:21:01Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a10706f152388260d09b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1603574c838adfdc2d8f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1603574c838adfdc2d8f",
+          "article_id": "art_2711fa10022c73a4d7937942",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+          "fetched_at": "2026-12-09T14:43:48.286827Z",
+          "published_at": "2026-12-09T14:00:00Z",
+          "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "My pretty pink surveillance device is getting to know me well."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d2900fc616c35aad4bf5",
+      "title": "The Download: AI maps the world, and reverse game theory",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_70c67fc6241a1e13a2c9",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e9ad34270f41651f3236"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e9ad34270f41651f3236",
+          "article_id": "art_50882c504e9303af43c0caa6",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
+          "fetched_at": "2026-12-09T14:43:48.286827Z",
+          "published_at": "2026-12-09T13:10:00Z",
+          "title": "The Download: AI maps the world, and reverse game theory",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A new approach called “reverse game theory” aims to control powerful AI models by designing systems that incentivise them to follow the rules."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5b8c1e285f60ec4e2c1b",
+      "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T12:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7d12ccb4f753bfe2bf19",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d9513c7474ff6d4fe273"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d9513c7474ff6d4fe273",
+          "article_id": "art_3f211fa93f58155b8de83842",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+          "fetched_at": "2026-12-09T14:43:48.286827Z",
+          "published_at": "2026-12-09T12:00:00Z",
+          "title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Now, Reflection is revealing its first foundation model, RM-1, which is intended to be compatible with millions of existing factory robot arms."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a5ba31a4ce011e42de18",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T11:30:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_385a1476ad87dc35a6d3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_4e1ad938011720db8038"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4e1ad938011720db8038",
+          "article_id": "art_eb622fad40b9b978c3bc8005",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+          "fetched_at": "2026-12-09T14:43:48.286827Z",
+          "published_at": "2026-12-09T11:30:00Z",
+          "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In a leap toward reaching the next frontier of computing, MIT and Google Quantum AI have announced that MIT’s Quantum Systems Laboratory will be the first on-premises site for a state-of-the-art Google quantum computing system, enabling researchers from MIT and other eligible in…"
+        }
+      ]
+    },
     {
       "event_id": "evt_e90139c7aea46c0db771",
       "title": "A better way to identify unknown molecules",
@@ -346,6 +498,44 @@
           "article_kind": "preprint",
           "extraction_status": "full",
           "excerpt": "This paper presents an observability mechanism for LLM internals that simultaneously captures forward activations and Vector-Jacobian Products (VJPs) of target output logits."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8aad06799b79cf2087fd",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3d0a70ac70582b807d71",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_98027283f017c55efeff"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_98027283f017c55efeff",
+          "article_id": "art_39b148bd8d8c41677030d35e",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "fetched_at": "2026-12-09T14:43:48.286827Z",
+          "published_at": "2026-12-09T00:00:00Z",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Text Ranking • 0.1B • Updated Jul 4, 2025 • 1.35M • 103"
         }
       ]
     },
@@ -7518,71 +7708,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -7590,23 +7780,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -7614,23 +7804,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "collected": 1,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -7638,159 +7828,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "stanford-hai",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "degraded",
-      "detail": "article title does not match the listing ×1",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "codex",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "claude-code",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "cursor",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "github-copilot",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "windsurf-devin",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "nvidia",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "amd",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
-    },
-    {
-      "source_id": "aws",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "stanford-hai",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×1",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "codex",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "claude-code",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "cursor",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "github-copilot",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "windsurf-devin",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "nvidia",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "amd",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "google-cloud-tpu",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
+    },
+    {
+      "source_id": "aws",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 4,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "degraded",
-      "detail": "source time limit reached ×1",
+      "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
-      "status": "unavailable",
-      "detail": "listing contains no matching links",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "status": "degraded",
+      "detail": "HTTP 429 ×1；URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "degraded",
-      "detail": "article title does not match the listing ×4",
+      "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -7798,7 +7988,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -7806,7 +7996,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -7814,27 +8004,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
-      "collected": 6,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "collected": 5,
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "checked_at": "2026-12-09T14:43:48.286827Z",
       "status": "ok",
       "detail": "",
       "collected": 14,
-      "last_success_at": "2026-12-09T11:12:27.461104Z"
+      "last_success_at": "2026-12-09T14:43:48.286827Z"
     }
   ],
   "usage": {
