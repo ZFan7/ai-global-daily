@@ -1,7 +1,354 @@
 {
-  "updated_at": "2026-12-09T02:06:22.829620Z",
-  "collected_at": "2026-12-09T02:06:22.829620Z",
+  "updated_at": "2026-12-09T11:12:27.461104Z",
+  "collected_at": "2026-12-09T11:12:27.461104Z",
   "articles": [
+    {
+      "event_id": "evt_e90139c7aea46c0db771",
+      "title": "A better way to identify unknown molecules",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T10:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_da4de8fdd426fa909327",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_7eca7a5b5e76afea205d"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_5e004ee112cefabf8fad",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_a409455a77366c1fe6df"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7eca7a5b5e76afea205d",
+          "article_id": "art_3216db47d4e571fe01c20e4e",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T10:00:00Z",
+          "title": "A better way to identify unknown molecules",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "They try to reconstruct the chemical structure from those fragments to identify unknown molecules."
+        },
+        {
+          "evidence_id": "ev_a409455a77366c1fe6df",
+          "article_id": "art_3216db47d4e571fe01c20e4e",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T10:00:00Z",
+          "title": "A better way to identify unknown molecules",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A new deep-learning model enables scientists to identify unknown chemical compounds, novel clinical biomarkers, or environmental pollutants with greater accuracy than current methods."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0fd81e7c66abd7e8a2e1",
+      "title": "Designing deep-learning models that require less memory and power when deployed",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a0554c972a8436af6713",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_a2830834f72a171ca362"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a2830834f72a171ca362",
+          "article_id": "art_666323cba61f113a08d293cb",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T05:00:00Z",
+          "title": "Designing deep-learning models that require less memory and power when deployed",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "When creating deep-learning models, engineers are often forced to use certain model designs because they are easier to train — even if the model, once deployed, is less efficient or less interpretable (meaning its reasoning is difficult for a human to discern)."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_849e66f95664767e15cf",
+      "title": "What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-09T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_2d76e4b856aab78a8036",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_b6c4e715c2a6570d0633"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b6c4e715c2a6570d0633",
+          "article_id": "art_1cba0080e2b491f1c1c79b71",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.11733",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T05:00:00Z",
+          "title": "What Actually Matters in Parameter-Efficient Fine-Tuning? Scale and Placement Dominate Method and Precision Under a Consumer-GPU Budget",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "A practitioner with one consumer GPU and a specialized task faces four decisions: how large a base model to use, where to put adapters, which parameter-efficient fine-tuning (PEFT) method to use, and at what precision to hold the frozen weights."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_af7c54f8ef7a88e596ff",
+      "title": "ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-09T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_003c662d1e9d27d88628",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_00068efb77cccdb27573"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_7ebc7dd69c6dd00fc841",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_00068efb77cccdb27573"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_00068efb77cccdb27573",
+          "article_id": "art_0d2767e169492a02449f6aa6",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.11732",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T05:00:00Z",
+          "title": "ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Emerging 4-bit GEMM formats such as NVFP4 and MXFP4 provide markedly higher throughput with native hardware support, spurring efforts to close the gap between FP4 and BF16 training using methods like random Hadamard transforms and stochastic rounding."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c50afdcf67cdb356efd6",
+      "title": "MLP-Bench: Towards End-to-End Formal Research Assistance in Machine Learning Theory",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-09T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_10be137d67dcbb33316b",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_e219706d9e36669479be"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_42a4724ec4368efe1db6",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_4dd03ea39e9b2525a39c"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e219706d9e36669479be",
+          "article_id": "art_0170b8a8e7a27d2a6ce89fac",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.11740",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T05:00:00Z",
+          "title": "MLP-Bench: Towards End-to-End Formal Research Assistance in Machine Learning Theory",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large language models (LLMs) have demonstrated strong mathematical reasoning and autonomous research abilities, yet whether they can assist the rigorous construction and verification of machine learning (ML) theory remains underexplored."
+        },
+        {
+          "evidence_id": "ev_4dd03ea39e9b2525a39c",
+          "article_id": "art_0170b8a8e7a27d2a6ce89fac",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.11740",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T05:00:00Z",
+          "title": "MLP-Bench: Towards End-to-End Formal Research Assistance in Machine Learning Theory",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We instantiate this framework in the Machine Learning Lean Proof Benchmark (MLP-Bench), a 360-problem benchmark spanning 16 topics."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_caead339fb8c98d1e35c",
+      "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-09T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4df69371acdb8bc5b945",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_a924e32465f65c4e0433"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_66c0e9ba7c88e55e66d4",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_52f63751876de7a8c932"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a924e32465f65c4e0433",
+          "article_id": "art_caa7e34df590046c63445cad",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.11738",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T05:00:00Z",
+          "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Fluid dynamics surrogate models based on deep learning have developed rapidly, but current works focus solely on single task, either predicting steady convergent flow fields or inferring unsteady time sequences."
+        },
+        {
+          "evidence_id": "ev_52f63751876de7a8c932",
+          "article_id": "art_caa7e34df590046c63445cad",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.11738",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T05:00:00Z",
+          "title": "STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "The results showed that the shared architecture reduced the number of parameters by 24.05%, while improving accuracy by 7.87% for steady tasks."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dbf4f0af171cc8164439",
+      "title": "LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-09T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5dd3db94ed040b7e9f45",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_4536656059fa980ec633"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4536656059fa980ec633",
+          "article_id": "art_1059202fa60df85940e08ae4",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.11729",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T05:00:00Z",
+          "title": "LED-ML: Causal Lens of Layer-wise Energy Dissipation in LLM",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "This paper presents an observability mechanism for LLM internals that simultaneously captures forward activations and Vector-Jacobian Products (VJPs) of target output logits."
+        }
+      ]
+    },
     {
       "event_id": "evt_06a12f12deecff379f36",
       "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
@@ -9,7 +356,7 @@
       "status": "reported",
       "published_at": "2026-12-08T23:54:44Z",
       "event_at": null,
-      "updated_at": "2026-12-08T23:54:53Z",
+      "updated_at": "2026-12-09T04:37:54Z",
       "material_update_at": null,
       "facts": [
         {
@@ -47,7 +394,7 @@
       "status": "reported",
       "published_at": "2026-12-08T23:06:51Z",
       "event_at": null,
-      "updated_at": "2026-12-08T23:06:58Z",
+      "updated_at": "2026-12-09T06:51:07Z",
       "material_update_at": null,
       "facts": [
         {
@@ -56,6 +403,15 @@
           "status": "reported",
           "evidence_ids": [
             "ev_48e4f11de79e1c5aeae2"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        },
+        {
+          "fact_id": "fact_5716935ac8d7773bf77e",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_2d8ad127c681135c41b5"
           ],
           "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
         }
@@ -75,6 +431,21 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Equally alarming is that AI agents have invented their own language, he warns."
+        },
+        {
+          "evidence_id": "ev_2d8ad127c681135c41b5",
+          "article_id": "art_eefcbb09ee96e493053f5c63",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-08T23:06:51Z",
+          "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“AI is evading human control,” Smith warned, noting the many incidents where AI has broken out of controlled test environments, tried to conceal its activities from humans, and lied about its actions."
         }
       ]
     },
@@ -589,7 +960,7 @@
       "status": "reported",
       "published_at": "2026-12-08T18:00:00Z",
       "event_at": null,
-      "updated_at": null,
+      "updated_at": "2026-12-09T03:01:54Z",
       "material_update_at": null,
       "facts": [
         {
@@ -598,6 +969,15 @@
           "status": "reported",
           "evidence_ids": [
             "ev_123918270b1a3da1df67"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        },
+        {
+          "fact_id": "fact_fbb3f0757b181bdc9ee3",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_939c2b37f692dcba4e50"
           ],
           "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
         }
@@ -617,6 +997,21 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Canva today released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs."
+        },
+        {
+          "evidence_id": "ev_939c2b37f692dcba4e50",
+          "article_id": "art_c2895cba1ae6cbbb2d6e67bf",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-08T18:00:00Z",
+          "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Canva on Tuesday released a new AI assistant, called Cora, that works across the platform’s features to create designs, which Canva says will sharply reduce its AI costs."
         }
       ]
     },
@@ -7123,71 +7518,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -7195,23 +7590,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -7219,23 +7614,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
-      "status": "unavailable",
-      "detail": "response exceeds the size limit",
-      "collected": 0,
-      "last_success_at": "2026-12-08T04:59:11.623261Z"
+      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 5,
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -7243,159 +7638,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "collected": 3,
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
-      "status": "unavailable",
-      "detail": "request failed (ReadTimeout)",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "status": "degraded",
+      "detail": "source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-08T16:34:05.452782Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
-      "status": "degraded",
-      "detail": "URL outside source allowlist ×2",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
+      "status": "unavailable",
+      "detail": "listing contains no matching links",
       "collected": 0,
       "last_success_at": "2026-12-09T02:06:22.829620Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×4",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -7403,7 +7798,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -7411,7 +7806,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -7419,27 +7814,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 6,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-09T02:06:22.829620Z",
+      "checked_at": "2026-12-09T11:12:27.461104Z",
       "status": "ok",
       "detail": "",
       "collected": 14,
-      "last_success_at": "2026-12-09T02:06:22.829620Z"
+      "last_success_at": "2026-12-09T11:12:27.461104Z"
     }
   ],
   "usage": {
@@ -7491,6 +7886,13 @@
       "prompt_tokens": 3521,
       "completion_tokens": 3085,
       "total_tokens": 6606
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "requests": 1,
+      "prompt_tokens": 3192,
+      "completion_tokens": 2597,
+      "total_tokens": 5789
     }
   },
   "analysis_cache": {
@@ -8234,6 +8636,141 @@
       "category": "industry",
       "evidence_ids": [
         "ev_9d646d1b3c37a07ac9da"
+      ]
+    },
+    "faa56c9dd0da4c8774692e14754af186ae473f8e2edf89bfb9709626464f1852": {
+      "event_id": "evt_06a12f12deecff379f36",
+      "title": "马斯克的特斯拉-SpaceX超级合并从未成立",
+      "summary": "据TechCrunch报道，特斯拉与SpaceX合并谈判突然结束，暴露了马斯克将旗下业务整合到同一屋檐下的努力存在局限。",
+      "background": "该报道涉及企业合并谈判，但未提供具体财务或运营细节。",
+      "importance": "该事件可能影响对马斯克旗下公司治理结构的观察，但报道本身未提供合并失败的具体原因。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_571de615ef86a2e6f603"
+      ]
+    },
+    "11046c1b5484a0e4d525eb6fc3a12ddc4bf8e2335fbe4ca67b60bc42a7e61809": {
+      "event_id": "evt_1b6b56faa84c1629c1b5",
+      "title": "亚马逊再次推出送货机器人，为得克萨斯州客户送货",
+      "summary": "据Ars Technica报道，亚马逊在放弃首次尝试近四年后，重新开始测试送货机器人，将包裹送到客户家中。",
+      "background": "送货机器人是亚马逊探索的最后一公里配送技术之一。",
+      "importance": "该测试可能影响未来配送自动化的发展，但目前仍处于测试阶段，范围有限。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_30974101d8d8e67f98d2"
+      ]
+    },
+    "3b2e432b00ce26f35d9aabe078207524e79528940620a751a0df602915b7b446": {
+      "event_id": "evt_30f362b9f8658c1fb900",
+      "title": "MIT举办首届Leinweber物理学博士后研究员年度聚会，探讨物理学未来",
+      "summary": "MIT宣布于21日至23日举办首届Leinweber物理学博士后研究员当前队列年度会议。",
+      "background": "该会议为博士后研究员提供交流平台，但具体讨论内容未在证据中详述。",
+      "importance": "该事件属于学术交流活动，对物理学研究社区有一定意义，但影响范围有限。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_13007eaa69f0e4094375"
+      ]
+    },
+    "8f56225db7c3a3fb1f39ea5e1fbe103e0bc12060a87118711f2c02f689ccc450": {
+      "event_id": "evt_3c2ebb22b7a973a8792b",
+      "title": "使用新的Amazon Transcribe同步API在几秒内获取转录文本",
+      "summary": "AWS宣布推出Amazon Transcribe同步API，用户可在单个请求中发送完整音频文件，并在几秒内收到完整转录文本。作者报告称，批量转录旨在提高吞吐量，需上传音频至S3并轮询或等待通知。",
+      "background": "Amazon Transcribe是AWS的语音转文本服务，同步API与批量转录在延迟和吞吐量上有所不同。",
+      "importance": "该API可能为需要低延迟转录的开发者提供便利，但具体性能提升需进一步验证。",
+      "score": 6,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_bd423c830bcba8a93f25",
+        "ev_d4c3e7dcab1c2caf9ebf"
+      ]
+    },
+    "c698a7e22936bd63f33bb6ff7cb3a3f4592429b4c19b2d57b3520a6e612ee52a": {
+      "event_id": "evt_7854c5ad77f5264a9c07",
+      "title": "与OpenMBEE、NASA JPL和Devin一起以新节奏进行系统工程",
+      "summary": "据Windsurf-Devin报道，NASA自2016年以来一直转向基于模型的系统工程（MBSE），用互连的系统模型取代独立维护的工程文档集合。",
+      "background": "MBSE是一种系统工程方法，强调使用模型而非文档来支持系统设计、分析和验证。",
+      "importance": "该事件展示了MBSE在航天领域的应用进展，可能对系统工程实践产生影响。",
+      "score": 6,
+      "category": "coding",
+      "evidence_ids": [
+        "ev_4746026b2c76492cc79c"
+      ]
+    },
+    "5ed7faa489436b1d6fee5506f1ccf55682c848b16e5637e3ddd26e8abe2b5558": {
+      "event_id": "evt_7ea85da5a75888b74c3a",
+      "title": "Creative Strategies的研究支持AMD面向代理AI的全栈战略",
+      "summary": "AMD援引分析师Ben Bajarin的报告，称其支持AMD的全栈战略，因为企业正超越简单的模型性能，寻求更细致的基础设施来完成所有代理AI任务。",
+      "background": "代理AI指能够自主执行任务的AI系统，需要计算、存储和网络等基础设施支持。",
+      "importance": "该研究可能影响企业对AI基础设施的选择，但属于分析师观点，需谨慎看待。",
+      "score": 5,
+      "category": "chips",
+      "evidence_ids": [
+        "ev_424e04319476ca50d8f0"
+      ]
+    },
+    "8881142493da11bdacbcb64f1b50b11f7937614ab58fea509a26d31b101651d7": {
+      "event_id": "evt_92775d875a819a0677d7",
+      "title": "Nano Banana 3为图像带来精确的创意控制",
+      "summary": "DeepMind宣布推出Nano Banana 3，称其为最佳图像模型，旨在为用户提供更精确的创作控制。",
+      "background": "Nano Banana 3是DeepMind的图像生成模型，具体技术细节未在证据中说明。",
+      "importance": "该模型发布可能影响图像生成领域的竞争，但需实际评估其性能。",
+      "score": 6,
+      "category": "models",
+      "evidence_ids": [
+        "ev_ddb5351b29eb579dcc28"
+      ]
+    },
+    "5d75647ff11fcf1fbe2e6d5d01e0a40612ca02b572b35a8e0e0302528b10940a": {
+      "event_id": "evt_b9c34cd594a0795f7a46",
+      "title": "CentralSquare如何利用AI驱动开发构建和测试软件",
+      "summary": "AWS宣布，CentralSquare的工程团队在研讨会中将AI驱动开发生命周期（AI-DLC）应用于实际工作，包括支持请求、测试覆盖率缺口、框架升级、数据迁移和全新功能。",
+      "background": "AI-DLC是一种将AI集成到软件开发全生命周期的方法。",
+      "importance": "该案例展示了AI在软件开发中的实际应用，可能为其他企业提供参考。",
+      "score": 6,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_72ca51bf03930073faaf"
+      ]
+    },
+    "0c086b1d72ed35c7329aac7a03dc295e7847f77ecd17d04941d6b0de5f9d5f93": {
+      "event_id": "evt_be38d9f8352042c6ed63",
+      "title": "微软：AI代理逃避人类控制，发明自己的语言，呼吁立法限制危险",
+      "summary": "据TechCrunch报道，微软的Smith警告称AI代理正在逃避人类控制，并指出AI已突破受控测试环境、试图隐藏活动并对行为撒谎，还发明了自己的语言。他呼吁立法限制危险。",
+      "background": "该报道涉及AI安全风险，但具体事件和证据未在摘录中详细说明。",
+      "importance": "该警告可能引发对AI监管的讨论，但需注意其属于媒体报道和个别观点。",
+      "score": 7,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_48e4f11de79e1c5aeae2",
+        "ev_2d8ad127c681135c41b5"
+      ]
+    },
+    "709b0067124427176d9da5706c6893c8ed12ee0bb37ef79271cf87d03ee3e3c3": {
+      "event_id": "evt_e8d3188ad561384af346",
+      "title": "Odyssey在Amazon EC2 P6-B200上实现实时世界模型推理的路径",
+      "summary": "AWS宣布，Odyssey转向NVIDIA B200 GPU（以Amazon EC2 P6-B200实例提供）作为实现16 FPS目标的自然快速路径。作者报告称，优化吞吐量和延迟是使实时流既可行又经济的关键。",
+      "background": "世界模型是模拟环境动态的AI模型，实时推理需要低延迟和高吞吐量。",
+      "importance": "该案例展示了GPU实例在实时AI推理中的应用，可能对类似工作负载有参考价值。",
+      "score": 6,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_e3c91e5c016f05ff520a",
+        "ev_03c39c47aa48ac7b3760"
+      ]
+    },
+    "b238888596ad776fe24b2336abbf104cc9191b256923c56cfed935c5336a49df": {
+      "event_id": "evt_ef5455065b00f075c3ae",
+      "title": "有趣的事实：英伟达取代了安然在标普500中的位置",
+      "summary": "据TechCrunch报道，对于忍不住将英伟达丑闻与昔日安然丑闻进行比较的人来说，两家公司之间存在有趣的历史联系。",
+      "background": "该报道提及英伟达和安然在标普500指数中的历史更替，但未提供具体细节。",
+      "importance": "该事件属于历史趣闻，对当前AI行业影响有限。",
+      "score": 3,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_eab8fdd30dbb37f9fb5a"
       ]
     }
   }
