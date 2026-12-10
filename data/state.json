@@ -1,7 +1,1167 @@
 {
-  "updated_at": "2026-12-09T14:43:48.286827Z",
-  "collected_at": "2026-12-09T14:43:48.286827Z",
+  "updated_at": "2026-12-10T05:39:28.690634Z",
+  "collected_at": "2026-12-10T05:39:28.690634Z",
   "articles": [
+    {
+      "event_id": "evt_0cde84195bff7dc26b3e",
+      "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-10T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6f1621fe8a0f0b82de70",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_c1f3eb12b341831e5db2"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c1f3eb12b341831e5db2",
+          "article_id": "art_8a65fd7ee0c783bf9becbcf5",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.13750",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_26202a62bc42885121e8",
+      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-10T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_94678f95f3ec7f2ecca7",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_5bb870bdc44206375c5b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_382541f88256c24b4656",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_36889aaceed409ef4d83"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5bb870bdc44206375c5b",
+          "article_id": "art_fc1290c87b37f21e449e8d15",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Developed by researchers at MIT, Harvard, and the MIT-IBM Computing Research Lab, this automatic reasoning system guides the LLM to select the right solving strategy, such as optimization, format the problem correctly for that method, and then, if necessary, use a solver to gene…"
+        },
+        {
+          "evidence_id": "ev_36889aaceed409ef4d83",
+          "article_id": "art_fc1290c87b37f21e449e8d15",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The new system learns to adaptively select the best solving strategies based on problem descriptions, rather than relying on fixed templates that can constrain an LLM’s reasoning and hamper accuracy."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2ab0732ccb0022a4c4e2",
+      "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-10T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3bbf777cc907f6945a24",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_88dc5e08ff216673f2fe"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_88dc5e08ff216673f2fe",
+          "article_id": "art_216ced9be441cd59288d5fba",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.13756",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_805438c6c1ddffb53d67",
+      "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-10T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_809810c7a5a000a1c263",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_fb6900348d8df90d8036"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_3eb5fbb244ceaa74ed45",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_bfee98795d2356912ef7"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_fb6900348d8df90d8036",
+          "article_id": "art_adc719ad8e92d15f88015ebd",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.13755",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs)."
+        },
+        {
+          "evidence_id": "ev_bfee98795d2356912ef7",
+          "article_id": "art_adc719ad8e92d15f88015ebd",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.13755",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Our results reveal that (i) rule-based prior knowledge can harm long-term language evolution by constraining linguistic exploration, and (ii) the speaker's insights are the dominant driver of language emergence."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8dc4460da1da2253e42c",
+      "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-10T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_880dcd09a07bc10c0a01",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_a24425c03377b1d71f81"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_122985cefec0449feee6",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_22c7b18368e9872e3a72"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a24425c03377b1d71f81",
+          "article_id": "art_6bbe9fbfe03b709c86d1966e",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.13757",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana."
+        },
+        {
+          "evidence_id": "ev_22c7b18368e9872e3a72",
+          "article_id": "art_6bbe9fbfe03b709c86d1966e",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.13757",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "The results showed that ensemble models, particularly XGBoost, LightGBM, Random Forest, and CatBoost, achieved the strongest predictive performance, with accuracy reaching 73%."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c71468885ba24bb594ae",
+      "title": "Large language models' biased associations towards people with HIV",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-10T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5c52de44e2af775f5d7c",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_3d81a02bc39c465b30ae"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3d81a02bc39c465b30ae",
+          "article_id": "art_f76e30c38ac9c2073e42bdec",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.13754",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T05:00:00Z",
+          "title": "Large language models' biased associations towards people with HIV",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "As large language models (LLMs) are being explored for various health applications, it is important to know whether their responses contain bias toward people with HIV."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_88506ca8f656e923c128",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-10T02:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-10T03:27:36Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_45944094361374990e14",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_78240c4fd7aed994350d"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_78240c4fd7aed994350d",
+          "article_id": "art_aca9324069f97c062ae0daba",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T02:00:00Z",
+          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In a conversation with TechCrunch, Nothing CEO Carl Pei, who previously co-founded smartphone maker OnePlus, talked about pitching the Ear (note) to so-called prosumers, using meeting notes to give AI useful background, and not being satisfied with how quickly his own company is…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_24a3a02118ffbe9010f5",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-10T00:38:14Z",
+      "event_at": null,
+      "updated_at": "2026-12-10T00:42:03Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a89bf235f5e722d9c30f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e7565acd91ebceb91c2c"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e7565acd91ebceb91c2c",
+          "article_id": "art_157522e8de9b10b3b1234a4a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-10T00:38:14Z",
+          "title": "Nvidia just issued a slew of new warnings about problems with its business",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Nvidia issued 11 beefy risk factor warnings in this report, compared to the three it had from the previous quarter."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8961320275e42b904d64",
+      "title": "Severity filters for GitHub Copilot code review",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T22:36:10Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a7e5d35bcb12169a8c5f",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_b944b29778c1c1eda0ec"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_4862df9e17c82c064be7",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e745e14c63bde0385060"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b944b29778c1c1eda0ec",
+          "article_id": "art_1771dc92518d00fe5cb43ab3",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T22:36:10Z",
+          "title": "Severity filters for GitHub Copilot code review",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting."
+        },
+        {
+          "evidence_id": "ev_e745e14c63bde0385060",
+          "article_id": "art_1771dc92518d00fe5cb43ab3",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T22:36:10Z",
+          "title": "Severity filters for GitHub Copilot code review",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "The setting is now generally available on github.com for repositories where Copilot code review is available, including with Copilot Pro, Copilot Pro+, Copilot Max, Copilot Business, and Copilot Enterprise."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_deb27803a2e0b01170ff",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T22:26:39Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T22:26:46Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_2ed42bc9d075c926e088",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_74b6232aa9166cdf8fef"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_74b6232aa9166cdf8fef",
+          "article_id": "art_5bbdcb7ea144f6eb64091056",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T22:26:39Z",
+          "title": "Former product chief at X launches trust infrastructure startup called Foil",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A new startup called Foil wants to help sort one from the other."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_80b87742ec03b74c4082",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T22:19:32Z",
+      "event_at": null,
+      "updated_at": "2026-12-10T00:04:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5eb331060bce598a85a0",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d88e2aeaaa92bd50c875"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d88e2aeaaa92bd50c875",
+          "article_id": "art_f2944333fc3d4fb90aaba1a2",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T22:19:32Z",
+          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this age when young startups are routinely raising megarounds, and at far bigger valuations , what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f8e034e5aa571a8a68a0",
+      "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T22:15:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_45e87270df46b47a520b",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_637d7557ba3ea2dd86fa"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_637d7557ba3ea2dd86fa",
+          "article_id": "art_f2c9b733f7560e35aac8a0fb",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T22:15:00Z",
+          "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Since admitting its first cohort of students in 2016, MIT's PhD Program in Social and Engineering Systems (SES), launched by the Institute for Data, Systems, and Society (IDSS), has developed a community of students and alumni dedicated to tackling society’s biggest challenges w…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_837e3ae690e717c02858",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T21:48:56Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T22:38:30Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b218f2421325905bab85",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ea8d37c960faa8ee92e6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ea8d37c960faa8ee92e6",
+          "article_id": "art_f077a696d1648fe989829e6c",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T21:48:56Z",
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In a new 8-K notice filed after the closing bell on Wednesday , the company announced that chief executive Jensen Huang’s salary would be reduced to $1 through the end of the fiscal year."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8040bd4cc177da43f526",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T21:17:22Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T21:52:21Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b116549b8b8925e90f9f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_52771e8d6bcaf70a1d37"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_52771e8d6bcaf70a1d37",
+          "article_id": "art_943c5e21e1fbae6d511cbc25",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T21:17:22Z",
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_40a87fbb412edb40677d",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T21:15:28Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T21:33:28Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_af6d8d0a36f9b54ce34f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_bb4505fd41b5c18714ec"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bb4505fd41b5c18714ec",
+          "article_id": "art_602e2687e6bc14b6be18f172",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T21:15:28Z",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Texts unsealed in the DOJ’s indictment suggested that Alice Huang—whom US intelligence suspects may be a Chinese spy—served as a key middleman speeding up deliveries."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_50906e311d24643b0d78",
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T20:53:13Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T20:53:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_146d6216c75e50e7b5c2",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d209b16b81de16f8e900"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d209b16b81de16f8e900",
+          "article_id": "art_a4c5559d526e7bc4642fb342",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T20:53:13Z",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "According to his office, Hawley is the first Republican Senator to call for a data center moratorium."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f7544230a1b013548a49",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T20:04:30Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T20:04:36Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_81e23224c5a6c8334271",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_915f3778b2ca105fd16f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_915f3778b2ca105fd16f",
+          "article_id": "art_0c95bfcf4aa2cadaf2df7753",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T20:04:30Z",
+          "title": "AI’s Jevons paradox may be losing steam",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "If you’ve been paying attention to the AI boom, you might have heard founders and investors alike cite Jevons paradox, the idea that cheaper resources and more efficient use lead to increased consumption."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d699302317bdb2946e74",
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T19:20:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f08323b1d5c0b987e197",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_08943decea01dba23c15"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_08943decea01dba23c15",
+          "article_id": "art_035f724d84246441d440d646",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T19:20:00Z",
+          "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Now MIT aerospace engineers have found that one of the largest AI data centers in the United States is producing air pollution that is detectable from space."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_830f172e41f86aa1afb1",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T19:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T22:41:49Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_677619c72134b4e5bf26",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_2c2194264d74a9b326b0"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2c2194264d74a9b326b0",
+          "article_id": "art_0d72d815dfe4a531f249c575",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T19:00:00Z",
+          "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Anthropic is releasing a new Claude Explore page today that lets users discover artifacts made by their colleagues and adapt them to their own work."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_12f6fcee13656cf8ff02",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T17:59:42Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T18:16:16Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_90877f91e66620d91e04",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_240b47effa7db750a501"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_240b47effa7db750a501",
+          "article_id": "art_752407b3f175314e596b20cc",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T17:59:42Z",
+          "title": "Enable safe agentic payments through your agent with AgentCore payments",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amazon Bedrock AgentCore payments bridges the gap from discovery to checkout, so your shopping agent can complete a purchase right in the conversation."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_056f8c4f9dae6b08d0a0",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T17:59:36Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9ad24479f3bbb0c5e58d",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_401404d8b8aa0db03b0f"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_401404d8b8aa0db03b0f",
+          "article_id": "art_0f200a1c22daade2dd5d6ab4",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T17:59:36Z",
+          "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_38fdf6795d9e6dceb435",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T17:50:19Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T19:34:59Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d83b1a4b01bc3cd89d3a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_fafe708e9dc3e60bc8d9"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_fafe708e9dc3e60bc8d9",
+          "article_id": "art_e4763cf45753e0467eecda62",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T17:50:19Z",
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "After arriving in Instagram DMs last month , Meta’s AI agent Muse is now coming to Messenger chats, both directly in the stand-alone Messenger app and on Facebook, the company announced on Monday."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ef50772bfe627a2f797c",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T17:47:47Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T19:41:58Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9dd473405f2ea780126c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_bad0075d8435501f0a02"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bad0075d8435501f0a02",
+          "article_id": "art_a57efec6a1e75b08204aaf59",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T17:47:47Z",
+          "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Apple has released its annual list of the most downloaded apps and games of 2026 in the U.S., with OpenAI’s ChatGPT taking the top spot among free iPhone apps."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_69611d30a01cf9df1185",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T19:52:32Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_50dd8203a6fdd79d17c6",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5b5fff056c31e08ead19"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5b5fff056c31e08ead19",
+          "article_id": "art_8c2df18285f95a8dd742dc05",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T17:00:00Z",
+          "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Years after selling his developer tools startup Fig to Amazon , Brendan Falk (pictured above, right) is pursuing what he sees as the next frontier for vibe coding: not building websites or prototypes, but creating the software that businesses rely on to run their day-to-day oper…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_96b8fb87037a0535e251",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T16:30:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T20:52:49Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_284ed3849fcb0f2bee68",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_7f9a2e3f4aa0c3917d98"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7f9a2e3f4aa0c3917d98",
+          "article_id": "art_32194aa0a1ed5ec5e42d2770",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T16:30:00Z",
+          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Billionaire investor Chamath Palihapitiya is betting it can also be one of its biggest money makers."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_882d87a08f5c57535ac2",
+      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T16:25:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bd6641c0972a4e96700b",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_300a7d572e35717860db"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_300a7d572e35717860db",
+          "article_id": "art_4af3138970a9b15c0ec33944",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T16:25:00Z",
+          "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“Someone starting an antidepressant went from low to high model score."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dc924e78c1c440ddc14d",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T15:25:26Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T21:23:36Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8ed184573d14f4e45092",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_596abd9fa45b1bb42256"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_596abd9fa45b1bb42256",
+          "article_id": "art_1d6d97387a99dea4a3b12724",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T15:25:26Z",
+          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "AI agents can now make phone calls on behalf of their users, but getting them set up with a phone number of their own has been a challenge."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_30390cd540eeb5e12f4c",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T14:54:05Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T15:10:20Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3b142acc5c23bf2f5b46",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_8d5cbf210850556f70e9"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_8d5cbf210850556f70e9",
+          "article_id": "art_9d71440dbde09867a061665b",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T14:54:05Z",
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“Unfortunately, it feels roughly on track,” says Kokotajlo, whom I spoke to recently for a progress check on “AI 2027” as the new year approaches."
+        }
+      ]
+    },
     {
       "event_id": "evt_3dd1a206a14b5038e6d1",
       "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
@@ -113,6 +1273,44 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Now, Reflection is revealing its first foundation model, RM-1, which is intended to be compatible with millions of existing factory robot arms."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dc6bcdb57b9c0f495023",
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "category": "policy",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T12:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T16:13:00Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7a6c89ea28bf164462b0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_20fbdf26eb94efb5850d"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_20fbdf26eb94efb5850d",
+          "article_id": "art_f4299c4c8ccd85bf137c8e99",
+          "source_id": "us-nist",
+          "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T12:00:00Z",
+          "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+          "source_name": "美国国家标准与技术研究院 NIST",
+          "tier": "S",
+          "publisher": "us-nist",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
         }
       ]
     },
@@ -7708,71 +8906,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -7780,23 +8978,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -7804,23 +9002,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "collected": 0,
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -7828,159 +9026,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "collected": 6,
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "collected": 1,
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "collected": 2,
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "degraded",
       "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "collected": 1,
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "degraded",
-      "detail": "HTTP 429 ×1；URL outside source allowlist ×2",
+      "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -7988,7 +9186,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -7996,7 +9194,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -8004,27 +9202,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "collected": 1,
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-09T14:43:48.286827Z",
+      "checked_at": "2026-12-10T05:39:28.690634Z",
       "status": "ok",
       "detail": "",
       "collected": 14,
-      "last_success_at": "2026-12-09T14:43:48.286827Z"
+      "last_success_at": "2026-12-10T05:39:28.690634Z"
     }
   ],
   "usage": {
