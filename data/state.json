@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-10T05:39:28.690634Z",
-  "collected_at": "2026-12-10T05:39:28.690634Z",
+  "updated_at": "2026-12-10T14:24:08.865863Z",
+  "collected_at": "2026-12-10T14:24:08.865863Z",
   "articles": [
+    {
+      "event_id": "evt_0199ed62f0279ce8bb4f",
+      "title": "How much water and electricity does AI use?",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-10T14:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_835c47a821b0e3ee7532",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_a9928308deb9f685c531"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a9928308deb9f685c531",
+          "article_id": "art_a38d9f2a50d77ff9e20a054c",
+          "source_id": "openai",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "fetched_at": "2026-12-10T14:24:08.865863Z",
+          "published_at": "2026-12-10T14:00:00Z",
+          "title": "How much water and electricity does AI use?",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Since we launched ChatGPT four years ago, people have wondered how much water and power it takes for AI to answer a question."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ab9e278a7e0857e1e2ca",
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-10T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6bb9e1e7bf51907d9c2a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_286980f9abbe717f2773"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_286980f9abbe717f2773",
+          "article_id": "art_79ef3913df7194ed298ca81d",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+          "fetched_at": "2026-12-10T14:24:08.865863Z",
+          "published_at": "2026-12-10T13:10:00Z",
+          "title": "The Download: An AI doomsday forecast and the end of gas stations",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "As researchers found in a new study, we’ll probably be able to close a lot of these stations before drivers of gas-powered cars are truly inconvenienced."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a703b5aa48687fbf40b5",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-10T13:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_303771a6fb094fa97f09",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_971e7fe142d7887a7738"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_971e7fe142d7887a7738",
+          "article_id": "art_af138dc56738005502692d5a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "fetched_at": "2026-12-10T14:24:08.865863Z",
+          "published_at": "2026-12-10T13:00:00Z",
+          "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "While much of Silicon Valley’s AI coding boom has so far centered on letting developers write software faster, Conduct aims to help large enterprises figure out what needs to change in their software in the first place."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0142625683dee622c45c",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-10T06:51:01Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3a84b36a8a35c26249ad",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_3edec3a32f3b857e9e49"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3edec3a32f3b857e9e49",
+          "article_id": "art_44c0612fc059f8898bc887af",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+          "fetched_at": "2026-12-10T14:24:08.865863Z",
+          "published_at": "2026-12-10T06:51:01Z",
+          "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app."
+        }
+      ]
+    },
     {
       "event_id": "evt_0cde84195bff7dc26b3e",
       "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
@@ -8906,71 +9058,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "collected": 1,
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
-      "status": "ok",
-      "detail": "",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
+      "status": "degraded",
+      "detail": "article body or headline could not be extracted ×1",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -8978,23 +9130,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -9002,23 +9154,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
-      "status": "ok",
-      "detail": "",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
+      "status": "degraded",
+      "detail": "article body or headline could not be extracted ×1",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -9026,159 +9178,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
-      "collected": 6,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "collected": 7,
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
-    },
-    {
-      "source_id": "windsurf-devin",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
-    },
-    {
-      "source_id": "nvidia",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
-    },
-    {
-      "source_id": "amd",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
-    },
-    {
-      "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
-    },
-    {
-      "source_id": "aws",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
+    },
+    {
+      "source_id": "windsurf-devin",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
+    },
+    {
+      "source_id": "nvidia",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
+    },
+    {
+      "source_id": "amd",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
+    },
+    {
+      "source_id": "google-cloud-tpu",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
+    },
+    {
+      "source_id": "aws",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 2,
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "degraded",
       "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "degraded",
-      "detail": "URL outside source allowlist ×2",
+      "detail": "URL outside source allowlist ×1",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "degraded",
-      "detail": "article title does not match the listing ×3",
+      "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -9186,7 +9338,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -9194,7 +9346,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -9202,27 +9354,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "collected": 3,
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-10T05:39:28.690634Z",
+      "checked_at": "2026-12-10T14:24:08.865863Z",
       "status": "ok",
       "detail": "",
       "collected": 14,
-      "last_success_at": "2026-12-10T05:39:28.690634Z"
+      "last_success_at": "2026-12-10T14:24:08.865863Z"
     }
   ],
   "usage": {
@@ -9281,6 +9433,13 @@
       "prompt_tokens": 3192,
       "completion_tokens": 2597,
       "total_tokens": 5789
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "requests": 1,
+      "prompt_tokens": 3245,
+      "completion_tokens": 2339,
+      "total_tokens": 5584
     }
   },
   "analysis_cache": {
@@ -10159,6 +10318,139 @@
       "category": "industry",
       "evidence_ids": [
         "ev_eab8fdd30dbb37f9fb5a"
+      ]
+    },
+    "0878fec2a7b6b5c21df20f0738602b7bf90b4483df970e6e9d758fcdfaa81fbf": {
+      "event_id": "evt_f8e034e5aa571a8a68a0",
+      "title": "MIT 社会与工程系统博士项目介绍跨学科人才培养",
+      "summary": "MIT 数据、系统与社会研究所（IDSS）介绍其社会与工程系统（SES）博士项目：自 2016 年招收首批学生以来，该项目已形成致力于应对社会重大挑战的学生与校友群体。",
+      "background": "SES 博士项目由 IDSS 设立，强调跨学科方法应对社会性难题。",
+      "importance": "属教育项目介绍，对关注跨学科研究培养的人群有参考价值，技术影响有限。",
+      "score": 3,
+      "category": "research",
+      "evidence_ids": [
+        "ev_637d7557ba3ea2dd86fa"
+      ]
+    },
+    "d86b62a79fd4a82824fce5384bac0c48cd064073fc732256523acfff24b68572": {
+      "event_id": "evt_d699302317bdb2946e74",
+      "title": "MIT 研究：数据中心产生的污染可从太空探测到",
+      "summary": "MIT 航空航天工程师发现，美国最大的 AI 数据中心之一正在产生可从太空探测到的空气污染。",
+      "background": "该研究关注大型 AI 数据中心的空气排放，并采用卫星遥感方式探测其污染信号。",
+      "importance": "为数据中心环境影响讨论提供了可观测证据，可能引起对 AI 基础设施排放的关注。",
+      "score": 6,
+      "category": "research",
+      "evidence_ids": [
+        "ev_08943decea01dba23c15"
+      ]
+    },
+    "57451a7c9b1328f55687ee86b6a64b7a9b773c89e471d6177fca5a6004842c18": {
+      "event_id": "evt_12f6fcee13656cf8ff02",
+      "title": "通过 AgentCore payments 让智能体实现安全支付",
+      "summary": "Amazon Bedrock AgentCore payments 打通从商品发现到结账的流程，使购物智能体可在对话中完成购买。",
+      "background": "AgentCore 是 Amazon Bedrock 的智能体能力组件；payments 功能旨在让智能体在对话内完成交易闭环。",
+      "importance": "为构建购物类智能体的开发者提供支付环节支持，属平台能力扩展。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_240b47effa7db750a501"
+      ]
+    },
+    "593b5dc1e806b75ac188d8609c2f147b83205aa09d3b484f594a8f404afad794": {
+      "event_id": "evt_056f8c4f9dae6b08d0a0",
+      "title": "AgentCore payments 扩展支持智能体商务，接入 Stripe、PayPal 和 Amazon Pay",
+      "summary": "AWS 表示，在 re:Invent 上扩展了 Amazon Bedrock AgentCore 的 AgentCore payments 能力，以支持智能体商务。",
+      "background": "AgentCore payments 是 Amazon Bedrock AgentCore 的一项能力，此次扩展面向智能体驱动的商务场景。",
+      "importance": "支付与商务集成是智能体落地的关键环节，对开发者有实用价值。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_401404d8b8aa0db03b0f"
+      ]
+    },
+    "a4e5d20e70b6687e4e8a34de16168277541ce42b6df5936bda1f69e8a4ada3ef": {
+      "event_id": "evt_882d87a08f5c57535ac2",
+      "title": "AI 传感器可从空气中判断有人正在服用抗抑郁药",
+      "summary": "MIT 报道介绍一种 AI 传感器，其模型评分可在某人开始服用抗抑郁药后从低升高。",
+      "background": "该报道以模型评分变化描述传感器对与抗抑郁药相关信号的响应。",
+      "importance": "展示了传感与 AI 结合在健康相关监测上的探索，但证据仅为单一描述性引述。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_300a7d572e35717860db"
+      ]
+    },
+    "4747e4584ef99efab3630a81b44dd1cb7ef8ccb282fc224746165a3d99bdd14f": {
+      "event_id": "evt_dc6bcdb57b9c0f495023",
+      "title": "NIST 起草更新版超级智能风险管理框架并征求公众意见",
+      "summary": "NIST 表示已起草更新版超级智能风险管理框架，并公开征求公众意见。",
+      "background": "风险管理框架用于组织识别与管理相关风险；此次为更新草案并进入公众评议阶段。",
+      "importance": "涉及 AI 治理与标准制定，对政策与合规关注者有参考意义。",
+      "score": 6,
+      "category": "policy",
+      "evidence_ids": [
+        "ev_20fbdf26eb94efb5850d"
+      ]
+    },
+    "18cd1005f28346259d6219b6e820171eabc6f107fab930d6226b3da3ac6a74bb": {
+      "event_id": "evt_a5ba31a4ce011e42de18",
+      "title": "MIT 将在新量子系统实验室部署谷歌量子计算机",
+      "summary": "MIT 与 Google Quantum AI 宣布，MIT 量子系统实验室将成为首个本地部署先进谷歌量子计算系统的站点，供 MIT 及其他符合条件的研究人员使用。",
+      "background": "本地部署指将量子计算系统置于研究机构现场，便于研究人员直接使用。",
+      "importance": "机构级量子计算资源落地可能推动相关研究，但具体能力与时间表未在证据中说明。",
+      "score": 6,
+      "category": "research",
+      "evidence_ids": [
+        "ev_4e1ad938011720db8038"
+      ]
+    },
+    "41dbe602239f9689ff41f99c380ae1e072c7de66f5d3a188375d9167361b8335": {
+      "event_id": "evt_e90139c7aea46c0db771",
+      "title": "新方法更准确识别未知分子",
+      "summary": "MIT 报道介绍一种新的深度学习模型，作者报告其能以高于现有方法的准确率识别未知化合物、新型临床生物标志物或环境污染物。",
+      "background": "质谱等方法会将分子打碎成片段，再据此重建化学结构以识别未知分子；该模型以深度学习改进这一过程。",
+      "importance": "若作者报告成立，可能提升化学与生物标志物分析效率，但结果尚待独立验证。",
+      "score": 6,
+      "category": "research",
+      "evidence_ids": [
+        "ev_7eca7a5b5e76afea205d",
+        "ev_a409455a77366c1fe6df"
+      ]
+    },
+    "2997c61d7f36a8dc85d44aa7a0647672e911aa93c677628e0930f18c7bcec22b": {
+      "event_id": "evt_deb27803a2e0b01170ff",
+      "title": "X 前产品负责人创办信任基础设施初创公司 Foil",
+      "summary": "据 TechCrunch 报道，一家名为 Foil 的新初创公司希望帮助区分真假。",
+      "background": "报道将其定位为信任基础设施方向，但未提供更多技术细节。",
+      "importance": "属早期创业动态，信息有限，影响尚不明确。",
+      "score": 3,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_74b6232aa9166cdf8fef"
+      ]
+    },
+    "f883dd76638db6130814c4102b0e5b192d6bd160a663e3d2d83c56a79ce9e0ce": {
+      "event_id": "evt_837e3ae690e717c02858",
+      "title": "英伟达将 CEO 黄仁勋薪水降至 1 美元",
+      "summary": "据 TechCrunch 报道，英伟达在周三收盘后提交的 8-K 文件中宣布，将首席执行官黄仁勋的薪水在本财年结束前降至 1 美元。",
+      "background": "8-K 为上市公司重大事项披露文件；报道称此次调整持续至本财年结束。",
+      "importance": "属公司治理层面的报道，对行业观察有一定话题性，但实际影响有限。",
+      "score": 4,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_ea8d37c960faa8ee92e6"
+      ]
+    },
+    "deb00210b8a37a3841832e5394d07023ebc623c0cc012fee07af3b94ac15497f": {
+      "event_id": "evt_40a87fbb412edb40677d",
+      "title": "解封短信显示 Alice Huang 涉嫌参与向中国走私英伟达芯片",
+      "summary": "据 Ars Technica 报道，美国司法部起诉书中解封的短信显示，被美国情报部门怀疑可能是中国间谍的 Alice Huang 充当关键中间人，加快了交付速度。",
+      "background": "报道围绕司法部起诉书中的短信证据展开，涉及芯片交付环节。",
+      "importance": "涉及出口管制与执法议题，但相关指控与身份判断均来自报道与起诉书材料。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_bb4505fd41b5c18714ec"
       ]
     }
   }

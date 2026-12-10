@@ -1,0 +1,401 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:25:39.575128+00:00",
+  "window_start": "2026-12-09T00:17:00+00:00",
+  "window_end": "2026-12-10T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "4ed295f8e62a79bd8b3a121e9f2d83909da4b52f2a6b0e71a12c0593567d8a08",
+  "overview": [
+    "evt_d699302317bdb2946e74",
+    "evt_dc6bcdb57b9c0f495023",
+    "evt_a5ba31a4ce011e42de18",
+    "evt_e90139c7aea46c0db771"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_d699302317bdb2946e74",
+      "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T19:20:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f08323b1d5c0b987e197",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_08943decea01dba23c15"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_08943decea01dba23c15",
+          "article_id": "art_035f724d84246441d440d646",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T19:20:00Z",
+          "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Now MIT aerospace engineers have found that one of the largest AI data centers in the United States is producing air pollution that is detectable from space."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_d699302317bdb2946e74",
+        "title": "MIT 研究：数据中心产生的污染可从太空探测到",
+        "summary": "MIT 航空航天工程师发现，美国最大的 AI 数据中心之一正在产生可从太空探测到的空气污染。",
+        "background": "该研究关注大型 AI 数据中心的空气排放，并采用卫星遥感方式探测其污染信号。",
+        "importance": "为数据中心环境影响讨论提供了可观测证据，可能引起对 AI 基础设施排放的关注。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_08943decea01dba23c15"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_dc6bcdb57b9c0f495023",
+      "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+      "category": "policy",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T12:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T16:13:00Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7a6c89ea28bf164462b0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_20fbdf26eb94efb5850d"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_20fbdf26eb94efb5850d",
+          "article_id": "art_f4299c4c8ccd85bf137c8e99",
+          "source_id": "us-nist",
+          "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T12:00:00Z",
+          "title": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment",
+          "source_name": "美国国家标准与技术研究院 NIST",
+          "tier": "S",
+          "publisher": "us-nist",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_dc6bcdb57b9c0f495023",
+        "title": "NIST 起草更新版超级智能风险管理框架并征求公众意见",
+        "summary": "NIST 表示已起草更新版超级智能风险管理框架，并公开征求公众意见。",
+        "background": "风险管理框架用于组织识别与管理相关风险；此次为更新草案并进入公众评议阶段。",
+        "importance": "涉及 AI 治理与标准制定，对政策与合规关注者有参考意义。",
+        "score": 6,
+        "category": "policy",
+        "evidence_ids": [
+          "ev_20fbdf26eb94efb5850d"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_a5ba31a4ce011e42de18",
+      "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T11:30:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_385a1476ad87dc35a6d3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_4e1ad938011720db8038"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4e1ad938011720db8038",
+          "article_id": "art_eb622fad40b9b978c3bc8005",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+          "fetched_at": "2026-12-09T14:43:48.286827Z",
+          "published_at": "2026-12-09T11:30:00Z",
+          "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In a leap toward reaching the next frontier of computing, MIT and Google Quantum AI have announced that MIT’s Quantum Systems Laboratory will be the first on-premises site for a state-of-the-art Google quantum computing system, enabling researchers from MIT and other eligible in…"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_a5ba31a4ce011e42de18",
+        "title": "MIT 将在新量子系统实验室部署谷歌量子计算机",
+        "summary": "MIT 与 Google Quantum AI 宣布，MIT 量子系统实验室将成为首个本地部署先进谷歌量子计算系统的站点，供 MIT 及其他符合条件的研究人员使用。",
+        "background": "本地部署指将量子计算系统置于研究机构现场，便于研究人员直接使用。",
+        "importance": "机构级量子计算资源落地可能推动相关研究，但具体能力与时间表未在证据中说明。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_4e1ad938011720db8038"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_e90139c7aea46c0db771",
+      "title": "A better way to identify unknown molecules",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T10:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_da4de8fdd426fa909327",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_7eca7a5b5e76afea205d"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_5e004ee112cefabf8fad",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_a409455a77366c1fe6df"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7eca7a5b5e76afea205d",
+          "article_id": "art_3216db47d4e571fe01c20e4e",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T10:00:00Z",
+          "title": "A better way to identify unknown molecules",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "They try to reconstruct the chemical structure from those fragments to identify unknown molecules."
+        },
+        {
+          "evidence_id": "ev_a409455a77366c1fe6df",
+          "article_id": "art_3216db47d4e571fe01c20e4e",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+          "fetched_at": "2026-12-09T11:12:27.461104Z",
+          "published_at": "2026-12-09T10:00:00Z",
+          "title": "A better way to identify unknown molecules",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A new deep-learning model enables scientists to identify unknown chemical compounds, novel clinical biomarkers, or environmental pollutants with greater accuracy than current methods."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_e90139c7aea46c0db771",
+        "title": "新方法更准确识别未知分子",
+        "summary": "MIT 报道介绍一种新的深度学习模型，作者报告其能以高于现有方法的准确率识别未知化合物、新型临床生物标志物或环境污染物。",
+        "background": "质谱等方法会将分子打碎成片段，再据此重建化学结构以识别未知分子；该模型以深度学习改进这一过程。",
+        "importance": "若作者报告成立，可能提升化学与生物标志物分析效率，但结果尚待独立验证。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_7eca7a5b5e76afea205d",
+          "ev_a409455a77366c1fe6df"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_40a87fbb412edb40677d",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-09T21:15:28Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T21:33:28Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_af6d8d0a36f9b54ce34f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_bb4505fd41b5c18714ec"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bb4505fd41b5c18714ec",
+          "article_id": "art_602e2687e6bc14b6be18f172",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T21:15:28Z",
+          "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Texts unsealed in the DOJ’s indictment suggested that Alice Huang—whom US intelligence suspects may be a Chinese spy—served as a key middleman speeding up deliveries."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_40a87fbb412edb40677d",
+        "title": "解封短信显示 Alice Huang 涉嫌参与向中国走私英伟达芯片",
+        "summary": "据 Ars Technica 报道，美国司法部起诉书中解封的短信显示，被美国情报部门怀疑可能是中国间谍的 Alice Huang 充当关键中间人，加快了交付速度。",
+        "background": "报道围绕司法部起诉书中的短信证据展开，涉及芯片交付环节。",
+        "importance": "涉及出口管制与执法议题，但相关指控与身份判断均来自报道与起诉书材料。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_bb4505fd41b5c18714ec"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_12f6fcee13656cf8ff02",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T17:59:42Z",
+      "event_at": null,
+      "updated_at": "2026-12-09T18:16:16Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_90877f91e66620d91e04",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_240b47effa7db750a501"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_240b47effa7db750a501",
+          "article_id": "art_752407b3f175314e596b20cc",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T17:59:42Z",
+          "title": "Enable safe agentic payments through your agent with AgentCore payments",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amazon Bedrock AgentCore payments bridges the gap from discovery to checkout, so your shopping agent can complete a purchase right in the conversation."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_12f6fcee13656cf8ff02",
+        "title": "通过 AgentCore payments 让智能体实现安全支付",
+        "summary": "Amazon Bedrock AgentCore payments 打通从商品发现到结账的流程，使购物智能体可在对话中完成购买。",
+        "background": "AgentCore 是 Amazon Bedrock 的智能体能力组件；payments 功能旨在让智能体在对话内完成交易闭环。",
+        "importance": "为构建购物类智能体的开发者提供支付环节支持，属平台能力扩展。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_240b47effa7db750a501"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_056f8c4f9dae6b08d0a0",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-09T17:59:36Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9ad24479f3bbb0c5e58d",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_401404d8b8aa0db03b0f"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_401404d8b8aa0db03b0f",
+          "article_id": "art_0f200a1c22daade2dd5d6ab4",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+          "fetched_at": "2026-12-10T05:39:28.690634Z",
+          "published_at": "2026-12-09T17:59:36Z",
+          "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Last week at AWS re:Invent, we expanded AgentCore payments, a capability of Amazon Bedrock AgentCore, to support agentic commerce."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_056f8c4f9dae6b08d0a0",
+        "title": "AgentCore payments 扩展支持智能体商务，接入 Stripe、PayPal 和 Amazon Pay",
+        "summary": "AWS 表示，在 re:Invent 上扩展了 Amazon Bedrock AgentCore 的 AgentCore payments 能力，以支持智能体商务。",
+        "background": "AgentCore payments 是 Amazon Bedrock AgentCore 的一项能力，此次扩展面向智能体驱动的商务场景。",
+        "importance": "支付与商务集成是智能体落地的关键环节，对开发者有实用价值。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_401404d8b8aa0db03b0f"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "智能体支付与商务集成连续出现，显示平台正把交易环节纳入智能体工作流，实际采用情况有待观察。",
+      "event_ids": [
+        "evt_12f6fcee13656cf8ff02",
+        "evt_056f8c4f9dae6b08d0a0"
+      ]
+    }
+  ],
+  "version": "222539-4ed295f8e62a"
+}
