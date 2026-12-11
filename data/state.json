@@ -1,7 +1,554 @@
 {
-  "updated_at": "2026-12-10T22:27:28.893926Z",
-  "collected_at": "2026-12-10T22:27:28.893926Z",
+  "updated_at": "2026-12-11T11:46:30.003352Z",
+  "collected_at": "2026-12-11T11:46:30.003352Z",
   "articles": [
+    {
+      "event_id": "evt_fccb3548e0db16d918a1",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T10:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T10:09:06Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_76e58b6d14fb47078759",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_eb735025a0afc8e402d6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_eb735025a0afc8e402d6",
+          "article_id": "art_dedb747dae02217fe2973036",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T10:00:00Z",
+          "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The problem is that, as things stand, we don’t really know if AI does improve things."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a75d90ce29974309b3a7",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T07:41:20Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T07:41:27Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_104398922a8ebf3eeedf",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4ec1a6fdad89e09a66aa"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4ec1a6fdad89e09a66aa",
+          "article_id": "art_614cdcfa2c6d4773419ee9ea",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T07:41:20Z",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Noah Shinn, CEO of the AI startup Instinct, said the company’s personal agent will be removed from WhatsApp on December 14, except in some places like Europe, Brazil, and Turkey, where regulators have acted to stop Meta from shutting rival AI assistants out of the app."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_085c66cd79347ea697d8",
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0c9be3b3d51d51addb97",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_2b037c8b138bd3729ec8"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_767ab5eb73c4278a6508",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_de7f8271368c7c176f9b"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2b037c8b138bd3729ec8",
+          "article_id": "art_68b700eb418103b90727f478",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15506",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi."
+        },
+        {
+          "evidence_id": "ev_de7f8271368c7c176f9b",
+          "article_id": "art_68b700eb418103b90727f478",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15506",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce a small, native-reviewed diagnostic benchmark of 60 items that targets this gap, spanning three registers (French-Darija code-switch, Arabizi, Arabic-script Darija) and three task categories (factual QA, reasoning, instruction-following)."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5bebf98d079889840d15",
+      "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_daf446e4966040d6c643",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_09d1e2b29548017a317c"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_09d1e2b29548017a317c",
+          "article_id": "art_2be6d81112d76864da0b11ee",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15517",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI)."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c6f5946665eeae373d9a",
+      "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3e43cc87d8b9c8eabc31",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_f67b9a95f2130b0c0664"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_2438b0d701a2690f9c0e",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_d3dc0e422abd3dd6bc6a"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f67b9a95f2130b0c0664",
+          "article_id": "art_53295ef5fe1305df6527ed90",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15514",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs."
+        },
+        {
+          "evidence_id": "ev_d3dc0e422abd3dd6bc6a",
+          "article_id": "art_53295ef5fe1305df6527ed90",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15514",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce ST-Crisis, a benchmark dataset designed to evaluate spatiotemporal grounding and reasoning in crisis response."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c8a79c7bc27b6cf43957",
+      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_40be8ee5fad397e66a89",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_58195a1f77454a3d1135"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_67b74a9c2acd2bce3128",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_5bf10b171e7f77221264"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_58195a1f77454a3d1135",
+          "article_id": "art_45f4a2f375f02dd34d1e7d62",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15508",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem."
+        },
+        {
+          "evidence_id": "ev_5bf10b171e7f77221264",
+          "article_id": "art_45f4a2f375f02dd34d1e7d62",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15508",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_cb1539d31ccc8feda868",
+      "title": "Algorithmic Accuracy or Popular Parroting? Large Language Models and Crowd Bias in the FIFA World Cup 2026",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f61865b18dd3d1c52f5c",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_d679c829d9db99da3c3d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_9bbef8c1bec76050199d",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_bf0bb306e28507e69518"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d679c829d9db99da3c3d",
+          "article_id": "art_91f9f3a3e7da1716b0b7c136",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15518",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "Algorithmic Accuracy or Popular Parroting? Large Language Models and Crowd Bias in the FIFA World Cup 2026",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "With the FIFA World Cup 2026 now concluded, global focus has shifted from pre-tournament excitement to evaluating the predictive tools that attempted to forecast the tournament."
+        },
+        {
+          "evidence_id": "ev_bf0bb306e28507e69518",
+          "article_id": "art_91f9f3a3e7da1716b0b7c136",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15518",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "Algorithmic Accuracy or Popular Parroting? Large Language Models and Crowd Bias in the FIFA World Cup 2026",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Our study was conducted in three experiments."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_969bc5f6f3c767d1deea",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T02:00:19Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T02:00:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_53f353a583f6c5fe14f4",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_4eeab04fa83da6d4796e"
+          ],
+          "uncertainty": "已找到研究机构的公开发布。同行评审状态和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_4729b2559a431a6e0431",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_fb1d1714b1600b46473f"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4eeab04fa83da6d4796e",
+          "article_id": "art_596762f30636b0c9b6e0acea",
+          "source_id": "microsoft-research",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T02:00:19Z",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "source_name": "Microsoft Research",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "research",
+          "extraction_status": "full",
+          "excerpt": "With Microsoft services and products reaching billions of people worldwide, the company has an opportunity to bring advances in AI research to extraordinary scale, along with a responsibility to help make AI more capable, reliable, efficient, and trustworthy."
+        },
+        {
+          "evidence_id": "ev_fb1d1714b1600b46473f",
+          "article_id": "art_596762f30636b0c9b6e0acea",
+          "source_id": "microsoft-research",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T02:00:19Z",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "source_name": "Microsoft Research",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "research",
+          "extraction_status": "full",
+          "excerpt": "The researchers built a benchmark of 39,016 navigation trajectories paired with 117,048 human-verified instructions, then tested two approaches."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1ee6881181976779c377",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T00:55:42Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T06:23:58Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4bbb572127b43380c87b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9f81b02f1c3740f8b863"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9f81b02f1c3740f8b863",
+          "article_id": "art_011107cbb7b9664c006e680e",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T00:55:42Z",
+          "title": "Nvidia’s stock gives back its Huang bump entirely",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Nvidia’s stock closed Thursday at $125.57, down 5.5% and just 4 cents above where it sat before Huang returned as CEO on Nov."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e8c1494427d64a469a0c",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ac140adb73f4015da01a",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_ca77e4142d4257040f40"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ca77e4142d4257040f40",
+          "article_id": "art_5232e4b68b587092bc7d4e96",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T00:00:00Z",
+          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Stream an S3 prefix into a HuggingFace Bucket, on HF Jobs."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7abafec9872ad39c2030",
+      "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-10T22:29:27Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_255fe0bdaa99617e8c28",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6ffc18dde5c5342d2ad2"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_652bec122b95239b5536",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6ffc18dde5c5342d2ad2"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6ffc18dde5c5342d2ad2",
+          "article_id": "art_b9f3460ce7595620150f2104",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-10T22:29:27Z",
+          "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "To address this challenge, Jamf built a natural language AI assistant on AWS serverless infrastructure and Amazon Bedrock , now generally available across its customer base."
+        }
+      ]
+    },
     {
       "event_id": "evt_ed24b0899af97089c4ad",
       "title": "Build conversational voice agents on WebRTC with Amazon IVS",
@@ -47,7 +594,7 @@
       "status": "reported",
       "published_at": "2026-12-10T21:20:03Z",
       "event_at": null,
-      "updated_at": "2026-12-10T21:20:09Z",
+      "updated_at": "2026-12-10T23:55:32Z",
       "material_update_at": null,
       "facts": [
         {
@@ -85,7 +632,7 @@
       "status": "reported",
       "published_at": "2026-12-10T21:14:59Z",
       "event_at": null,
-      "updated_at": "2026-12-10T21:15:05Z",
+      "updated_at": "2026-12-10T23:20:46Z",
       "material_update_at": null,
       "facts": [
         {
@@ -94,6 +641,15 @@
           "status": "reported",
           "evidence_ids": [
             "ev_8ed52d3e2767aa2b3fb9"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        },
+        {
+          "fact_id": "fact_0ff1f8669adbe78658d4",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6244a84614aab05003ba"
           ],
           "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
         }
@@ -113,6 +669,21 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Specifically, Klinger said his resignation was “because the company broke its promise not to develop AI for autonomous weapons” and because he is “alarmed at the reckless pace of AI development at Google and other frontier labs.”"
+        },
+        {
+          "evidence_id": "ev_6244a84614aab05003ba",
+          "article_id": "art_017c58d8b6d8bb81c52dc283",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-10T21:14:59Z",
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Specifically, Klingner said his resignation was “because the company broke its promise not to develop AI for autonomous weapons” and because he is “alarmed at the reckless pace of AI development at Google and other frontier labs.”"
         }
       ]
     },
@@ -210,6 +781,15 @@
             "ev_ca6609c1d25b8e869a9b"
           ],
           "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_80680eccf35908da1880",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_a4a1724c833d2c3ade5c"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
         }
       ],
       "evidence": [
@@ -227,6 +807,21 @@
           "article_kind": "changelog",
           "extraction_status": "full",
           "excerpt": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview."
+        },
+        {
+          "evidence_id": "ev_a4a1724c833d2c3ade5c",
+          "article_id": "art_d099b972c4453535fd5799e5",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-10T19:34:24Z",
+          "title": "Programmatic tool calling in GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview."
         }
       ]
     },
@@ -527,7 +1122,7 @@
       "status": "verified_primary",
       "published_at": "2026-12-10T17:02:23Z",
       "event_at": null,
-      "updated_at": null,
+      "updated_at": "2026-12-10T22:35:54Z",
       "material_update_at": null,
       "facts": [
         {
@@ -1435,6 +2030,44 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Owing to the modularity of the framework and the incredible activity in the open voice AI ecosystem, we can keep improving our product as new open models emerge."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_defb8def23f762d0da66",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-10T00:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T00:24:09.783000Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f036632d45dac711e511",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_f1f14e80804b61cef1cf"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f1f14e80804b61cef1cf",
+          "article_id": "art_88ab0d834e140996004aa710",
+          "source_id": "anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-10T00:00:00Z",
+          "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+          "source_name": "Anthropic Newsroom",
+          "tier": "S",
+          "publisher": "anthropic",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In August 2026, we published our most recent Risk Report , a regular assessment of the level of catastrophic risk our AI systems pose and what we’re doing to reduce it."
         }
       ]
     },
@@ -9966,71 +10599,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "collected": 1,
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "degraded",
       "detail": "article body or headline could not be extracted ×1",
       "collected": 1,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -10038,47 +10671,47 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
-      "status": "unavailable",
-      "detail": "robots.txt HTTP 567",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
+      "status": "degraded",
+      "detail": "HTTP 567 ×8",
       "collected": 0,
-      "last_success_at": "2026-12-08T04:59:11.623261Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
-      "status": "degraded",
-      "detail": "article body or headline could not be extracted ×2",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
+      "status": "ok",
+      "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -10086,159 +10719,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
-    },
-    {
-      "source_id": "mit-news",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
+    },
+    {
+      "source_id": "mit-news",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "collected": 3,
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
-      "collected": 7,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "collected": 8,
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "degraded",
-      "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
+      "detail": "source time limit reached ×1",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×1",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -10246,7 +10879,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -10254,7 +10887,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -10262,27 +10895,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
-      "status": "degraded",
-      "detail": "article restricted by publisher ×1",
-      "collected": 1,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
-    },
-    {
-      "source_id": "ars-technica",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
+    },
+    {
+      "source_id": "ars-technica",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 2,
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-10T22:27:28.893926Z",
+      "checked_at": "2026-12-11T11:46:30.003352Z",
       "status": "ok",
       "detail": "",
       "collected": 10,
-      "last_success_at": "2026-12-10T22:27:28.893926Z"
+      "last_success_at": "2026-12-11T11:46:30.003352Z"
     }
   ],
   "usage": {
