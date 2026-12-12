@@ -1,0 +1,684 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T14:44:38.839693+00:00",
+  "window_start": "2026-12-11T00:17:00+00:00",
+  "window_end": "2026-12-12T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "ca93655e1fea61f9f145a029fba6cabffab07c949f30c2da47b3924d7902b224",
+  "overview": [
+    "evt_92f8df3beb69f82b924f",
+    "evt_a55f05f010189975d7b9",
+    "evt_c8a79c7bc27b6cf43957",
+    "evt_ca5d681a94af91669afe"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_92f8df3beb69f82b924f",
+      "title": "Introducing GPT‑6.3 Astra",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T19:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3b862d62f4a33fbe3147",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d9c1333f44deff46f067"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_115450ce1a4eb7d89859",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e059c056986aa758f3a7"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d9c1333f44deff46f067",
+          "article_id": "art_1a6b30badb691c99ca779e38",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T19:00:00Z",
+          "title": "Introducing GPT‑6.3 Astra",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        },
+        {
+          "evidence_id": "ev_e059c056986aa758f3a7",
+          "article_id": "art_1a6b30badb691c99ca779e38",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T19:00:00Z",
+          "title": "Introducing GPT‑6.3 Astra",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_92f8df3beb69f82b924f",
+        "title": "推出 GPT‑6.3 Astra",
+        "summary": "OpenAI宣布推出新旗舰模型GPT‑6.3 Astra，称其用于最困难的工作；证据中另提及Harvey法律智能体基准，但未给出具体结果。",
+        "background": "旗舰模型指厂商定位最高的通用模型；Harvey法律智能体基准用于多步法律任务评估。",
+        "importance": "新旗舰模型发布通常影响开发者选型，但证据未提供能力细节。",
+        "score": 7,
+        "category": "models",
+        "evidence_ids": [
+          "ev_d9c1333f44deff46f067",
+          "ev_e059c056986aa758f3a7"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_ca5d681a94af91669afe",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T16:05:06Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T17:32:28Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_39c57a9abeb830eb8e5a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9a65755e8321f1fa4325"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9a65755e8321f1fa4325",
+          "article_id": "art_3ba506ed22e3b9baecbc7806",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T16:05:06Z",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "officials and top AI companies are discussing what it would look like to nationalize AI in a way that might classify frontier research as a national security secret or require stricter federal oversight, Axios reports ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_ca5d681a94af91669afe",
+        "title": "性、毒品与安全许可：AI 国有化的麻烦",
+        "summary": "据媒体报道，援引Axios消息，官员与头部AI公司正在讨论将AI国有化的可能形式，包括将前沿研究列为国家安全机密或要求更严格的联邦监管。",
+        "background": "国有化指政府接管或深度控制相关产业；前沿研究指能力最先进的模型研究。该讨论来自媒体报道，尚未形成政策。",
+        "importance": "涉及AI治理与监管走向，潜在影响面大，但目前仅为讨论层面。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_9a65755e8321f1fa4325"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_462a3a827c27db76e0c8",
+      "title": "Easing power grid congestion",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T15:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T15:04:48.860809Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4c433c6610a122c78c39",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_317d360163d1cbfa31f9"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_317d360163d1cbfa31f9",
+          "article_id": "art_34c9d7b5e73b0d86ce3013ff",
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T15:00:00Z",
+          "title": "Easing power grid congestion",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Introducing two new methods that help relieve power grid congestion in milliseconds"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_462a3a827c27db76e0c8",
+        "title": "缓解电网拥堵",
+        "summary": "DeepMind宣布推出两种新方法，可在毫秒级帮助缓解电网拥堵。",
+        "background": "电网拥堵指输电容量不足导致的部分线路过载；毫秒级响应意味着接近实时控制。",
+        "importance": "将AI方法用于能源基础设施调度，潜在应用面广，但证据仅限发布方声明。",
+        "score": 6,
+        "category": "models",
+        "evidence_ids": [
+          "ev_317d360163d1cbfa31f9"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_a55f05f010189975d7b9",
+      "title": "GPT-6.3 Astra is now available in Devin",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_33cee1f2eb16041506c9",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6e59bb8fb824a08caebc"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_1485c0ccf19818f15a8c",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_842ff301fff4964a23c3"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6e59bb8fb824a08caebc",
+          "article_id": "art_9785422c4f0e90183876b5e8",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/gpt-6-3-astra",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T08:00:00Z",
+          "title": "GPT-6.3 Astra is now available in Devin",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "GPT-6.3 Astra is now live in Devin Desktop and Devin CLI."
+        },
+        {
+          "evidence_id": "ev_842ff301fff4964a23c3",
+          "article_id": "art_9785422c4f0e90183876b5e8",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/gpt-6-3-astra",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T08:00:00Z",
+          "title": "GPT-6.3 Astra is now available in Devin",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On FrontierCode 2.0 , our benchmark that evaluates models on real-world engineering tasks based on quality and mergeability, GPT-6.3 Astra scores 44.1%, level with GPT-6.2 Astra’s 44.2%."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_a55f05f010189975d7b9",
+        "title": "GPT-6.3 Astra 现已在 Devin 中可用",
+        "summary": "Windsurf/Devin宣布GPT-6.3 Astra已在Devin Desktop和Devin CLI上线；其作者报告称，在FrontierCode 2.0基准上该模型得分44.1%，与GPT-6.2 Astra的44.2%持平。",
+        "background": "FrontierCode 2.0是评估模型在真实工程任务上质量与可合并性的基准；上述得分为发布方报告，非独立验证。",
+        "importance": "新模型进入编码智能体产品，但基准表现与上一代持平，实用性提升有限。",
+        "score": 6,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_6e59bb8fb824a08caebc",
+          "ev_842ff301fff4964a23c3"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_c8a79c7bc27b6cf43957",
+      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_40be8ee5fad397e66a89",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_58195a1f77454a3d1135"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_67b74a9c2acd2bce3128",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_5bf10b171e7f77221264"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_58195a1f77454a3d1135",
+          "article_id": "art_45f4a2f375f02dd34d1e7d62",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15508",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem."
+        },
+        {
+          "evidence_id": "ev_5bf10b171e7f77221264",
+          "article_id": "art_45f4a2f375f02dd34d1e7d62",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15508",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c8a79c7bc27b6cf43957",
+        "title": "模型可读的列表不等于查找：上下文工具注册表修复过度拒绝但不解决捏造",
+        "summary": "一篇预印本指出，尽管生产工具调用栈会用注册表校验工具名，但在一个部署于权威41工具注册表的药物发现智能体上，问题并未解决：上下文工具注册表能减少过度拒绝，却不能消除工具捏造。",
+        "background": "工具调用指模型选择并调用外部函数；注册表是可用工具的权威清单；过度拒绝指模型拒绝本可执行的调用。该工作为预印本。",
+        "importance": "揭示智能体工具调用的可靠性缺口，对开发者有直接参考意义，但为初步研究。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_58195a1f77454a3d1135",
+          "ev_5bf10b171e7f77221264"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_056554e8ce6e069d1a95",
+      "title": "Jensen Huang had another bad day in Congress",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T15:59:27Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T23:32:19Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0f48138b3c7706f71958",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_65a83f7810f29c8ed028"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_65a83f7810f29c8ed028",
+          "article_id": "art_e35f5455754c472157fa9cfa",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T15:59:27Z",
+          "title": "Jensen Huang had another bad day in Congress",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Lawmakers still have questions for Nvidia CEO Jensen Huang, who faced hours of questioning from the House Intelligence Committee in a classified hearing on Thursday."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_056554e8ce6e069d1a95",
+        "title": "黄仁勋在国会再度经历艰难一日",
+        "summary": "据媒体报道，英伟达CEO黄仁勋周四在众议院情报委员会的闭门听证会上接受了数小时质询，议员们仍有问题待解。",
+        "background": "该报道涉及美国国会听证会与英伟达CEO，属于媒体报道，具体质询内容未在证据中披露。",
+        "importance": "反映AI芯片巨头与立法机构之间的持续互动，但证据有限，影响尚不明确。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_65a83f7810f29c8ed028"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_5bebf98d079889840d15",
+      "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_daf446e4966040d6c643",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_09d1e2b29548017a317c"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_09d1e2b29548017a317c",
+          "article_id": "art_2be6d81112d76864da0b11ee",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15517",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI)."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_5bebf98d079889840d15",
+        "title": "为私有临床LLM基准构建一致且抗污染的合成替代品",
+        "summary": "一篇预印本关注临床任务基准因涉及受保护健康信息而多为私有，探讨构建一致且抗污染的合成替代基准。",
+        "background": "受保护健康信息（PHI）使临床基准难以公开；合成替代指用生成数据替代真实病例。该工作为预印本。",
+        "importance": "触及医疗AI评测的可复现性与隐私矛盾，但证据仅含问题陈述。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_09d1e2b29548017a317c"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_085c66cd79347ea697d8",
+      "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0c9be3b3d51d51addb97",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_2b037c8b138bd3729ec8"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_767ab5eb73c4278a6508",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_de7f8271368c7c176f9b"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2b037c8b138bd3729ec8",
+          "article_id": "art_68b700eb418103b90727f478",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15506",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi."
+        },
+        {
+          "evidence_id": "ev_de7f8271368c7c176f9b",
+          "article_id": "art_68b700eb418103b90727f478",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15506",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce a small, native-reviewed diagnostic benchmark of 60 items that targets this gap, spanning three registers (French-Darija code-switch, Arabizi, Arabic-script Darija) and three task categories (factual QA, reasoning, instruction-following)."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_085c66cd79347ea697d8",
+        "title": "答案正确、语域错误：评估前沿LLM在摩洛哥达里贾语码混合上的表现",
+        "summary": "一篇预印本指出，现有摩洛哥阿拉伯语（达里贾）基准只评估单一语域的干净输入，作者为此构建了一个60条、经母语者审阅的诊断性基准，覆盖法语-达里贾语码混合、Arabizi和阿拉伯字母达里贾三种语域及三类任务。",
+        "background": "达里贾语常与法语或拉丁字母Arabizi混用；码混合指在同一话语中切换语言或书写系统。该工作为预印本，结果未经同行评审。",
+        "importance": "针对多语种与语域切换的评测空白，对低资源语言模型评估有参考价值，但规模较小。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_2b037c8b138bd3729ec8",
+          "ev_de7f8271368c7c176f9b"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_c6f5946665eeae373d9a",
+      "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-11T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3e43cc87d8b9c8eabc31",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_f67b9a95f2130b0c0664"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_2438b0d701a2690f9c0e",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_d3dc0e422abd3dd6bc6a"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f67b9a95f2130b0c0664",
+          "article_id": "art_53295ef5fe1305df6527ed90",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15514",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs."
+        },
+        {
+          "evidence_id": "ev_d3dc0e422abd3dd6bc6a",
+          "article_id": "art_53295ef5fe1305df6527ed90",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.15514",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T05:00:00Z",
+          "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce ST-Crisis, a benchmark dataset designed to evaluate spatiotemporal grounding and reasoning in crisis response."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c6f5946665eeae373d9a",
+        "title": "ST-Crisis：危机传播中时空定位的诊断性基准",
+        "summary": "一篇预印本指出危机事件中大量态势感知信息跨平台传播，作者为此提出ST-Crisis基准数据集，用于评估危机响应中的时空定位与推理。",
+        "background": "态势感知指对动态事件状态的理解；时空定位指将信息对应到具体时间与地点。该工作为预印本。",
+        "importance": "为危机场景的模型评估提供新基准，应用领域明确但尚属初步研究。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_f67b9a95f2130b0c0664",
+          "ev_d3dc0e422abd3dd6bc6a"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_969bc5f6f3c767d1deea",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T02:00:19Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T02:00:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_53f353a583f6c5fe14f4",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_4eeab04fa83da6d4796e"
+          ],
+          "uncertainty": "已找到研究机构的公开发布。同行评审状态和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_4729b2559a431a6e0431",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_fb1d1714b1600b46473f"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4eeab04fa83da6d4796e",
+          "article_id": "art_596762f30636b0c9b6e0acea",
+          "source_id": "microsoft-research",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T02:00:19Z",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "source_name": "Microsoft Research",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "research",
+          "extraction_status": "full",
+          "excerpt": "With Microsoft services and products reaching billions of people worldwide, the company has an opportunity to bring advances in AI research to extraordinary scale, along with a responsibility to help make AI more capable, reliable, efficient, and trustworthy."
+        },
+        {
+          "evidence_id": "ev_fb1d1714b1600b46473f",
+          "article_id": "art_596762f30636b0c9b6e0acea",
+          "source_id": "microsoft-research",
+          "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+          "fetched_at": "2026-12-11T11:46:30.003352Z",
+          "published_at": "2026-12-11T02:00:19Z",
+          "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+          "source_name": "Microsoft Research",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "research",
+          "extraction_status": "full",
+          "excerpt": "The researchers built a benchmark of 39,016 navigation trajectories paired with 117,048 human-verified instructions, then tested two approaches."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_969bc5f6f3c767d1deea",
+        "title": "塑造AI未来的研究：微软在NeurIPS 2026",
+        "summary": "微软研究院介绍其在NeurIPS 2026的研究，强调将AI研究推向大规模并提升能力、可靠性、效率与可信度；证据另提及一个含39,016条导航轨迹与117,048条人工核验指令的基准及两种方法的测试。",
+        "background": "NeurIPS是机器学习领域会议；导航轨迹基准用于评估智能体在环境中的导航与指令遵循。",
+        "importance": "展示大型机构的研究方向与基准构建规模，但具体结论未在证据中展开。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_4eeab04fa83da6d4796e",
+          "ev_fb1d1714b1600b46473f"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "GPT-6.3 Astra同时出现在模型发布与编码智能体上线事件中，但后者报告的基准得分与上一代持平，能力提升幅度尚待更多证据。",
+      "event_ids": [
+        "evt_92f8df3beb69f82b924f",
+        "evt_a55f05f010189975d7b9"
+      ]
+    },
+    {
+      "text": "多篇预印本聚焦评测基准的缺口，包括语域切换、临床隐私与工具调用可靠性，反映评测方法本身正成为研究重点。",
+      "event_ids": [
+        "evt_085c66cd79347ea697d8",
+        "evt_5bebf98d079889840d15",
+        "evt_c8a79c7bc27b6cf43957"
+      ]
+    }
+  ],
+  "version": "224438-ca93655e1fea"
+}
