@@ -1,7 +1,420 @@
 {
-  "updated_at": "2026-12-11T14:58:28.409133Z",
-  "collected_at": "2026-12-11T14:58:28.409133Z",
+  "updated_at": "2026-12-12T05:46:42.535736Z",
+  "collected_at": "2026-12-12T05:46:42.535736Z",
   "articles": [
+    {
+      "event_id": "evt_18445820376519012d8e",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-12T00:36:06Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ce7593390402ce7d0c9a",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e35ad733166af43f8cc8"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_a23a610f5032a268fed8",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e35ad733166af43f8cc8"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e35ad733166af43f8cc8",
+          "article_id": "art_031cbdb51e66be423eca064b",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-12T00:36:06Z",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c93cf93b958f7be7123b",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-12T00:11:21Z",
+      "event_at": null,
+      "updated_at": "2026-12-12T00:11:28Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b5864c05d4b76fc1bbfa",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ac03dd0780c0b9c1a446"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ac03dd0780c0b9c1a446",
+          "article_id": "art_6913132630c2d33749086e06",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-12T00:11:21Z",
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "It was the public showcase of Roobot, the newest creation from Hyprlabs, the startup founded by former Zoox CEO and co-founder Tim Kentley-Klay."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2c81464119c0a0d7aeca",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-12T00:11:13Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8ac3a83948769fd36716",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_82565a078014ddbb9384"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_82565a078014ddbb9384",
+          "article_id": "art_c3c13bb713445f79ded73d2b",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-12T00:11:13Z",
+          "title": "Improvements to GitHub Copilot usage reporting",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "In January, we're updating AI adoption phases in Copilot usage metrics to better reflect how developers work with agents:"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_54c640cfbe927ce17ffb",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T20:57:05Z",
+      "event_at": null,
+      "updated_at": "2026-12-12T00:02:27Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_30071213b1a9d1778681",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_03bf68f6efec3c5dcfc3"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_03bf68f6efec3c5dcfc3",
+          "article_id": "art_a2eb26cd40fb67a781207ce2",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T20:57:05Z",
+          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "SpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus data centers."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_92f8df3beb69f82b924f",
+      "title": "Introducing GPT‑6.3 Astra",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T19:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3b862d62f4a33fbe3147",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d9c1333f44deff46f067"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_115450ce1a4eb7d89859",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e059c056986aa758f3a7"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d9c1333f44deff46f067",
+          "article_id": "art_1a6b30badb691c99ca779e38",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T19:00:00Z",
+          "title": "Introducing GPT‑6.3 Astra",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+        },
+        {
+          "evidence_id": "ev_e059c056986aa758f3a7",
+          "article_id": "art_1a6b30badb691c99ca779e38",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T19:00:00Z",
+          "title": "Introducing GPT‑6.3 Astra",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Harvey Legal Agent Benchmark-AA v1.1 Multi-step legal tasks"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8fdb62235bc4d5106252",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T16:12:47Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_20f600acb2488f69fc26",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6fb9ad0148734c026c5b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6fb9ad0148734c026c5b",
+          "article_id": "art_707e1fa2e1e8b6301e10ff8d",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T16:12:47Z",
+          "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On December 1st we announced the preview of Claude Managed Agents for Amazon Bedrock ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_90dd6e559e48bd8b470e",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T16:10:27Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T17:29:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_878faa574c5f1a566014",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e7dc15c657c9fb58a32e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e7dc15c657c9fb58a32e",
+          "article_id": "art_b827c50a7456b365e039a8d8",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T16:10:27Z",
+          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Heat pump startup Karman Industries on Friday said it had raised $320 million at a $1.6 billion post-money valuation on the back of a pivot from industrial heat to data center cooling."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ca5d681a94af91669afe",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T16:05:06Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T17:32:28Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_39c57a9abeb830eb8e5a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9a65755e8321f1fa4325"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9a65755e8321f1fa4325",
+          "article_id": "art_3ba506ed22e3b9baecbc7806",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T16:05:06Z",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "officials and top AI companies are discussing what it would look like to nationalize AI in a way that might classify frontier research as a national security secret or require stricter federal oversight, Axios reports ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_056554e8ce6e069d1a95",
+      "title": "Jensen Huang had another bad day in Congress",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-11T15:59:27Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T23:32:19Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0f48138b3c7706f71958",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_65a83f7810f29c8ed028"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_65a83f7810f29c8ed028",
+          "article_id": "art_e35f5455754c472157fa9cfa",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T15:59:27Z",
+          "title": "Jensen Huang had another bad day in Congress",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Lawmakers still have questions for Nvidia CEO Jensen Huang, who faced hours of questioning from the House Intelligence Committee in a classified hearing on Thursday."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_462a3a827c27db76e0c8",
+      "title": "Easing power grid congestion",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T15:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-11T15:04:48.860809Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4c433c6610a122c78c39",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_317d360163d1cbfa31f9"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_317d360163d1cbfa31f9",
+          "article_id": "art_34c9d7b5e73b0d86ce3013ff",
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T15:00:00Z",
+          "title": "Easing power grid congestion",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Introducing two new methods that help relieve power grid congestion in milliseconds"
+        }
+      ]
+    },
     {
       "event_id": "evt_4d0d9a16fa711d4d2930",
       "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
@@ -79,13 +492,75 @@
       ]
     },
     {
+      "event_id": "evt_a55f05f010189975d7b9",
+      "title": "GPT-6.3 Astra is now available in Devin",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-11T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_33cee1f2eb16041506c9",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6e59bb8fb824a08caebc"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_1485c0ccf19818f15a8c",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_842ff301fff4964a23c3"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6e59bb8fb824a08caebc",
+          "article_id": "art_9785422c4f0e90183876b5e8",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/gpt-6-3-astra",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T08:00:00Z",
+          "title": "GPT-6.3 Astra is now available in Devin",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "GPT-6.3 Astra is now live in Devin Desktop and Devin CLI."
+        },
+        {
+          "evidence_id": "ev_842ff301fff4964a23c3",
+          "article_id": "art_9785422c4f0e90183876b5e8",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/gpt-6-3-astra",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-11T08:00:00Z",
+          "title": "GPT-6.3 Astra is now available in Devin",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On FrontierCode 2.0 , our benchmark that evaluates models on real-world engineering tasks based on quality and mergeability, GPT-6.3 Astra scores 44.1%, level with GPT-6.2 Astra’s 44.2%."
+        }
+      ]
+    },
+    {
       "event_id": "evt_a75d90ce29974309b3a7",
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "category": "industry",
       "status": "reported",
       "published_at": "2026-12-11T07:41:20Z",
       "event_at": null,
-      "updated_at": "2026-12-11T07:41:27Z",
+      "updated_at": "2026-12-11T18:09:55Z",
       "material_update_at": null,
       "facts": [
         {
@@ -10637,71 +11112,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "collected": 0,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
-      "status": "degraded",
-      "detail": "article body or headline could not be extracted ×1",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
+      "status": "ok",
+      "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -10709,23 +11184,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -10733,23 +11208,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "collected": 0,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
-      "status": "degraded",
-      "detail": "article body or headline could not be extracted ×1",
-      "collected": 1,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "checked_at": "2026-12-12T05:46:42.535736Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -10757,159 +11232,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "collected": 0,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "collected": 0,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "collected": 2,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "collected": 1,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
-      "collected": 8,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "collected": 1,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
-      "status": "degraded",
-      "detail": "request failed (ReadTimeout) ×1；source time limit reached ×1",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
+      "status": "ok",
+      "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
-      "status": "unavailable",
-      "detail": "listing contains no matching links",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
+      "status": "degraded",
+      "detail": "URL outside source allowlist ×1",
       "collected": 0,
-      "last_success_at": "2026-12-11T11:46:30.003352Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -10917,7 +11392,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -10925,7 +11400,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -10933,27 +11408,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
-      "status": "degraded",
-      "detail": "article restricted by publisher ×1",
-      "collected": 3,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
-    },
-    {
-      "source_id": "ars-technica",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
+    },
+    {
+      "source_id": "ars-technica",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-11T14:58:28.409133Z",
+      "checked_at": "2026-12-12T05:46:42.535736Z",
       "status": "ok",
       "detail": "",
-      "collected": 12,
-      "last_success_at": "2026-12-11T14:58:28.409133Z"
+      "collected": 6,
+      "last_success_at": "2026-12-12T05:46:42.535736Z"
     }
   ],
   "usage": {
