@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T13:20:42.746337+00:00",
+  "window_start": "2026-12-12T00:17:00+00:00",
+  "window_end": "2026-12-13T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "ce0c1f4bb8953ad486eb1371e714382d412cefdad2c00a4ede600860150f0597",
+  "overview": [
+    "evt_18445820376519012d8e",
+    "evt_2c564ff50a05fa7cef18",
+    "evt_b1aec3c7c151e569cb0b"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_18445820376519012d8e",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-12T00:36:06Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ce7593390402ce7d0c9a",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e35ad733166af43f8cc8"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_a23a610f5032a268fed8",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e35ad733166af43f8cc8"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e35ad733166af43f8cc8",
+          "article_id": "art_031cbdb51e66be423eca064b",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+          "fetched_at": "2026-12-12T05:46:42.535736Z",
+          "published_at": "2026-12-12T00:36:06Z",
+          "title": "GPT-6.3 Astra in GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_18445820376519012d8e",
+        "title": "GPT-6.3 Astra 登陆 GitHub Copilot",
+        "summary": "GitHub Copilot 发布方称，OpenAI 最新的 Astra 模型 GPT-6.3 Astra 现已在 GitHub Copilot 中正式可用。",
+        "background": "GitHub Copilot 是 GitHub 提供的编程辅助产品；发布方称该模型已在其平台正式可用，具体适用范围以发布方说明为准。",
+        "importance": "可能影响使用 GitHub Copilot 的开发者对模型的选择",
+        "score": 6,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_e35ad733166af43f8cc8"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_2c564ff50a05fa7cef18",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-12T20:50:56Z",
+      "event_at": null,
+      "updated_at": "2026-12-12T22:12:43Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_09730faaeddfaf768240",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_563c159acd7b38f49e58"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_563c159acd7b38f49e58",
+          "article_id": "art_448c1ad557ea839cd7714c71",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "fetched_at": "2026-12-12T21:58:42.262251Z",
+          "published_at": "2026-12-12T20:50:56Z",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Google has reportedly suspended its work with Mercor, an AI data labeling startup that’s spent recent weeks pushing back against accusations of helping Chinese AI companies catch up to their U.S."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_2c564ff50a05fa7cef18",
+        "title": "报道称谷歌可能暂停与数据标注初创公司 Mercor 的合作",
+        "summary": "据 TechCrunch 报道，谷歌据称已暂停与 AI 数据标注初创公司 Mercor 的合作；Mercor 近期一直在回应有关其帮助中国 AI 公司追赶美国公司的指控。",
+        "background": "数据标注是训练 AI 模型的数据准备工作之一；上述暂停合作与指控均来自媒体报道，未获独立证实。",
+        "importance": "若属实，可能反映数据标注供应链的合规压力",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_563c159acd7b38f49e58"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_b1aec3c7c151e569cb0b",
+      "title": "Decision models in GitHub Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-12T20:14:56Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_50d976ba509b0659bee7",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_68a8ba05c2051b23ded6"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_68a8ba05c2051b23ded6",
+          "article_id": "art_b3a2a4699990e58c6491dd78",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+          "fetched_at": "2026-12-12T21:58:42.262251Z",
+          "published_at": "2026-12-12T20:14:56Z",
+          "title": "Decision models in GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Decision models are available in public preview across all GitHub Copilot plans for programmatic and headless use."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_b1aec3c7c151e569cb0b",
+        "title": "GitHub Copilot 推出决策模型",
+        "summary": "GitHub Copilot 发布方称，决策模型已在所有 GitHub Copilot 计划中以公开预览形式提供，面向程序化与无头使用场景。",
+        "background": "公开预览意味着功能尚未完全稳定；无头使用指无需交互界面的自动化调用方式。",
+        "importance": "可能为自动化与程序化调用场景提供新选项，但仍处于预览阶段",
+        "score": 5,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_68a8ba05c2051b23ded6"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "GitHub Copilot 的两项更新分别处于正式可用与公开预览阶段，实际可用范围需以发布方说明为准。",
+      "event_ids": [
+        "evt_18445820376519012d8e",
+        "evt_b1aec3c7c151e569cb0b"
+      ]
+    }
+  ],
+  "version": "212042-ce0c1f4bb895"
+}
