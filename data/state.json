@@ -1,7 +1,344 @@
 {
-  "updated_at": "2026-12-14T01:20:18.847612Z",
-  "collected_at": "2026-12-14T01:20:18.847612Z",
+  "updated_at": "2026-12-14T13:57:25.574504Z",
+  "collected_at": "2026-12-14T13:57:25.574504Z",
   "articles": [
+    {
+      "event_id": "evt_93b44fd3f70e9451c62d",
+      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ec48c8b2a85c50f6c50f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_91ae6de51877c9205589"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_91ae6de51877c9205589",
+          "article_id": "art_0ff723055c28133ba347c7bc",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T13:10:00Z",
+          "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "But a wave of startups is betting pharma will try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_376aa689256850ab8c49",
+      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T12:00:59Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a2b61c32d5c96652633b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_267011940baa9ee094ed"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_267011940baa9ee094ed",
+          "article_id": "art_98cb62bde7e76e145a1371b9",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T12:00:59Z",
+          "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Shortly after the Spirit data sale was approved, the Center for AI and Digital Policy (CAIDP) urged the Federal Trade Commission to intervene and “stop unlawful acquisitions of personal data for AI training, such as workers’ emails, messages, and files sold by bankrupt firms.”"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_86e934f31a205d6c51e7",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T10:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9c13ade6c9f351f6569c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_421d68ab2bdfdbff94ed"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_421d68ab2bdfdbff94ed",
+          "article_id": "art_833f860e6b5bed5137037dcb",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T10:00:00Z",
+          "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of t…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0904b4a7525029a851e4",
+      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-14T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6aa714bbc70ff46b175f",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_337f1a8555b868f947e8"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_337f1a8555b868f947e8",
+          "article_id": "art_1eed34e89190ef89b6ac7a3c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.17425",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T05:00:00Z",
+          "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0d62855b6fc0a623229d",
+      "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-14T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_27422ef791d47c9291a7",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_669f33698724c109066f"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_6af150bb0c22a464eede",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_669f33698724c109066f"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_669f33698724c109066f",
+          "article_id": "art_4be7eb6b86857b41d3d48c2c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.17349",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T05:00:00Z",
+          "title": "Not All Linguistic Capabilities Degrade Equally Under Quantization",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Low-precision quantization enables efficient LLM deployment, but its effect on distinct linguistic capabilities is poorly characterised: prior evaluations report aggregate metrics (perplexity, task accuracy), obscuring differential degradation."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5652c8d65b9b5232947e",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-14T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_479f30ca0710b651f92e",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_edabeb926a617f071fc2"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_edabeb926a617f071fc2",
+          "article_id": "art_c04b97b00ec131f38d7b04a6",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.17405",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T05:00:00Z",
+          "title": "LLMs as Automated Trading Strategy Generators",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7b278f7d1db2b5749985",
+      "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-14T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_2595e82e34796c41a089",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_fddadade1f404e0b2d61"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_70f51f7ebec2512c521d",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_641716828d1860633e89"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_fddadade1f404e0b2d61",
+          "article_id": "art_f040891740837b45335322c4",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.17348",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T05:00:00Z",
+          "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Tool selection asks a model to pick the tool that fits a user request, or to answer that none does."
+        },
+        {
+          "evidence_id": "ev_641716828d1860633e89",
+          "article_id": "art_f040891740837b45335322c4",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.17348",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T05:00:00Z",
+          "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "MetaTool Task2 is a widely used benchmark for that decision."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d69e28e2d80653749298",
+      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-14T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d6081319abc40ea8df0f",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_423fa7822f1a560c74b3"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_423fa7822f1a560c74b3",
+          "article_id": "art_24da5b9442e3033a6276303c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.17398",
+          "fetched_at": "2026-12-14T13:57:25.574504Z",
+          "published_at": "2026-12-14T05:00:00Z",
+          "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture."
+        }
+      ]
+    },
     {
       "event_id": "evt_20bcaeae0b1ce2da663f",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
@@ -11440,71 +11777,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -11512,23 +11849,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -11536,23 +11873,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "collected": 5,
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -11560,159 +11897,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×1",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "degraded",
-      "detail": "article title does not match the listing ×2",
+      "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -11720,7 +12057,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -11728,7 +12065,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -11736,27 +12073,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "collected": 2,
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "collected": 1,
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-14T01:20:18.847612Z",
+      "checked_at": "2026-12-14T13:57:25.574504Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-14T01:20:18.847612Z"
+      "last_success_at": "2026-12-14T13:57:25.574504Z"
     }
   ],
   "usage": {
@@ -11843,6 +12180,13 @@
       "prompt_tokens": 1357,
       "completion_tokens": 893,
       "total_tokens": 2250
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "requests": 1,
+      "prompt_tokens": 1160,
+      "completion_tokens": 987,
+      "total_tokens": 2147
     }
   },
   "analysis_cache": {
@@ -13235,6 +13579,54 @@
       "category": "industry",
       "evidence_ids": [
         "ev_a6c5f8d7e24bd35e310c"
+      ]
+    },
+    "4430342a02fd825019911c020fe80ad625e0d7cee3018921716469907fdcff54": {
+      "event_id": "evt_13806079652771bcd488",
+      "title": "Claude 用户最关心的是 AI 安全",
+      "summary": "据媒体报道，Anthropic 公布了一项调查结果，向 490,074 名 Claude 和 Claude Code 用户询问 AI 如何影响他们的生活以及他们希望公司做什么。",
+      "background": "Claude 和 Claude Code 是 Anthropic 的 AI 产品；调查结果由该公司自行发布，反映的是其用户群体的反馈。",
+      "importance": "大规模用户反馈可为 AI 产品的安全与功能方向提供参考，但调查结果由发布方自行公布，需注意其代表性。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_23aed5629a614853c49b"
+      ]
+    },
+    "289f54f4f7311f30a625f5eb75ad4ee857ee780fcac7316a4517cb41a711f806": {
+      "event_id": "evt_174a08c15d0da77054d5",
+      "title": "研究发现俄罗斯方块等电子游戏可阻碍 AI 网络攻击",
+      "summary": "据媒体报道，安全公司 Tracebit 的研究人员发现，俄罗斯方块、太空侵略者和青蛙过河等老式电子游戏可能有助于应对日益增长的 AI 驱动网络攻击威胁。",
+      "background": "该发现来自安全公司研究人员，报道将其描述为一种不寻常的应对工具；具体机制和效果未在证据中说明。",
+      "importance": "若相关机制得到进一步验证，可能为防御 AI 网络攻击提供新思路，但目前仅为媒体报道的研究发现。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_7490274516caf3c58fa6"
+      ]
+    },
+    "d70809368f99111a52b2707d4d9adb06ae35d0f077f9d2e53fce512936af0304": {
+      "event_id": "evt_20bcaeae0b1ce2da663f",
+      "title": "报道称苹果可能在 2027 年推出智能眼镜和更多 iPhone",
+      "summary": "据媒体报道，苹果可能推出其首款智能眼镜，时间可能在 2027 年的全球开发者大会上，但该公司能否妥善解决隐私担忧仍有待观察。",
+      "background": "这是媒体对苹果未来产品计划的报道，并非苹果官方发布；智能眼镜涉及隐私问题。",
+      "importance": "若计划属实，可能影响消费级智能眼镜市场，但目前仅为媒体报道且时间较远。",
+      "score": 4,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_5e71c9a89ea102a4efca"
+      ]
+    },
+    "7f572b166ad7d3b46760e0fc9681dfd80652755c08e0da06103681ba0a875736": {
+      "event_id": "evt_55099a99c93baed9ae16",
+      "title": "网络上流传的 AI 维京“slop”内容不止表面那么简单",
+      "summary": "据媒体报道，“维京 slop”是近期在网上流传的 AI 生成模因内容的一种新形式，涵盖视频和音乐。",
+      "background": "“slop”在此指 AI 生成并在线传播的模因内容；报道称维京主题是这一类型的新近变体。",
+      "importance": "反映 AI 生成内容在模因文化中的扩散，但报道未提供更多影响细节。",
+      "score": 3,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_2e9871bd756252487caf"
       ]
     }
   }
