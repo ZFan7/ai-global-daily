@@ -1,7 +1,924 @@
 {
-  "updated_at": "2026-12-14T16:19:22.247266Z",
-  "collected_at": "2026-12-14T16:19:22.247266Z",
+  "updated_at": "2026-12-15T12:59:23.957326Z",
+  "collected_at": "2026-12-15T12:59:23.957326Z",
   "articles": [
+    {
+      "event_id": "evt_1b9f8ae22e9b44201e15",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T12:41:58Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T12:42:05Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e4b8b99f22451b75b454",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_db709629fc389f3c9e6e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_db709629fc389f3c9e6e",
+          "article_id": "art_e719e468787fec3b4e65e6c2",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T12:41:58Z",
+          "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In response the U.K.’s Competition and Markets Authority (CMA) has told Meta to allow AI agents from other companies on WhatsApp while it continues an existing anti-competition probe into the company."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6f3781555f5e856b12d0",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T12:24:20Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T12:24:25Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_14aeadb085a7002ac208",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_972710403aa8790ea2bd"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_972710403aa8790ea2bd",
+          "article_id": "art_b9a90148188fac143f35c972",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T12:24:20Z",
+          "title": "Claude now lets you create widgets on iOS and Android",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Anthropic on Tuesday rolled out a new feature for Claude that lets users create custom widgets for their iOS and Android devices — essentially mini-apps that run on your device that you don’t have to submit to an app store."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fd923b1599d3cdd35168",
+      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T12:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f619526134d668a07e24",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c4a16e0db345f9faaea1"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c4a16e0db345f9faaea1",
+          "article_id": "art_49ed5ffadecc759239e3a058",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T12:00:00Z",
+          "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The startup estimates that installing its software on every data center running inference could double the computing capacity available without increasing the power that they need."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dbb64cbd3901d490f93a",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T08:24:23Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T08:24:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3a48c067198488de60da",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_b05f1e20017fa910ff85"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b05f1e20017fa910ff85",
+          "article_id": "art_47e14c38dd52abbe647223c2",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T08:24:23Z",
+          "title": "AI taught robots to think. Now they need to learn to move.",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4d7f0042357b3707403d",
+      "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-15T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ecaeee8ededd092b0f8b",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_728b0a432aa9b1b85666"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_50c93f50a667f0cd7c99",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_4819451948986146dfe3"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_728b0a432aa9b1b85666",
+          "article_id": "art_97604711e9c8c47638e96a9f",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.19048",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T05:00:00Z",
+          "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts."
+        },
+        {
+          "evidence_id": "ev_4819451948986146dfe3",
+          "article_id": "art_97604711e9c8c47638e96a9f",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.19048",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T05:00:00Z",
+          "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_614e2c59acd696ea51f4",
+      "title": "HOJO-ASR Technical Report",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-15T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ee170e506dca9bb537a5",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_2eaaf2a71897df6e5195"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2eaaf2a71897df6e5195",
+          "article_id": "art_c3154199999fb6ec5c9c1b48",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.19049",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T05:00:00Z",
+          "title": "HOJO-ASR Technical Report",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_695ba61f3d080fec466f",
+      "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-15T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f1dce66a5bcce038e080",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_1d2448c7edd1aadb1ec3"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_a7866811e7fde4b4e9d3",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_45d8c40bc51542e59750"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1d2448c7edd1aadb1ec3",
+          "article_id": "art_9c5aea9d2aebd2f4293b77d6",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.19067",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T05:00:00Z",
+          "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Managing cloud infrastructure requires substantial expertise and operational effort, motivating automation with AI agents."
+        },
+        {
+          "evidence_id": "ev_45d8c40bc51542e59750",
+          "article_id": "art_9c5aea9d2aebd2f4293b77d6",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.19067",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T05:00:00Z",
+          "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We present CloudGym, a benchmark for evaluating cloud management agents in live, shared cloud infrastructure, with 102 cases spanning 19 AWS services and 65 resource types."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_79bcdae0b5a88f95fe4b",
+      "title": "The Last Mile of Model Safety: Targeted Model Repair",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-15T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_915de0391b5744b27694",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_9c374f0aebbc1eeee80b"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9c374f0aebbc1eeee80b",
+          "article_id": "art_f207636e011048d53b2320d2",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.19057",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T05:00:00Z",
+          "title": "The Last Mile of Model Safety: Targeted Model Repair",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bb7ae516de03eb150b91",
+      "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-15T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d4df7cf460a0d2a2fb73",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_724f512fe765439b28a7"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_2cf523a06b85f729a03e",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_724f512fe765439b28a7"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_724f512fe765439b28a7",
+          "article_id": "art_2e10c80dc8ce58a1e620aa5c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.19047",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T05:00:00Z",
+          "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3776396c64f1256fa27f",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T00:46:47Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T06:22:27Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0b18cb9557565eed94cd",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9c2f545ce87f3d350230"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9c2f545ce87f3d350230",
+          "article_id": "art_c2212ada8cb53f000789b633",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-15T00:46:47Z",
+          "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Oracle on Monday did what it could to reassure investors that its enormous AI build-out commitments were not just under control but fully funded through fiscal 2030."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fbafdb83038bc829c8b4",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T20:41:52Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T00:11:21Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_252e402df5fde0957270",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_904ee669bc91d0e0cb49"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_904ee669bc91d0e0cb49",
+          "article_id": "art_e818a8ac823d6cfca177b138",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T20:41:52Z",
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ef2314a1fe36fcf2fa4a",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-14T20:02:11Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_680305f0166a6bb3c547",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_39805a195c7941a3199a"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_39805a195c7941a3199a",
+          "article_id": "art_4428b646c10b9b62773da357",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T20:02:11Z",
+          "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This approach was also presented at AWS re:Invent 2026 in session BIZ215, From pilot to enterprise scale with AWS Quick ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_308d5d78e37bddb7c946",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T19:38:11Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T00:02:39Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8114b523700b95b8e86d",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_72399b453d2c5c8449d6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_72399b453d2c5c8449d6",
+          "article_id": "art_025a559b3b58a01e2ea75dd3",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T19:38:11Z",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "OpenAI already offers products for AI computer use and voice interactions, so Skydive’s main accomplishment is combining them at a low latency with a safety system that can keep pace."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1ae2d773aa40d33b28d9",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T19:32:28Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T23:51:42Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0d5d345237f510034523",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_586909adfd37e894aef4"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_586909adfd37e894aef4",
+          "article_id": "art_9659f4d3730957243fdb07ec",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T19:32:28Z",
+          "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Apple’s latest software release brings new Siri AI features to its devices, but it doesn’t include the audio intelligence tools Siri Recap and Live Rewind."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3959b1260dcaf52290ae",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-14T18:44:07Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T21:12:16Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_13b3867ebed54f64d0ab",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e96c150b70d7a9b69943"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e96c150b70d7a9b69943",
+          "article_id": "art_694d603f1aae50d78e5fb9c7",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T18:44:07Z",
+          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Our re:Invent launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents take on each of these problems."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_96077c03c263aaac4858",
+      "title": "We might be easier to clone than we think",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T18:07:49Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T12:05:31Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_beb35d8dc79b5d902122",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f4f42ce0bd6961b46305"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f4f42ce0bd6961b46305",
+          "article_id": "art_13c687123e33893b6efe0244",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T18:07:49Z",
+          "title": "We might be easier to clone than we think",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "If you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6ffca3c1944f6eefdd53",
+      "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-14T18:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b97a8c7c7f5667e8938b",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_99c2929f8753e4065978"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_99c2929f8753e4065978",
+          "article_id": "art_aaecc70a8be937ebe4f7c985",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T18:00:00Z",
+          "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Dan Huttenlocher SM ’84, PhD ’88, the inaugural dean of the MIT Schwarzman College of Computing, will be stepping down at the end of June."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b180375ac9b298882fd0",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-14T17:01:03Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T17:01:05Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1ca690df546088b95eb3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_73dbae6551f968f0ed20"
+          ],
+          "uncertainty": "已找到研究机构的公开发布。同行评审状态和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_45f1103e79cf9dfc47a2",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6e0cca06963fe8fb9839"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_73dbae6551f968f0ed20",
+          "article_id": "art_a70ebebad4f48ceb6c7e2f56",
+          "source_id": "microsoft-research",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:01:03Z",
+          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+          "source_name": "Microsoft Research",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "research",
+          "extraction_status": "full",
+          "excerpt": "That raised an obvious security question: If an agent can modify weights to improve a model’s performance, can it use the same approach to remove refusal behavior in larger models?"
+        },
+        {
+          "evidence_id": "ev_6e0cca06963fe8fb9839",
+          "article_id": "art_a70ebebad4f48ceb6c7e2f56",
+          "source_id": "microsoft-research",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:01:03Z",
+          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+          "source_name": "Microsoft Research",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "research",
+          "extraction_status": "full",
+          "excerpt": "What we show is that there are other mechanisms: an AI agent can find a far smaller, more targeted edit with the same effect."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fc6ca35e6aadb047b45c",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T17:00:04Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T17:13:39Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_af52b6cfbac88baf4133",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1200174b230e8bd6a65c"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1200174b230e8bd6a65c",
+          "article_id": "art_89c2f170fe24c70ce34bbc19",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:00:04Z",
+          "title": "The free Gemini Agent begins rolling out in Gemini app today",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This new conversational, proactive assistant is rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8bc1b9e3a4a7495f8126",
+      "title": "The path from AI spend to AI value runs through your infrastructure",
+      "category": "chips",
+      "status": "verified_primary",
+      "published_at": "2026-12-14T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T17:09:14Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7a2e6a7aed2cc73be9b7",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_b32597dc874bee11d994"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b32597dc874bee11d994",
+          "article_id": "art_43cf792f1251276460521c12",
+          "source_id": "azure",
+          "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:00:00Z",
+          "title": "The path from AI spend to AI value runs through your infrastructure",
+          "source_name": "Microsoft Azure Blog",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "December 14 5 min read The path from AI spend to AI value runs through your infrastructure By Mike Hulme , view all posts by this author , General Manager, Azure Product Marketing at Microsoft / 1x"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_abcc98f5d19b92ecf385",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T22:33:16Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4c152d486d582ab9800c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c48555d14729272d8d66"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c48555d14729272d8d66",
+          "article_id": "art_b614dacc701a2053782e9913",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:00:00Z",
+          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_db1db90b277ceea39163",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T22:45:43Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4db9e4d54e3175c2d009",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_126ce3968497e183829a"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_126ce3968497e183829a",
+          "article_id": "art_7ce666b206b068e8f985d5ce",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:00:00Z",
+          "title": "Google’s new Gemini agent takes on Muse and Instinct",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Gemini agent will be able to call businesses on behalf of the user to check store availability of an item, get pricing for services, book an appointment, and provide a summary of its tasks — capabilities pulled from new voice models released by Google."
+        }
+      ]
+    },
     {
       "event_id": "evt_93b44fd3f70e9451c62d",
       "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
@@ -11777,71 +12694,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -11849,23 +12766,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -11873,23 +12790,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -11897,159 +12814,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "collected": 1,
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "collected": 1,
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "collected": 2,
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "collected": 1,
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
-      "status": "degraded",
-      "detail": "URL outside source allowlist ×2",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
+      "status": "unavailable",
+      "detail": "listing contains no matching links",
       "collected": 0,
       "last_success_at": "2026-12-14T16:19:22.247266Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -12057,7 +12974,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -12065,7 +12982,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -12073,27 +12990,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "collected": 3,
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-14T16:19:22.247266Z",
+      "checked_at": "2026-12-15T12:59:23.957326Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-14T16:19:22.247266Z"
+      "collected": 9,
+      "last_success_at": "2026-12-15T12:59:23.957326Z"
     }
   ],
   "usage": {
