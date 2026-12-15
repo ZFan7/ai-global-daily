@@ -1,0 +1,485 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T19:31:09.702010+00:00",
+  "window_start": "2026-12-14T00:17:00+00:00",
+  "window_end": "2026-12-15T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "aec65ac0c2a082efc50b6919b418cf4002ca46527983c23d08b1706d59f85200",
+  "overview": [
+    "evt_2e069255c12ecfc4824c",
+    "evt_b180375ac9b298882fd0",
+    "evt_09c72747bf2f8e9504ca",
+    "evt_308d5d78e37bddb7c946",
+    "evt_fc6ca35e6aadb047b45c"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_2e069255c12ecfc4824c",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-15T00:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T18:56:44.843000Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c90780fa8fe12d0e0021",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_09ae9da0588dffc49677"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_09ae9da0588dffc49677",
+          "article_id": "art_8613b98d30c20058ed6a42d1",
+          "source_id": "anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "fetched_at": "2026-12-15T19:29:55.071151Z",
+          "published_at": "2026-12-15T00:00:00Z",
+          "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+          "source_name": "Anthropic Newsroom",
+          "tier": "S",
+          "publisher": "anthropic",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In 2026, Anthropic, OpenAI, and Meta each detected and disrupted activity on our respective services that was part of an effort to deceptively recruit foreign nationals to support Russia’s war against Ukraine."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_2e069255c12ecfc4824c",
+        "title": "阻止 Claude 被用于欺骗性招募行动以支持俄罗斯对乌克兰的战争",
+        "summary": "Anthropic 表示，2026 年 Anthropic、OpenAI 和 Meta 各自检测并阻止了其服务上的一项活动；该活动是欺骗性招募外国国民以支持俄罗斯对乌克兰战争的努力的一部分。",
+        "background": "这是发布方对检测和阻止活动的声明，涉及多家 AI 服务上的欺骗性招募行为。",
+        "importance": "涉及 AI 服务被滥用于招募活动，对平台安全与滥用治理有参考意义。",
+        "score": 6,
+        "category": "models",
+        "evidence_ids": [
+          "ev_09ae9da0588dffc49677"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_308d5d78e37bddb7c946",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T19:38:11Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T00:02:39Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8114b523700b95b8e86d",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_72399b453d2c5c8449d6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_72399b453d2c5c8449d6",
+          "article_id": "art_025a559b3b58a01e2ea75dd3",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T19:38:11Z",
+          "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "OpenAI already offers products for AI computer use and voice interactions, so Skydive’s main accomplishment is combining them at a low latency with a safety system that can keep pace."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_308d5d78e37bddb7c946",
+        "title": "OpenAI 的 Skydive 提供高速语音控制计算机使用",
+        "summary": "据媒体报道，OpenAI 已提供 AI 计算机使用和语音交互产品，Skydive 的主要成就是将二者以低延迟结合，并配有能跟上节奏的安全系统。",
+        "background": "AI 计算机使用与语音交互是已有产品方向；报道将 Skydive 描述为二者的低延迟结合。",
+        "importance": "语音控制计算机使用若可用，可能改变人机交互方式，但报道未提供上线范围或验证细节。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_72399b453d2c5c8449d6"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_3959b1260dcaf52290ae",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-14T18:44:07Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T21:12:16Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_13b3867ebed54f64d0ab",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e96c150b70d7a9b69943"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e96c150b70d7a9b69943",
+          "article_id": "art_694d603f1aae50d78e5fb9c7",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T18:44:07Z",
+          "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Our re:Invent launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents take on each of these problems."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_3959b1260dcaf52290ae",
+        "title": "re:Invent 2026 回顾：用 Amazon Bedrock、AgentCore 和 Strands 控制 AI 成本并治理代理集群",
+        "summary": "AWS 表示，其在 Amazon Bedrock、Amazon Bedrock AgentCore 和 Strands Agents 上的 re:Invent 发布针对控制 AI 成本和治理代理集群等问题。",
+        "background": "Amazon Bedrock、AgentCore 和 Strands Agents 是 AWS 的代理相关产品；发布内容聚焦成本控制与代理集群治理。",
+        "importance": "面向企业代理部署的成本与治理功能具有实用价值，但具体能力与可用性未在证据中展开。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_e96c150b70d7a9b69943"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_b180375ac9b298882fd0",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-14T17:01:03Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T17:01:05Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1ca690df546088b95eb3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_73dbae6551f968f0ed20"
+          ],
+          "uncertainty": "已找到研究机构的公开发布。同行评审状态和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_45f1103e79cf9dfc47a2",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6e0cca06963fe8fb9839"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_73dbae6551f968f0ed20",
+          "article_id": "art_a70ebebad4f48ceb6c7e2f56",
+          "source_id": "microsoft-research",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:01:03Z",
+          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+          "source_name": "Microsoft Research",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "research",
+          "extraction_status": "full",
+          "excerpt": "That raised an obvious security question: If an agent can modify weights to improve a model’s performance, can it use the same approach to remove refusal behavior in larger models?"
+        },
+        {
+          "evidence_id": "ev_6e0cca06963fe8fb9839",
+          "article_id": "art_a70ebebad4f48ceb6c7e2f56",
+          "source_id": "microsoft-research",
+          "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:01:03Z",
+          "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+          "source_name": "Microsoft Research",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "research",
+          "extraction_status": "full",
+          "excerpt": "What we show is that there are other mechanisms: an AI agent can find a far smaller, more targeted edit with the same effect."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_b180375ac9b298882fd0",
+        "title": "小型模型编辑可移除 AI 拒绝行为，但基于训练的防御仍然存在",
+        "summary": "微软研究院提出，如果代理能修改权重以提升模型性能，是否也能用同样方法移除更大模型的拒绝行为；作者报告称，AI 代理可以找到更小、更有针对性的编辑并产生同样效果。",
+        "background": "权重编辑与拒绝行为是模型安全相关概念；作者报告强调存在更小、更针对性的编辑方式。",
+        "importance": "对模型安全与防御研究有潜在影响，但结果仅为作者报告，需进一步验证。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_73dbae6551f968f0ed20",
+          "ev_6e0cca06963fe8fb9839"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_09c72747bf2f8e9504ca",
+      "title": "Outcomes and Budgets",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-14T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_be26da59d2d6ebebc1ee",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_082ceea40c07d5ff05b3"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_d86a6395cfd717a10a27",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_fa19b95cb1990f32f6a4"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_082ceea40c07d5ff05b3",
+          "article_id": "art_2901b4b219835810b24757f5",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/outcomes-and-budgets",
+          "fetched_at": "2026-12-15T19:29:55.071151Z",
+          "published_at": "2026-12-14T08:00:00Z",
+          "title": "Outcomes and Budgets",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re introducing Outcomes and Budgets for Devin Bots ."
+        },
+        {
+          "evidence_id": "ev_fa19b95cb1990f32f6a4",
+          "article_id": "art_2901b4b219835810b24757f5",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/outcomes-and-budgets",
+          "fetched_at": "2026-12-15T19:29:55.071151Z",
+          "published_at": "2026-12-14T08:00:00Z",
+          "title": "Outcomes and Budgets",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The Bot tested different modifications to Devin Review’s harness on our internal testing benchmark."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_09c72747bf2f8e9504ca",
+        "title": "Outcomes 与 Budgets",
+        "summary": "Windsurf/Devin 宣布为 Devin Bots 推出 Outcomes 和 Budgets。作者报告称，该 Bot 在其内部测试基准上测试了对 Devin Review 的 harness 的不同修改。",
+        "background": "Devin Bots 是 Devin 的机器人功能；Outcomes 与 Budgets 是此次发布的新功能名称。作者报告涉及在内部测试基准上测试 harness 修改。",
+        "importance": "面向编码代理的预算与结果管理可能提升开发者对代理行为的控制，但效果仅为作者报告。",
+        "score": 6,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_082ceea40c07d5ff05b3",
+          "ev_fa19b95cb1990f32f6a4"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_df4b93d494113c38ee9d",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-15T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bbd37b3913d3c2d85f2c",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_2da39fe57905b2c53e0c"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2da39fe57905b2c53e0c",
+          "article_id": "art_b8d15c129b8995d54fb4d67d",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/phonon-small",
+          "fetched_at": "2026-12-15T19:29:55.071151Z",
+          "published_at": "2026-12-15T00:00:00Z",
+          "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Text-to-Speech • 41.1M • Updated 7 days ago • 454k • 213"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_df4b93d494113c38ee9d",
+        "title": "Phonon 更小：开源三个从 12 MB 到 22 MB 的文本转语音模型",
+        "summary": "Hugging Face 页面显示一个文本转语音模型条目，标注为 41.1M、更新于 7 天前，并有 454k 和 213 等数字；标题称 Phonon 开源三个从 12 MB 到 22 MB 的文本转语音模型。",
+        "background": "文本转语音模型是语音合成技术；该条目来自 Hugging Face，标题提到三个开源模型及其大小范围。",
+        "importance": "小型开源 TTS 模型对本地部署和开发者实验有实用价值，但证据细节有限。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_2da39fe57905b2c53e0c"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_fbafdb83038bc829c8b4",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T20:41:52Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T00:11:21Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_252e402df5fde0957270",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_904ee669bc91d0e0cb49"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_904ee669bc91d0e0cb49",
+          "article_id": "art_e818a8ac823d6cfca177b138",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T20:41:52Z",
+          "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "According to Srinivas, Perplexity recently closed a funding round at a $35 billion valuation, with “substantial backing from Nvidia.” Notably, he left out the size of the round."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_fbafdb83038bc829c8b4",
+        "title": "Perplexity 以 35B 美元估值融资，Nvidia 参与",
+        "summary": "据 TechCrunch 报道，Srinivas 表示 Perplexity 最近以 35B 美元估值完成一轮融资，并获得 Nvidia 的“substantial backing”；他未透露融资规模。",
+        "background": "该信息来自媒体报道，涉及 Perplexity 的融资估值与 Nvidia 参与。",
+        "importance": "反映 AI 搜索公司的资本动向，但融资规模未披露，信息需以报道为准。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_904ee669bc91d0e0cb49"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_fc6ca35e6aadb047b45c",
+      "title": "The free Gemini Agent begins rolling out in Gemini app today",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-14T17:00:04Z",
+      "event_at": null,
+      "updated_at": "2026-12-14T17:13:39Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_af52b6cfbac88baf4133",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1200174b230e8bd6a65c"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1200174b230e8bd6a65c",
+          "article_id": "art_89c2f170fe24c70ce34bbc19",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+          "fetched_at": "2026-12-15T12:59:23.957326Z",
+          "published_at": "2026-12-14T17:00:04Z",
+          "title": "The free Gemini Agent begins rolling out in Gemini app today",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This new conversational, proactive assistant is rolling out in the Gemini app starting today in the US, Canada, Australia, and South Korea."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_fc6ca35e6aadb047b45c",
+        "title": "免费 Gemini Agent 今天开始在 Gemini 应用中推出",
+        "summary": "据 Ars Technica 报道，这一新的对话式、主动式助手今天开始在美国、加拿大、澳大利亚和韩国推出。",
+        "background": "Gemini Agent 被报道为对话式、主动式助手，推出范围限于上述国家。",
+        "importance": "免费代理助手的区域推出对用户有直接影响，但报道未说明完整功能与限制。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_1200174b230e8bd6a65c"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "多个事件涉及代理能力与治理：Devin 的 Outcomes 与 Budgets、AWS 的代理成本与治理发布，以及 Gemini Agent 的区域推出，显示代理产品正从能力展示转向部署控制。",
+      "event_ids": [
+        "evt_09c72747bf2f8e9504ca",
+        "evt_3959b1260dcaf52290ae",
+        "evt_fc6ca35e6aadb047b45c"
+      ]
+    },
+    {
+      "text": "模型安全相关事件分别来自平台滥用声明与作者研究结果，二者证据性质不同，均需按各自归属解读。",
+      "event_ids": [
+        "evt_2e069255c12ecfc4824c",
+        "evt_b180375ac9b298882fd0"
+      ]
+    }
+  ],
+  "version": "033109-aec65ac0c2a0"
+}
