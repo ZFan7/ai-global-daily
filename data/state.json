@@ -1,7 +1,829 @@
 {
-  "updated_at": "2026-12-15T19:29:55.071151Z",
-  "collected_at": "2026-12-15T19:29:55.071151Z",
+  "updated_at": "2026-12-16T06:28:30.768020Z",
+  "collected_at": "2026-12-16T06:28:30.768020Z",
   "articles": [
+    {
+      "event_id": "evt_c8c5f58858b13ae68f57",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "category": "industry",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T05:16:27Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T05:25:31Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c7cbf89ca6880b4dd027",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e51fd6727078febbf718"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_f6293f2d0b792423ac99",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e51fd6727078febbf718"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e51fd6727078febbf718",
+          "article_id": "art_83a9bdcfc8db6c465a136195",
+          "source_id": "meta-newsroom",
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:16:27Z",
+          "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+          "source_name": "Meta Newsroom",
+          "tier": "S",
+          "publisher": "meta",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Muse, Meta’s personal AI agent is now available in India."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_471341a8e41b563e3f43",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-16T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f87b8f36a78c768fae05",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_bd8adca20b9f7f036134"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_04aeb3110349c53d74c1",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_f897a0c9acad121554d2"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bd8adca20b9f7f036134",
+          "article_id": "art_600b5819d24a0a44a9dc154c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22994",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers."
+        },
+        {
+          "evidence_id": "ev_f897a0c9acad121554d2",
+          "article_id": "art_600b5819d24a0a44a9dc154c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22994",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Theoretical analysis proves the soundness of POGB, and extensive experiments on diverse logical reasoning benchmarks demonstrate its superior performance."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4fc6ba70f99189ffaf57",
+      "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-16T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e5fa57eb72b9d7d4e2ea",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_05305ded6bd014613ce3"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_05305ded6bd014613ce3",
+          "article_id": "art_347f832671bfbf7e29b54e15",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.23011",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "The buyer and seller must also agree on which events count, what proof is needed, when the result is final, and what it costs to check."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_522ac6ea0946f37ab268",
+      "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-16T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_776019b17600f0687481",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_639371841e91eea87819"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_639371841e91eea87819",
+          "article_id": "art_ea499a78328c29fe91be2a80",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22969",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Skills capture procedural knowledge that helps agents solve complex tasks."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7e5e9edb55a0fb82cc03",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-16T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d2e39760e0d31b4f02e9",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_d3155c1934079a5da4d0"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_2f0e1187287a0a652d68",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_87d911f57e56e7747417"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d3155c1934079a5da4d0",
+          "article_id": "art_b1f3190a9b1addb084ff287d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22981",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Task completion and visually grounded interface control are related but distinct objectives for computer-use agents."
+        },
+        {
+          "evidence_id": "ev_87d911f57e56e7747417",
+          "article_id": "art_b1f3190a9b1addb084ff287d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22981",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_98c7688e5b9cd07d56c1",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-16T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d8638c4be2c966a7921b",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_e8c16eb8c3b475e3fd32"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_e050dc0994ecacead29a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_bc944f6b76b8f6923761"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e8c16eb8c3b475e3fd32",
+          "article_id": "art_433c98ec3607eab3d4b31dd3",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22966",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialog…"
+        },
+        {
+          "evidence_id": "ev_bc944f6b76b8f6923761",
+          "article_id": "art_433c98ec3607eab3d4b31dd3",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22966",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "The effectiveness of this approach is validated through four institutional experiments and two engineering case studies."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7219326fc7bc3e3485ff",
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T03:42:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T05:36:11Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_924e407540d4363a383e",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c04fa78cc1ab900f1b4b"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c04fa78cc1ab900f1b4b",
+          "article_id": "art_559b11a7864c08811fde41e6",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T03:42:00Z",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Muse’s launch in India comes after Instinct had to wind down its services on WhatsApp , due to the messaging platform’s policies governing third-party AI chatbots."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e722f65dc58190c694dc",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T23:48:41Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T02:25:42Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_19ac7c13500f48ffd388",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_72ae1ed2cb7a708c76b1"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_72ae1ed2cb7a708c76b1",
+          "article_id": "art_210921403214c30421169042",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T23:48:41Z",
+          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "After telling employees its massive systems outage was “necessary ,” Allstate on Tuesday finally admitted as to why: The company had experienced a cyberattack."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c1ae3f3de08097f7a5e6",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T23:35:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T02:18:45Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_69e60823e247f17c7c76",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_31d835d7dd4dbc6dbf53"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_31d835d7dd4dbc6dbf53",
+          "article_id": "art_806193fe1593be8790f2c270",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T23:35:00Z",
+          "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In November, Goodfire announced that it was one of a handful of such auditors that had been hired by OpenAI for its new safety procedures."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_30b29b5de32c5cc5eff5",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-15T21:59:30Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f8f87920c7796517f387",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_2e26a934b44587aa5e3f"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2e26a934b44587aa5e3f",
+          "article_id": "art_d71259c76250b9ee142fe17e",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T21:59:30Z",
+          "title": "GitHub Copilot models deprecated on December 14, 2026",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8e52728f182be855759a",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T21:34:10Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T02:09:00Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c2edabad20c2768d807b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ce3e202bfe4d38c0d2ee"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ce3e202bfe4d38c0d2ee",
+          "article_id": "art_eecd25eb3c4af6173ab908b2",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T21:34:10Z",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Nvidia’s Decision differs from Jev because it is open-weight, meaning freely available from Hugging Face, and also customizable, meaning users can post-train it on their own data to improve speed and accuracy."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9b229f281a4608a3dfea",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-15T21:31:11Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_07b78293efeb528a5e62",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_2192a4790d4395c9bdb0"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_9df20ee9de56b4085019",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_2192a4790d4395c9bdb0"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2192a4790d4395c9bdb0",
+          "article_id": "art_628fd5e50f67be4d60f19c35",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T21:31:11Z",
+          "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Kimi K3.1 Pro , Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9ef45f08ba928f69e84c",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-15T21:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T22:01:53.005678Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_191b0a0eea3cb64520a3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_7fd19ec7e6249b5b7df8"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_e245516a705551652f70",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_884db2a8a86c3bc42442"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7fd19ec7e6249b5b7df8",
+          "article_id": "art_9c626afa46de07342fead8e3",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T21:00:00Z",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Gemini Decision 2 is frontier on the Artificial Analysis Decision Index, up 13 points, with native text, image, audio, video, and PDF support."
+        },
+        {
+          "evidence_id": "ev_884db2a8a86c3bc42442",
+          "article_id": "art_9c626afa46de07342fead8e3",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T21:00:00Z",
+          "title": "Gemini Decision 2: A frontier decision model",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "It is frontier on the Artificial Analysis Decision Index, improves native multimodal and long-context accuracy, and runs faster than Gemini Decision 1."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2bbb99cf59d3ddd7d16c",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T20:49:47Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T01:53:33Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_72cababff6c8bee7cef2",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5550e643a3cefb4749d1"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5550e643a3cefb4749d1",
+          "article_id": "art_efb8d0597200d8959bd89f58",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T20:49:47Z",
+          "title": "A new kind of cyberattack is targeting coding agents",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In a report last week, Air Security detailed a new self-replicating computer virus it calls “AI-Hulud,” which specifically targets coding agents as a means of spreading."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9cdadd71d0bfdbe1d8c2",
+      "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-15T20:43:18Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8ef8ffd16548262ab806",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_87b85b0df7782f5f6628"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_161634a71fb10bf8e393",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d6c93e5020e3c37f3d2e"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_87b85b0df7782f5f6628",
+          "article_id": "art_e3439fd096ec3c409eed5172",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T20:43:18Z",
+          "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Churchill Downs prepared Paddock PRO, its agentic AI assistant built on Amazon Bedrock, for Derby scale."
+        },
+        {
+          "evidence_id": "ev_d6c93e5020e3c37f3d2e",
+          "article_id": "art_e3439fd096ec3c409eed5172",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T20:43:18Z",
+          "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "At one question each, that’s about 200 times the starting throughput."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_22604c7061779097f930",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T20:28:45Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T01:49:33Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4a798eb060227af1359c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_50db81f4649a79f55444"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_50db81f4649a79f55444",
+          "article_id": "art_520da783f1f02bbdf6408f57",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T20:28:45Z",
+          "title": "Will a cuter robot get physical AI into homes faster?",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The startup is already working with a variety of physical AI models on its current Voxel build, and beta tests will start in employee homes in the middle of next year."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5bebc6d1f771e2f8e5aa",
+      "title": "AI agents are running into a busywork problem",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-15T19:48:51Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T01:28:06Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_fd220385690ee7ab6531",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4927b27d48d50e02e3a8"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4927b27d48d50e02e3a8",
+          "article_id": "art_e21ede455f0f09f137c028ed",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T19:48:51Z",
+          "title": "AI agents are running into a busywork problem",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The AI lab released a new report this morning about how it uses AI agents internally, and the figures are staggering."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6a9b38c3aff68150e2b5",
+      "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-15T19:38:01Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_05443c95ea106c063466",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_12eec3cc38600050846b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_12eec3cc38600050846b",
+          "article_id": "art_dba6ba592eb8b7b4d1fe9e8f",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T19:38:01Z",
+          "title": "Introducing support for new effects with Amazon Bedrock Guardrails in Amazon Bedrock AgentCore Policy authoring",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We expanded Policy Authoring in Amazon Bedrock AgentCore to help teams express these controls in natural language and translate them into Dogwood policies for enforcement."
+        }
+      ]
+    },
     {
       "event_id": "evt_71585250d35b8b4f534b",
       "title": "Monitor, compare, and improve models with generative AI online model monitoring in SageMaker AI optimizer",
@@ -147,7 +969,7 @@
       "status": "reported",
       "published_at": "2026-12-15T18:00:31Z",
       "event_at": null,
-      "updated_at": null,
+      "updated_at": "2026-12-15T20:50:38Z",
       "material_update_at": null,
       "facts": [
         {
@@ -185,7 +1007,7 @@
       "status": "verified_primary",
       "published_at": "2026-12-15T18:00:00Z",
       "event_at": null,
-      "updated_at": "2026-12-15T18:27:14.205429Z",
+      "updated_at": "2026-12-15T20:09:47.151560Z",
       "material_update_at": null,
       "facts": [
         {
@@ -1192,7 +2014,7 @@
       "status": "verified_primary",
       "published_at": "2026-12-15T00:00:00Z",
       "event_at": null,
-      "updated_at": "2026-12-15T18:56:44.843000Z",
+      "updated_at": "2026-12-15T19:10:55.553000Z",
       "material_update_at": null,
       "facts": [
         {
@@ -1258,6 +2080,44 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Text-to-Speech • 41.1M • Updated 7 days ago • 454k • 213"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f8b58c159757437b0af7",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-15T00:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-15T21:35:30.333000Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_98e2d095311fe33129d5",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_aef61e6030532902d687"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_aef61e6030532902d687",
+          "article_id": "art_18c4d44b746c5f8c78752765",
+          "source_id": "anthropic",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-15T00:00:00Z",
+          "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+          "source_name": "Anthropic Newsroom",
+          "tier": "S",
+          "publisher": "anthropic",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In June, our policy framework called for mandatory independent evaluation of frontier models, and in September, our CEO Dario Amodei built on this by urging developers to embed evaluators inside their companies with access similar to that of internal safety staff."
         }
       ]
     },
@@ -13616,71 +14476,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 0,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 3,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 3,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 1,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -13688,47 +14548,47 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
-      "status": "unavailable",
-      "detail": "robots.txt HTTP 567",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
+      "status": "degraded",
+      "detail": "article redirected outside the configured path ×1",
       "collected": 0,
-      "last_success_at": "2026-12-11T11:46:30.003352Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
-      "status": "degraded",
-      "detail": "article body or headline could not be extracted ×1",
-      "collected": 1,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "checked_at": "2026-12-16T06:28:30.768020Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -13736,159 +14596,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 0,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 0,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 0,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 0,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 6,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 0,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "degraded",
-      "detail": "article title does not match the listing ×1",
+      "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -13896,7 +14756,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -13904,7 +14764,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -13912,27 +14772,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 2,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 2,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-15T19:29:55.071151Z",
+      "checked_at": "2026-12-16T06:28:30.768020Z",
       "status": "ok",
       "detail": "",
-      "collected": 11,
-      "last_success_at": "2026-12-15T19:29:55.071151Z"
+      "collected": 12,
+      "last_success_at": "2026-12-16T06:28:30.768020Z"
     }
   ],
   "usage": {
