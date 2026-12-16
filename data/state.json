@@ -1,7 +1,373 @@
 {
-  "updated_at": "2026-12-16T11:43:15.933256Z",
-  "collected_at": "2026-12-16T11:43:15.933256Z",
+  "updated_at": "2026-12-16T17:31:44.674744Z",
+  "collected_at": "2026-12-16T17:31:44.674744Z",
   "articles": [
+    {
+      "event_id": "evt_32a4f19fa3ab862b7c16",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T16:43:51Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_08199f776e081ed72400",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_36d2dccad09216adbc8a"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_36d2dccad09216adbc8a",
+          "article_id": "art_11fa08c9b1c6bbe028cf8b83",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T16:43:51Z",
+          "title": "Trust in Depth at work: Let agents do more, on your terms",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In my first post , I introduced Trust in Depth, a way to earn the confidence to give agents more autonomy without losing control."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bdfe042c2c67f88063d6",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T16:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T16:09:36.892899Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d391ac4b94597b1b3564",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_9d577aafe754f50b3e64"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_d5781c4e1988afcbcb43",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4e206e5a237da1ad1788"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9d577aafe754f50b3e64",
+          "article_id": "art_ebba7d7b1d91adf38a1cb81d",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T16:00:00Z",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        },
+        {
+          "evidence_id": "ev_4e206e5a237da1ad1788",
+          "article_id": "art_ebba7d7b1d91adf38a1cb81d",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T16:00:00Z",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Titanium achieved state-of-the-art accuracy on real customer alert benchmarks (85.2%) and simulated root-cause analysis (79.9%), running more than 2.3x faster than the prior top-scoring model."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_cbacc0666806abe75942",
+      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T15:54:58Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T16:52:14Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8124e911ed657a5fc1a2",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_cd1df688f061c32d1c8f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cd1df688f061c32d1c8f",
+          "article_id": "art_1b15cdfebb47abed1255ccf7",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T15:54:58Z",
+          "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The fintech last raised $1.85 billion at a $60 billion valuation two months ago, following a raise of $750 million at a $44 billion valuation in June."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_50343f8549c3c3f7ccac",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T15:34:04Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T15:35:52Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_80267586022643c8cec2",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0c81a8247274047f989e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0c81a8247274047f989e",
+          "article_id": "art_d03961aee73e1cc716d3bb4a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T15:34:04Z",
+          "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "New features for teens aged 13 to 17, including break reminders, are arriving today, with more changes coming in February."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_9483f8ec0f90ea6a0710",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T14:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_67672574255fe423130c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c1be4d1585c5985e120f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c1be4d1585c5985e120f",
+          "article_id": "art_ea44013a5cdd9039471e4605",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T14:10:00Z",
+          "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "It also shows that AI training has overtaken search engines as the driving force behind this bot activity."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_779e4554b6b98b88aceb",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T14:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T14:02:14Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c7371ad96370c8fa74f5",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_aacb840d0e7e0c98e07c"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_aacb840d0e7e0c98e07c",
+          "article_id": "art_22171ce007e44ec9c3289c7c",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T14:00:00Z",
+          "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Adobe said today that it is rolling out a new setting in Creative Cloud apps like Lightroom and Photoshop to turn off all generative AI features."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6a401790443af932439a",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T13:30:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_89335a3a3666acbb77ae",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ad71fc730d8d3666c6cf"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ad71fc730d8d3666c6cf",
+          "article_id": "art_c53bd663f882149e5ced2f26",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T13:30:00Z",
+          "title": "Modernizing enterprise infrastructure for AI",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside centralized public cloud locations by 2027."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_db71539fb5e21c217543",
+      "title": "Making data security an advantage in the AI era",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T13:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T14:53:45Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8c52f23c7155608a5bc2",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_2f191103a30b82837710"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2f191103a30b82837710",
+          "article_id": "art_b252a38a2ae5174ed0557701",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T13:00:00Z",
+          "title": "Making data security an advantage in the AI era",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In the AI era, that unified, governed data foundation becomes a strategic advantage."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4c4455f09255fffe599f",
+      "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T12:15:53Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T13:48:32Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_87858b67039818cd4707",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9cc3fe5ab74078eebe53"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9cc3fe5ab74078eebe53",
+          "article_id": "art_4c0036e1229cb19ff5a8a5c4",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T12:15:53Z",
+          "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Tillman, who does not have an attorney and is representing himself, has been using ChatGPT to fuel all of his legal arguments in a yearslong trademark dispute with Airbnb."
+        }
+      ]
+    },
     {
       "event_id": "evt_53f23bd195446e753e74",
       "title": "Introducing AI @ Work",
@@ -9,7 +375,7 @@
       "status": "reported",
       "published_at": "2026-12-16T10:00:00Z",
       "event_at": null,
-      "updated_at": null,
+      "updated_at": "2026-12-16T14:37:17Z",
       "material_update_at": null,
       "facts": [
         {
@@ -388,13 +754,51 @@
       ]
     },
     {
+      "event_id": "evt_29bac11c24ca4c579c00",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T00:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T15:50:13.276000Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_66d5cda100b5821e16b3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_089ab56a21909bf9020a"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_089ab56a21909bf9020a",
+          "article_id": "art_cf141fdc12f8c7b19cbcf645",
+          "source_id": "anthropic",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T00:00:00Z",
+          "title": "Advancing the Model Hardware Standard with Arm",
+          "source_name": "Anthropic Newsroom",
+          "tier": "S",
+          "publisher": "anthropic",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "For the past year, Anthropic and HHMI Janelia Research Campus have been working with the compute platform company Arm to bring the Model Hardware Standard (MHS) to a wider range of equipment, from sensors to robots."
+        }
+      ]
+    },
+    {
       "event_id": "evt_e722f65dc58190c694dc",
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "category": "industry",
       "status": "reported",
       "published_at": "2026-12-15T23:48:41Z",
       "event_at": null,
-      "updated_at": "2026-12-16T02:25:42Z",
+      "updated_at": "2026-12-16T14:29:24Z",
       "material_update_at": null,
       "facts": [
         {
@@ -2052,7 +2456,7 @@
       "status": "verified_primary",
       "published_at": "2026-12-15T00:00:00Z",
       "event_at": null,
-      "updated_at": "2026-12-15T19:10:55.553000Z",
+      "updated_at": "2026-12-16T16:34:18.781000Z",
       "material_update_at": null,
       "facts": [
         {
@@ -14514,71 +14918,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "collected": 4,
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -14586,23 +14990,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -14610,23 +15014,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
-      "status": "ok",
-      "detail": "",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "status": "degraded",
+      "detail": "article body or headline could not be extracted ×1",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -14634,159 +15038,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "collected": 2,
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
-      "collected": 6,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "collected": 4,
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "degraded",
-      "detail": "HTTP 429 ×5；URL outside source allowlist ×2",
+      "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "degraded",
-      "detail": "article title does not match the listing ×3",
+      "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -14794,7 +15198,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -14802,7 +15206,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -14810,27 +15214,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "collected": 4,
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "collected": 3,
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-16T11:43:15.933256Z",
+      "checked_at": "2026-12-16T17:31:44.674744Z",
       "status": "ok",
       "detail": "",
-      "collected": 13,
-      "last_success_at": "2026-12-16T11:43:15.933256Z"
+      "collected": 10,
+      "last_success_at": "2026-12-16T17:31:44.674744Z"
     }
   ],
   "usage": {
