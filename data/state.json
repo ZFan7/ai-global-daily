@@ -1,7 +1,487 @@
 {
-  "updated_at": "2026-12-16T17:31:44.674744Z",
-  "collected_at": "2026-12-16T17:31:44.674744Z",
+  "updated_at": "2026-12-16T23:32:31.225507Z",
+  "collected_at": "2026-12-16T23:32:31.225507Z",
   "articles": [
+    {
+      "event_id": "evt_0ca69589f899d2b2cda9",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T22:01:11Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T22:01:15Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dff1957f3b8ee48d2745",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5677fad29ed4303d132e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5677fad29ed4303d132e",
+          "article_id": "art_3c21eefd68205009f49cf14d",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T22:01:11Z",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_acfe292381c61698c98d",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T20:48:54Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T21:26:36Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1cbfc33233df85be928d",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d6c56c37a0aca35333f0"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d6c56c37a0aca35333f0",
+          "article_id": "art_fbae1bb278ce51c48b0b8126",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:48:54Z",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A bipartisan group of state attorneys general filed a lawsuit on Wednesday against Alphabet, Anthropic, Google, OpenAI, Meta, and SpaceX and Chinese companies, Alibaba, DeepSeek, Moonshot AI, and Z.ai., arguing that the laws needed to rein in frontier AI already exist."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7613d8d71184196b0c96",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T20:40:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T20:46:31Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_baef8fd7199ff4279bb2",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_142c521ffff138bc52c6"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_142c521ffff138bc52c6",
+          "article_id": "art_021ea967d0cb623ba3a45ea1",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:40:00Z",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Nvidia co-founder and CEO Jensen Huang had never been as prone to controversy as AI leaders like OpenAI’s Sam Altman or SpaceXAI’s Elon Musk until recently."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_db0dc98cd157f8a0306c",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T20:38:07Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T22:48:06Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_26f59438e92629aaca77",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_437e433bcdb61d32cc01"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_437e433bcdb61d32cc01",
+          "article_id": "art_0ad3c50397eced3159720662",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:38:07Z",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "As promised earlier this fall , Meta’s AI agent Muse is now rolling out to Meta glasses."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_8d33d7577dde959a487f",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T20:36:31Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_863e65a86fe63d61751a",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_8e7b0f6849b86420d779"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_8e7b0f6849b86420d779",
+          "article_id": "art_336b588f0243d1b8f0b8a868",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:36:31Z",
+          "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This post shows how to build that workspace with AWS Quick and the Listen Labs MCP server ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20900578d1341d7daec0",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T20:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T20:00:39.525673Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f40a1d1eafb300139448",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_94e6dd2f786b2d02c62c"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_24962f1857ab181a8d3a",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_eb786e3b7e79f22db491"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_94e6dd2f786b2d02c62c",
+          "article_id": "art_82c960500bae17b2a702daf8",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:00:00Z",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1 , pushing the frontier of natural, real-time audio and video conversation."
+        },
+        {
+          "evidence_id": "ev_eb786e3b7e79f22db491",
+          "article_id": "art_82c960500bae17b2a702daf8",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:00:00Z",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2775fd85b7c42d1d774b",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T19:53:32Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_93d5ab823d8957b24e69",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_3120dbfcb4ead4240eed"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3120dbfcb4ead4240eed",
+          "article_id": "art_c6c0d459a275516c7806689a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T19:53:32Z",
+          "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "ADR uses Amazon Bedrock to execute autonomous agents known as Cyber Warriors."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a591bde57d849d33017f",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T19:13:34Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T22:24:44Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c53bf42953caf1c1891c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_fad4925e93a12a8cb930"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_fad4925e93a12a8cb930",
+          "article_id": "art_c0a2bc366fa1e4fb419648bf",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T19:13:34Z",
+          "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Cybersecurity startup Cyera is dedicated to exactly that mission, selling a platform designed to safeguard agent behavior."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1462eacb24c033f41fdb",
+      "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley’s AI tools",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T18:47:34Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T18:59:22Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_81cda93b73fb67d56d86",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_a2bd0a30b572abfb91bc"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a2bd0a30b572abfb91bc",
+          "article_id": "art_57d64e86778ee493779490b6",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T18:47:34Z",
+          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley’s AI tools",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Facebook and Instagram."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c60b289087f43cd7daac",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T18:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T22:03:44Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_321982723669ecd7e428",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_40fe40d7ab241731324f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_40fe40d7ab241731324f",
+          "article_id": "art_cf427f988965fe4f79ceb5f1",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T18:00:00Z",
+          "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On Wednesday, the company announced the acquisition of Zellic , a security firm best known for its work in cryptocurrency."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ec413ba6f188c350c892",
+      "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T17:49:10Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T18:23:55Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_10f94e3f42e9d458c171",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f67f6d663d79aebad00e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f67f6d663d79aebad00e",
+          "article_id": "art_6cb439645477d8e78a43fdeb",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T17:49:10Z",
+          "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“The heavy reliance of schools on Google Search, Chromebooks, and Google Classroom presented an opportunity for Google to gain market share for its AI search products, and Google took it.”"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c70356223e1f361a44fc",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T17:39:53Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T20:56:00Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_307e69d184827e55ff3a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f7107898ecc09cbf4a23"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f7107898ecc09cbf4a23",
+          "article_id": "art_ea8eb6cc78eee08274dfeaea",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T17:39:53Z",
+          "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The decision comes after Google faced significant backlash for its plan , announced in November, that would essentially disable schools’ access to Google Search if they restricted AI features."
+        }
+      ]
+    },
     {
       "event_id": "evt_32a4f19fa3ab862b7c16",
       "title": "Trust in Depth at work: Let agents do more, on your terms",
@@ -109,7 +589,7 @@
       "status": "reported",
       "published_at": "2026-12-16T15:54:58Z",
       "event_at": null,
-      "updated_at": "2026-12-16T16:52:14Z",
+      "updated_at": "2026-12-16T17:33:57Z",
       "material_update_at": null,
       "facts": [
         {
@@ -147,7 +627,7 @@
       "status": "reported",
       "published_at": "2026-12-16T15:34:04Z",
       "event_at": null,
-      "updated_at": "2026-12-16T15:35:52Z",
+      "updated_at": "2026-12-16T17:46:05Z",
       "material_update_at": null,
       "facts": [
         {
@@ -223,7 +703,7 @@
       "status": "reported",
       "published_at": "2026-12-16T14:00:00Z",
       "event_at": null,
-      "updated_at": "2026-12-16T14:02:14Z",
+      "updated_at": "2026-12-16T18:41:17Z",
       "material_update_at": null,
       "facts": [
         {
@@ -299,7 +779,7 @@
       "status": "reported",
       "published_at": "2026-12-16T13:00:00Z",
       "event_at": null,
-      "updated_at": "2026-12-16T14:53:45Z",
+      "updated_at": "2026-12-16T21:52:27Z",
       "material_update_at": null,
       "facts": [
         {
@@ -722,7 +1202,7 @@
       "status": "reported",
       "published_at": "2026-12-16T03:42:00Z",
       "event_at": null,
-      "updated_at": "2026-12-16T06:30:11Z",
+      "updated_at": "2026-12-16T19:13:15Z",
       "material_update_at": null,
       "facts": [
         {
@@ -14918,71 +15398,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
-    },
-    {
-      "source_id": "deepmind",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
+    },
+    {
+      "source_id": "deepmind",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 2,
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -14990,23 +15470,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -15014,23 +15494,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "degraded",
       "detail": "article body or headline could not be extracted ×1",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -15038,159 +15518,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "collected": 0,
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "collected": 3,
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
-      "status": "degraded",
-      "detail": "URL outside source allowlist ×2",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
+      "status": "unavailable",
+      "detail": "listing contains no matching links",
       "collected": 0,
       "last_success_at": "2026-12-16T17:31:44.674744Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -15198,7 +15678,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -15206,7 +15686,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -15214,27 +15694,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-16T17:31:44.674744Z",
+      "checked_at": "2026-12-16T23:32:31.225507Z",
       "status": "ok",
       "detail": "",
-      "collected": 10,
-      "last_success_at": "2026-12-16T17:31:44.674744Z"
+      "collected": 13,
+      "last_success_at": "2026-12-16T23:32:31.225507Z"
     }
   ],
   "usage": {
