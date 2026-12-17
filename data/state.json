@@ -1,7 +1,663 @@
 {
-  "updated_at": "2026-12-17T16:53:23.717167Z",
-  "collected_at": "2026-12-17T16:53:23.717167Z",
+  "updated_at": "2026-12-17T21:08:12.974932Z",
+  "collected_at": "2026-12-17T21:08:12.974932Z",
   "articles": [
+    {
+      "event_id": "evt_d9b668b7a01765b321f6",
+      "title": "Build and refine dashboards through conversation in AWS Quick",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T21:02:54Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f2e45886c74588b0536c",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_7380b3f24c08be6d8798"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_9919ffc0d7f5f8bd9fc1",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_bc5a4a3e0c5b1024f73c"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7380b3f24c08be6d8798",
+          "article_id": "art_9a9184967064f6575217e651",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T21:02:54Z",
+          "title": "Build and refine dashboards through conversation in AWS Quick",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "With AWS Quick, you can build and refine dashboards through conversation."
+        },
+        {
+          "evidence_id": "ev_bc5a4a3e0c5b1024f73c",
+          "article_id": "art_9a9184967064f6575217e651",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T21:02:54Z",
+          "title": "Build and refine dashboards through conversation in AWS Quick",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we show how to take one category review from the first prompt to a finished multi-sheet analysis, and which checks stay with you as the author."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5e81780a090874dd480c",
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T20:58:38Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T20:58:45Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_de9f59d4ed2c0271b905",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_b0a9d465661edacbd936"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b0a9d465661edacbd936",
+          "article_id": "art_6336f4b7be6d8b1f50abb06a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T20:58:38Z",
+          "title": "Mercor acknowledges customers paused projects after security incident",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Days after reports suggested that some of Silicon Valley’s leading AI companies had suspended work with Mercor , the AI data-labeling startup has publicly acknowledged that a security incident prompted some customers to temporarily pause projects."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d78d70ea03b5b35c7f33",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T20:52:29Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T20:52:37Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_767e276ac5735a81315d",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_44677709f4e4b927829a"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_44677709f4e4b927829a",
+          "article_id": "art_4a70df600f04035ad9986273",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T20:52:29Z",
+          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "United States Secretary of Commerce Howard Lutnick stood by Nvidia CEO Jensen Huang as he testified before the Senate Banking Committee on Thursday."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e8725e024bcb0a0ff42b",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T19:55:41Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T19:55:50Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f707c08fe7c9edb74620",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9d5331f6044c6afc0ec4"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9d5331f6044c6afc0ec4",
+          "article_id": "art_a4b671a4dff51c5c75ce5ac2",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T19:55:41Z",
+          "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "He said his department would soon require all chip makers to track the physical locations of export-restricted chips."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_abcbd2aa63b9c870a8d4",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T19:30:32Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T19:30:39Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a5df0a21eac7f21c1fe1",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_be86e936e3c24e11c2d2"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_be86e936e3c24e11c2d2",
+          "article_id": "art_63d8af9cb5af2e2712dac401",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T19:30:32Z",
+          "title": "Small pipes could be a big business—if Autofac can automate it",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The push into components can be seen in other areas—there are companies trying to automate the production of the wire harnesses inside vehicles and machines, like Senra and Limbotics; startups developing motors for drones and actuators for robots, like WestMag; and firms develop…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b5842aeaea4ef5c4cfdb",
+      "title": "LG announces “AI sidekick” software for its 2027 monitors",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T19:18:22Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T20:01:34Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6a90aace5efd69e10e17",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_27f688911d17f272497d"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_27f688911d17f272497d",
+          "article_id": "art_ea46a6670cc52a498bb18b1e",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T19:18:22Z",
+          "title": "LG announces “AI sidekick” software for its 2027 monitors",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "LG AIbyME serves as an on-demand AI sidekick for everything from gaming to everyday tasks."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e6a35647cf4a104d1165",
+      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T18:31:34Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_74479c5c032d6082e110",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_98b46767ed1cbcfafc6f"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_650030a9d4d4ccd1736f",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5183666c183d7b7023af"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_98b46767ed1cbcfafc6f",
+          "article_id": "art_368d2d90054fc91898fcbc68",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T18:31:34Z",
+          "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Our previous post, Production MLOps at GS Caltex with Amazon SageMaker Canvas, part 1 , showed how models that process engineers built in SageMaker Canvas reach production through Amazon SageMaker Pipelines."
+        },
+        {
+          "evidence_id": "ev_5183666c183d7b7023af",
+          "article_id": "art_368d2d90054fc91898fcbc68",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T18:31:34Z",
+          "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we show how GS Caltex moved its existing models onto the same pipeline, and how the team designed one agent to look after many ML projects at once."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b530d92c5df4692236df",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T18:29:37Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T18:29:52Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_13e7e2b6c70e50f4b5e8",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_09212ed9c4fbea92e91f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_09212ed9c4fbea92e91f",
+          "article_id": "art_a7698175fa0aa77818f3f35c",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T18:29:37Z",
+          "title": "Mistral takes aim at China’s open AI dominance with two new models",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "French AI startup Mistral released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_69c0d6b3b6934b5aa224",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T18:12:48Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b92f71c94762c065e267",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_dd0c66f6b013bb9e9d6a"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_dd0c66f6b013bb9e9d6a",
+          "article_id": "art_c849194c25f5119f8077e67a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T18:12:48Z",
+          "title": "How operations teams use AWS Quick to achieve operational excellence",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we describe how AWS Quick helps operations teams achieve operational excellence in three areas."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0e21a604e2dc155559ea",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T18:09:35Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T18:09:43Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b631a7bf8d214ddb8881",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6178c7b080425028f5e7"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6178c7b080425028f5e7",
+          "article_id": "art_e5f0b4156fa3d4def0af07cd",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T18:09:35Z",
+          "title": "Lovable now lets you vibe-code native iOS and Android apps",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Lovable, the no-code AI builder, announced on Thursday that it now lets users to build and launch native iOS and Android apps, not just web applications."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b9628adf8c6aa3478ec8",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T18:00:31Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T18:12:33Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5e1b30211d0ef056ea88",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_325c44efca5f849b69fc"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_325c44efca5f849b69fc",
+          "article_id": "art_96e93181cf895db75f245353",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T18:00:31Z",
+          "title": "Meta’s Muse wants to be the voice of your app",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Meta has added a new model to its API called Muse Realtime Voice , a speech-to-speech model meant to provide fast replies with low-level reasoning."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f24ad53cab7c62296937",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T18:00:08Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T18:00:28Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a6723971aa319f5b3ec4",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4bc28f39d65e63e42cf4"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4bc28f39d65e63e42cf4",
+          "article_id": "art_0cdb6ac63772f77f75a71661",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T18:00:08Z",
+          "title": "Claude will now let you trigger tasks and write emails by voice",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Anthropic is making its own move by giving voice mode new powers in Claude, while adding translations in 60 languages."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2f36b165a916ff824aa9",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T17:45:23Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b73d3d3374edd667bafe",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_0a7b6bedb59c8bcfbdf7"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0a7b6bedb59c8bcfbdf7",
+          "article_id": "art_f4c4a9a78fcbc3948a13efe1",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T17:45:23Z",
+          "title": "Customize GitHub Copilot in the cloud with dotfiles",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_32f9da5b14b12aeea945",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T17:42:57Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T18:06:07Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b9ebaa76d45ef754f686",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c6b8905d45d858d48b2b"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c6b8905d45d858d48b2b",
+          "article_id": "art_aa3ea7c82288f40e24433991",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T17:42:57Z",
+          "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Nvidia Chairman Harvey Jones has been asked to testify publicly in January about allegations that the company’s advanced AI chips were smuggled into China."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2ebb8f770bbb029c12c7",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T17:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e4b91fb94953a5e9d9db",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_06f94913cca7a77ea629"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_06f94913cca7a77ea629",
+          "article_id": "art_1469eee7245802b591ffa854",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T17:00:00Z",
+          "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amid this, Y Combinator-backed hardware startup, Pocket, says it has sold more than 600,000 devices, almost five times the number it shared in June ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_36001b1f45c49533b871",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "category": "chips",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T17:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_605505a08196edcd6ea1",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e0d53e5da329c4d6ad02"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e0d53e5da329c4d6ad02",
+          "article_id": "art_b20973f4d2235c55b5b408b9",
+          "source_id": "azure",
+          "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T17:00:00Z",
+          "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+          "source_name": "Microsoft Azure Blog",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "December 17 4 min read Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale By Alistair Speirs , view all posts by this author , General Manager of Global Infrastructure / 1x"
+        }
+      ]
+    },
     {
       "event_id": "evt_638fe4a1cf906f0ccb7a",
       "title": "Where to split large models across GPU nodes, Part 1: Training",
@@ -195,7 +851,7 @@
       "status": "reported",
       "published_at": "2026-12-17T15:21:16Z",
       "event_at": null,
-      "updated_at": "2026-12-17T15:21:21Z",
+      "updated_at": "2026-12-17T17:59:36Z",
       "material_update_at": null,
       "facts": [
         {
@@ -233,7 +889,7 @@
       "status": "reported",
       "published_at": "2026-12-17T14:30:22Z",
       "event_at": null,
-      "updated_at": "2026-12-17T16:30:19Z",
+      "updated_at": "2026-12-17T19:10:46Z",
       "material_update_at": null,
       "facts": [
         {
@@ -413,6 +1069,68 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Here’s what happened in AI in 2026, as captured in 10 charts."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d98d326ec016ae8d7c05",
+      "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a1d2b20393ae513d8c6f",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d979fdc9d39846d91fa3"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_92a6aac2c5ddcd5744fa",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_7e9e3911c23b4d52c3d8"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d979fdc9d39846d91fa3",
+          "article_id": "art_77e0dab604d00e6f63841778",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T08:00:00Z",
+          "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We are now incorporating Google’s Gemini 4 Neon into Devin’s harness to handle many tasks previously routed to Opus 5.5."
+        },
+        {
+          "evidence_id": "ev_7e9e3911c23b4d52c3d8",
+          "article_id": "art_77e0dab604d00e6f63841778",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T08:00:00Z",
+          "title": "Neon vs Opus: we measured what benchmarks can’t tell you",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Unlike a benchmark, live traffic doesn’t let us run the exact same user session on both models and compare the results side by side."
         }
       ]
     },
@@ -685,7 +1403,7 @@
       "status": "reported",
       "published_at": "2026-12-17T04:53:24Z",
       "event_at": null,
-      "updated_at": "2026-12-17T09:30:12Z",
+      "updated_at": "2026-12-17T19:52:37Z",
       "material_update_at": null,
       "facts": [
         {
@@ -848,6 +1566,15 @@
             "ev_eb466932aee80a6cdc1b"
           ],
           "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_8422cd70ffc0bfe74d7f",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6e5f179aefcbcb253eee"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
         }
       ],
       "evidence": [
@@ -865,6 +1592,21 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem."
+        },
+        {
+          "evidence_id": "ev_6e5f179aefcbcb253eee",
+          "article_id": "art_995fb32450b59999efcb1b63",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T00:00:00Z",
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Directory of 72 organizations involved in AI evaluation"
         }
       ]
     },
@@ -886,6 +1628,15 @@
             "ev_df15262942999834354d"
           ],
           "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_4fc5e4fa3911c9d6f524",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_ab04b5fbab72d7c47dc2"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
         }
       ],
       "evidence": [
@@ -903,6 +1654,21 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Text Generation • 9B • Updated about 1 hour ago • 5 • 8"
+        },
+        {
+          "evidence_id": "ev_ab04b5fbab72d7c47dc2",
+          "article_id": "art_41ca1e71c1d1023b9e2cd0d5",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "fetched_at": "2026-12-17T21:08:12.974932Z",
+          "published_at": "2026-12-17T00:00:00Z",
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Text Generation • 9B • Updated about 5 hours ago • 5 • 34"
         }
       ]
     },
@@ -16326,71 +17092,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "collected": 0,
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -16398,47 +17164,47 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
-      "status": "degraded",
-      "detail": "article redirected outside the configured path ×1",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
+      "status": "unavailable",
+      "detail": "robots.txt HTTP 567",
       "collected": 0,
       "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -16446,159 +17212,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "collected": 2,
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "collected": 1,
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "collected": 6,
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "collected": 1,
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -16606,7 +17372,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -16614,7 +17380,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -16622,27 +17388,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "collected": 2,
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "checked_at": "2026-12-17T21:08:12.974932Z",
       "status": "ok",
       "detail": "",
-      "collected": 12,
-      "last_success_at": "2026-12-17T16:53:23.717167Z"
+      "collected": 14,
+      "last_success_at": "2026-12-17T21:08:12.974932Z"
     }
   ],
   "usage": {
