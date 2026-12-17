@@ -1,7 +1,307 @@
 {
-  "updated_at": "2026-12-17T03:29:24.060467Z",
-  "collected_at": "2026-12-17T03:29:24.060467Z",
+  "updated_at": "2026-12-17T05:45:01.463049Z",
+  "collected_at": "2026-12-17T05:45:01.463049Z",
   "articles": [
+    {
+      "event_id": "evt_03e22453a8f1bde2235b",
+      "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-17T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ad5b1649bd819e22e20f",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_153082aeae7e9423245d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_34ede795e3d9ceb07746",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_1fb6ab16845238fb6659"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_153082aeae7e9423245d",
+          "article_id": "art_3da19c99a488835cff20adc9",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.25152",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T05:00:00Z",
+          "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase."
+        },
+        {
+          "evidence_id": "ev_1fb6ab16845238fb6659",
+          "article_id": "art_3da19c99a488835cff20adc9",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.25152",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T05:00:00Z",
+          "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Extensive experiments show that RSIGraph consistently outperforms existing methods across diverse tasks and scales, especially on larger instances where direct end-to-end reasoning is less reliable."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1667d22f65711f44749d",
+      "title": "Geometry and collective bubble response govern force generation in bubble-driven acoustic robots",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-17T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a626b8294ee948a4627e",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_4c044ae0ca23b565856e"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_8e76fdc3ac827f9ba994",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_7d2511dd8ffc5009d51e"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4c044ae0ca23b565856e",
+          "article_id": "art_a41a55a6c7e03599a4854ef6",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.25162",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T05:00:00Z",
+          "title": "Geometry and collective bubble response govern force generation in bubble-driven acoustic robots",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Small-scale acoustic robots can be actuated remotely through bubbles embedded in their surface."
+        },
+        {
+          "evidence_id": "ev_7d2511dd8ffc5009d51e",
+          "article_id": "art_a41a55a6c7e03599a4854ef6",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.25162",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T05:00:00Z",
+          "title": "Geometry and collective bubble response govern force generation in bubble-driven acoustic robots",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We show that adding confining rails and partial shells around the bubble openings breaks the symmetry of the local acoustic field and bubble oscillations."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_85b072156fa6f1c07637",
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-17T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a287350f405ccada898b",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_b9b449c6b5982e818e04"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b9b449c6b5982e818e04",
+          "article_id": "art_56b35180d09ac404a25eeb5d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.25177",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T05:00:00Z",
+          "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c4ba5b74ef55b4610273",
+      "title": "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-17T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6b7d62c5aa9b53c947b7",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_de755ce6f56dc544bf9d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_de755ce6f56dc544bf9d",
+          "article_id": "art_628359000cd20cb453eb90d5",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.25167",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T05:00:00Z",
+          "title": "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "The wide catalogue of planners enables mission-planning solutions to be tailored to assumptions made on the environment and user needs."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_eba6168262df391cd564",
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-17T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1203fe46e9d3c14c32eb",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_e6c5737e3459995c3e70"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_9b2db29ea6c3a95757a2",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_5c9519655ff7f4898e70"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e6c5737e3459995c3e70",
+          "article_id": "art_31f5ad18d5b53c1bef4d6581",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.25160",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T05:00:00Z",
+          "title": "Calibrating Agentic LLMs for Clinical Prediction",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data."
+        },
+        {
+          "evidence_id": "ev_5c9519655ff7f4898e70",
+          "article_id": "art_31f5ad18d5b53c1bef4d6581",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.25160",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T05:00:00Z",
+          "title": "Calibrating Agentic LLMs for Clinical Prediction",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Extensive experiments, supported by theoretical motivation under assumptions, demonstrate that $C^2$Align improves calibration while maintaining or enhancing discrimination."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_72b2e0fbc9968be26da1",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T04:53:24Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T04:53:35Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7133aecbbe2c59d6df02",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_938ebff4f080b6172094"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_938ebff4f080b6172094",
+          "article_id": "art_c15a5e33bf07a7d9bd87fc4d",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "fetched_at": "2026-12-17T05:45:01.463049Z",
+          "published_at": "2026-12-17T04:53:24Z",
+          "title": "How Higgsfield built a fast-growing business around AI video",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Higgsfield, which makes AI tools that let creators and businesses produce professional-looking video, is one of the fastest-growing companies in the competitive AI startup sector."
+        }
+      ]
+    },
     {
       "event_id": "evt_7cec070dcd54c169ad7d",
       "title": "GitHub Copilot is now generally available in Xcode",
@@ -15536,71 +15836,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -15608,23 +15908,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -15632,23 +15932,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -15656,159 +15956,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -15816,7 +16116,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -15824,7 +16124,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -15832,27 +16132,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-17T03:29:24.060467Z",
+      "checked_at": "2026-12-17T05:45:01.463049Z",
       "status": "ok",
       "detail": "",
-      "collected": 13,
-      "last_success_at": "2026-12-17T03:29:24.060467Z"
+      "collected": 14,
+      "last_success_at": "2026-12-17T05:45:01.463049Z"
     }
   ],
   "usage": {
@@ -15953,6 +16253,13 @@
       "prompt_tokens": 7268,
       "completion_tokens": 6279,
       "total_tokens": 13547
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "requests": 1,
+      "prompt_tokens": 3817,
+      "completion_tokens": 3247,
+      "total_tokens": 7064
     }
   },
   "analysis_cache": {
@@ -17551,6 +17858,179 @@
       "category": "industry",
       "evidence_ids": [
         "ev_1200174b230e8bd6a65c"
+      ]
+    },
+    "91d4f8ec54736669cdde17145caef6029826f0a940a3fa0e372ce765d47f46c9": {
+      "event_id": "evt_0ca69589f899d2b2cda9",
+      "title": "谷歌推出首个专用前沿网络安全模型 Titanium",
+      "summary": "据 TechCrunch 报道，谷歌宣布向一小批合作机构推出其首个专用网络安全前沿模型 Titanium。",
+      "background": "前沿模型通常指能力处于当前技术前沿的模型；报道称 Titanium 是谷歌首个专门面向网络安全的此类模型。",
+      "importance": "若报道属实，表明前沿模型正被专门用于网络安全场景，但报道仅提及小范围合作机构，实际影响范围有限。",
+      "score": 6,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_5677fad29ed4303d132e"
+      ]
+    },
+    "9a27df79a90ecb0eb32227521090feedc15fd4054b800c01922f5f984189dba5": {
+      "event_id": "evt_20900578d1341d7daec0",
+      "title": "Gemini Live 1 与 Gemini Live Duplex 1 推进自然对话",
+      "summary": "DeepMind 宣布推出 Gemini Live 1 和 Gemini Live Duplex 1，称其推进自然、实时的音频与视频对话。DeepMind 还报告称，Gemini Live Duplex 1 在对话质量与任务完成的帕累托前沿上设定了新标准，兼具较高的人类偏好与任务准确率。",
+      "background": "实时音视频对话模型需要同时处理语音、视觉输入并维持低延迟交互；帕累托前沿用于描述质量与任务完成度之间的权衡。",
+      "importance": "实时多模态对话是智能助手的重要方向，但相关性能表述来自发布方报告，尚需独立验证。",
+      "score": 7,
+      "category": "models",
+      "evidence_ids": [
+        "ev_94e6dd2f786b2d02c62c",
+        "ev_eb786e3b7e79f22db491"
+      ]
+    },
+    "feb36c391372552dc8709d7959dc6be95825e2b735e7a8971799f3fbbf712586": {
+      "event_id": "evt_2775fd85b7c42d1d774b",
+      "title": "Sevii 如何用 Amazon Bedrock 构建自主网络防御智能体",
+      "summary": "AWS 介绍 Sevii 使用 Amazon Bedrock 执行名为 Cyber Warriors 的自主智能体，用于网络防御。",
+      "background": "Amazon Bedrock 是 AWS 的模型服务；自主智能体指可在较少人工干预下执行任务的系统。",
+      "importance": "展示了云平台上的自主网络防御实践，但现有证据仅为方案介绍，未提供效果数据。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_3120dbfcb4ead4240eed"
+      ]
+    },
+    "6971a265b00e78d51ed61c02710a5c21ca8a539cc28e366f17c196f6a5923b66": {
+      "event_id": "evt_32a4f19fa3ab862b7c16",
+      "title": "Trust in Depth：让智能体在可控条件下承担更多工作",
+      "summary": "AWS 介绍 Trust in Depth 方法，旨在让智能体获得更多自主权的同时保持控制。",
+      "background": "智能体自主权与控制之间的平衡是部署中的常见问题；Trust in Depth 被描述为一种建立信任以授予更多自主权的方式。",
+      "importance": "对智能体治理与部署有参考价值，但证据仅为概念介绍，缺少具体机制和结果。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_36d2dccad09216adbc8a"
+      ]
+    },
+    "a0b016864cfe8e7458019b245d0086e8f91041001a5958845ba3031ce7925bf2": {
+      "event_id": "evt_bdfe042c2c67f88063d6",
+      "title": "Gemini Titanium 推进前沿网络防御",
+      "summary": "DeepMind 宣布 Gemini Titanium 是其面向网络防御的前沿网络安全模型。DeepMind 报告称，Titanium 在真实客户告警基准上达到 85.2% 的准确率，在模拟根因分析上达到 79.9%，运行速度超过此前最高分模型的 2.3x。",
+      "background": "网络防御模型通常用于分析安全告警和定位故障根因；上述数字为发布方报告的结果。",
+      "importance": "若发布方报告成立，专用网络安全模型可能提升告警分析与根因定位效率，但性能仍需独立验证。",
+      "score": 7,
+      "category": "models",
+      "evidence_ids": [
+        "ev_9d577aafe754f50b3e64",
+        "ev_4e206e5a237da1ad1788"
+      ]
+    },
+    "68f92f52aa923b042927bd23ba50aa3a7997151ac6f632fda8ddd6e6140f1ac8": {
+      "event_id": "evt_471341a8e41b563e3f43",
+      "title": "让求解器推理、让模型理解：证明义务引导的桥接方法",
+      "summary": "一篇预印本提出神经符号方法 POGB，旨在结合神经模型的语言理解与符号求解器的严谨推理。作者报告称，理论分析证明 POGB 的可靠性，并在多种逻辑推理基准上显示更优表现。",
+      "background": "神经符号方法将神经网络与符号求解器结合；证明义务是形式化推理中需要被证明的条件。",
+      "importance": "为逻辑推理提供结合神经与符号方法的思路，但属于预印本，结论需进一步验证。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_bd8adca20b9f7f036134",
+        "ev_f897a0c9acad121554d2"
+      ]
+    },
+    "d793595d0559746d1c488dff82dd7d409d8bcee58bfde1af8f0332b29cb174a1": {
+      "event_id": "evt_4fc6ba70f99189ffaf57",
+      "title": "可契约化的工业 AI：证据与条件性采用",
+      "summary": "一篇预印本讨论工业 AI 采用中的契约问题，指出买卖双方需就哪些事件算数、需要何种证明、结果何时最终确定以及核验成本达成一致。",
+      "background": "工业 AI 的结果验证涉及事件认定、证明和核验成本等契约要素。",
+      "importance": "触及工业 AI 落地中的验证与责任划分问题，但现有证据仅描述问题，未给出完整方案或结果。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_05305ded6bd014613ce3"
+      ]
+    },
+    "7d96e70b373e0bab558d8b28cad41e236c8650e45c1ede763cc2fad7648cf0c5": {
+      "event_id": "evt_522ac6ea0946f37ab268",
+      "title": "SkillRefiner：从历史智能体轨迹离线精炼技能",
+      "summary": "一篇预印本提出 SkillRefiner，从历史智能体轨迹中离线精炼技能。文中指出，技能捕捉有助于智能体解决复杂任务的过程性知识。",
+      "background": "过程性知识指完成任务所需的步骤性知识；离线精炼意味着利用已有轨迹改进技能，而非在线交互。",
+      "importance": "对智能体技能复用有潜在价值，但证据仅为摘要级描述，缺少效果数据。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_639371841e91eea87819"
+      ]
+    },
+    "0c10159818d7785f178e880aca108ec81f245454db88740ee6b380d62aacdc5c": {
+      "event_id": "evt_7e5e9edb55a0fb82cc03",
+      "title": "超越“完成任务”：解耦智能体达成目标与感知行动方式",
+      "summary": "一篇预印本指出，任务完成与基于视觉的界面控制是相关但不同的目标。作者介绍 ScreenPlay 基准，包含来自六个原生开源游戏项目的 90 个任务，提供截图观察、键盘鼠标控制和原生结果验证。",
+      "background": "计算机使用智能体需要理解屏幕并操作界面；该工作将任务完成与视觉界面控制分开评估。",
+      "importance": "为计算机使用智能体提供更细粒度的评估视角，但属于预印本，基准的广泛适用性尚待检验。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_d3155c1934079a5da4d0",
+        "ev_87d911f57e56e7747417"
+      ]
+    },
+    "112700ce1a810c5b1a0cce8bcff5ac93c486d3db1e92c53a8f36bbce3f9aba72": {
+      "event_id": "evt_98c7688e5b9cd07d56c1",
+      "title": "证据约束的多智能体框架：面向可审计机械设计与闭环设计分析验证",
+      "summary": "一篇预印本提出由 LLM 驱动的证据约束多智能体框架，用于可审计机械设计，并针对检索增强生成知识未被作为计算前提、对话中工程状态表示不可靠等问题。作者报告称，该方法通过四个机构实验和两个工程案例研究得到验证。",
+      "background": "检索增强生成（RAG）用于为模型提供外部知识；闭环设计分析验证指设计结果需经分析检验。",
+      "importance": "探索 LLM 智能体在长周期机械设计中的可审计应用，但属于预印本，验证范围有限。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_e8c16eb8c3b475e3fd32",
+        "ev_bc944f6b76b8f6923761"
+      ]
+    },
+    "ad2ceee0260f5a989624d2b2fa5154709af15498302d83501063a4d810b20fe5": {
+      "event_id": "evt_7613d8d71184196b0c96",
+      "title": "黄仁勋争议事件时间线",
+      "summary": "据 TechCrunch 报道，英伟达联合创始人兼 CEO 黄仁勋此前不像 OpenAI 的 Sam Altman 或 SpaceXAI 的 Elon Musk 等 AI 领导者那样容易引发争议，但近期情况有所变化。",
+      "background": "该报道以时间线形式梳理相关争议；现有证据仅提供背景性描述。",
+      "importance": "涉及重要 AI 企业领导人的舆论动态，但现有证据不足以判断具体影响。",
+      "score": 4,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_142c521ffff138bc52c6"
+      ]
+    },
+    "db45ffb3288e441ee562f9b291080f79fad7f0c68c58bfb8ac661bf10264a520": {
+      "event_id": "evt_db0dc98cd157f8a0306c",
+      "title": "Muse 登陆美国 Meta AI 眼镜",
+      "summary": "据 TechCrunch 报道，Meta 的 AI 智能体 Muse 正按此前承诺向 Meta 眼镜推出。",
+      "background": "Muse 是 Meta 的 AI 智能体；报道称其此前已承诺在秋季推出。",
+      "importance": "显示 AI 智能体向可穿戴设备扩展，但报道未提供功能细节或用户规模。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_437e433bcdb61d32cc01"
+      ]
+    },
+    "bf2567c072ec4ec5705badb301aa25285b76981cbef6c1d0b1951efb1cd255de": {
+      "event_id": "evt_c8c5f58858b13ae68f57",
+      "title": "Muse 在印度上线：面向所有人的个人 AI 智能体",
+      "summary": "Meta 新闻室宣布，其个人 AI 智能体 Muse 现已在印度上线。",
+      "background": "Muse 是 Meta 的个人 AI 智能体；该公告仅说明在印度可用。",
+      "importance": "扩大了 Muse 的可用地区，但现有证据未提供功能、价格或用户限制。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_e51fd6727078febbf718"
+      ]
+    },
+    "49f180a6ad49e7481e8765ae3746faee12a115852e4a1b0284dd1523f08e6842": {
+      "event_id": "evt_8d33d7577dde959a487f",
+      "title": "用 AWS Quick 和 Listen Labs 构建智能体客户研究工作流",
+      "summary": "AWS 介绍如何用 AWS Quick 和 Listen Labs 的 MCP 服务器构建客户研究工作区。",
+      "background": "MCP 服务器用于向智能体提供外部工具或数据接口；该文展示如何将其用于客户研究工作流。",
+      "importance": "为开发者提供智能体工作流的构建示例，但证据仅为介绍性描述，未给出效果数据。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_8e7b0f6849b86420d779"
       ]
     }
   }

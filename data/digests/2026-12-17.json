@@ -1,0 +1,717 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T05:46:13.438334+00:00",
+  "window_start": "2026-12-16T00:17:00+00:00",
+  "window_end": "2026-12-17T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "68d379d0dd063a676016a94f41ab5e00efe2410f8d1952d1c1a2f1d3e4888a51",
+  "overview": [
+    "evt_20900578d1341d7daec0",
+    "evt_bdfe042c2c67f88063d6",
+    "evt_0ca69589f899d2b2cda9",
+    "evt_c8c5f58858b13ae68f57"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_20900578d1341d7daec0",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T20:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T20:00:39.525673Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f40a1d1eafb300139448",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_94e6dd2f786b2d02c62c"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_24962f1857ab181a8d3a",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_eb786e3b7e79f22db491"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_94e6dd2f786b2d02c62c",
+          "article_id": "art_82c960500bae17b2a702daf8",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:00:00Z",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1 , pushing the frontier of natural, real-time audio and video conversation."
+        },
+        {
+          "evidence_id": "ev_eb786e3b7e79f22db491",
+          "article_id": "art_82c960500bae17b2a702daf8",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:00:00Z",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_20900578d1341d7daec0",
+        "title": "Gemini Live 1 与 Gemini Live Duplex 1 推进自然对话",
+        "summary": "DeepMind 宣布推出 Gemini Live 1 和 Gemini Live Duplex 1，称其推进自然、实时的音频与视频对话。DeepMind 还报告称，Gemini Live Duplex 1 在对话质量与任务完成的帕累托前沿上设定了新标准，兼具较高的人类偏好与任务准确率。",
+        "background": "实时音视频对话模型需要同时处理语音、视觉输入并维持低延迟交互；帕累托前沿用于描述质量与任务完成度之间的权衡。",
+        "importance": "实时多模态对话是智能助手的重要方向，但相关性能表述来自发布方报告，尚需独立验证。",
+        "score": 7,
+        "category": "models",
+        "evidence_ids": [
+          "ev_94e6dd2f786b2d02c62c",
+          "ev_eb786e3b7e79f22db491"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_bdfe042c2c67f88063d6",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T16:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T16:09:36.892899Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d391ac4b94597b1b3564",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_9d577aafe754f50b3e64"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_d5781c4e1988afcbcb43",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4e206e5a237da1ad1788"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9d577aafe754f50b3e64",
+          "article_id": "art_ebba7d7b1d91adf38a1cb81d",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T16:00:00Z",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense."
+        },
+        {
+          "evidence_id": "ev_4e206e5a237da1ad1788",
+          "article_id": "art_ebba7d7b1d91adf38a1cb81d",
+          "source_id": "deepmind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T16:00:00Z",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Titanium achieved state-of-the-art accuracy on real customer alert benchmarks (85.2%) and simulated root-cause analysis (79.9%), running more than 2.3x faster than the prior top-scoring model."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_bdfe042c2c67f88063d6",
+        "title": "Gemini Titanium 推进前沿网络防御",
+        "summary": "DeepMind 宣布 Gemini Titanium 是其面向网络防御的前沿网络安全模型。DeepMind 报告称，Titanium 在真实客户告警基准上达到 85.2% 的准确率，在模拟根因分析上达到 79.9%，运行速度超过此前最高分模型的 2.3x。",
+        "background": "网络防御模型通常用于分析安全告警和定位故障根因；上述数字为发布方报告的结果。",
+        "importance": "若发布方报告成立，专用网络安全模型可能提升告警分析与根因定位效率，但性能仍需独立验证。",
+        "score": 7,
+        "category": "models",
+        "evidence_ids": [
+          "ev_9d577aafe754f50b3e64",
+          "ev_4e206e5a237da1ad1788"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_0ca69589f899d2b2cda9",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T22:01:11Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T02:23:24Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dff1957f3b8ee48d2745",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5677fad29ed4303d132e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5677fad29ed4303d132e",
+          "article_id": "art_3c21eefd68205009f49cf14d",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T22:01:11Z",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Google has launched Titanium, its first dedicated cybersecurity frontier model, to a small coterie of partner organizations, the company announced Wednesday."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_0ca69589f899d2b2cda9",
+        "title": "谷歌推出首个专用前沿网络安全模型 Titanium",
+        "summary": "据 TechCrunch 报道，谷歌宣布向一小批合作机构推出其首个专用网络安全前沿模型 Titanium。",
+        "background": "前沿模型通常指能力处于当前技术前沿的模型；报道称 Titanium 是谷歌首个专门面向网络安全的此类模型。",
+        "importance": "若报道属实，表明前沿模型正被专门用于网络安全场景，但报道仅提及小范围合作机构，实际影响范围有限。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_5677fad29ed4303d132e"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_db0dc98cd157f8a0306c",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-16T20:38:07Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T22:48:06Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_26f59438e92629aaca77",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_437e433bcdb61d32cc01"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_437e433bcdb61d32cc01",
+          "article_id": "art_0ad3c50397eced3159720662",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:38:07Z",
+          "title": "Muse arrives on Meta AI glasses in the US",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "As promised earlier this fall , Meta’s AI agent Muse is now rolling out to Meta glasses."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_db0dc98cd157f8a0306c",
+        "title": "Muse 登陆美国 Meta AI 眼镜",
+        "summary": "据 TechCrunch 报道，Meta 的 AI 智能体 Muse 正按此前承诺向 Meta 眼镜推出。",
+        "background": "Muse 是 Meta 的 AI 智能体；报道称其此前已承诺在秋季推出。",
+        "importance": "显示 AI 智能体向可穿戴设备扩展，但报道未提供功能细节或用户规模。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_437e433bcdb61d32cc01"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_8d33d7577dde959a487f",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T20:36:31Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_863e65a86fe63d61751a",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_8e7b0f6849b86420d779"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_8e7b0f6849b86420d779",
+          "article_id": "art_336b588f0243d1b8f0b8a868",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T20:36:31Z",
+          "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This post shows how to build that workspace with AWS Quick and the Listen Labs MCP server ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_8d33d7577dde959a487f",
+        "title": "用 AWS Quick 和 Listen Labs 构建智能体客户研究工作流",
+        "summary": "AWS 介绍如何用 AWS Quick 和 Listen Labs 的 MCP 服务器构建客户研究工作区。",
+        "background": "MCP 服务器用于向智能体提供外部工具或数据接口；该文展示如何将其用于客户研究工作流。",
+        "importance": "为开发者提供智能体工作流的构建示例，但证据仅为介绍性描述，未给出效果数据。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_8e7b0f6849b86420d779"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_2775fd85b7c42d1d774b",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T19:53:32Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_93d5ab823d8957b24e69",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_3120dbfcb4ead4240eed"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3120dbfcb4ead4240eed",
+          "article_id": "art_c6c0d459a275516c7806689a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+          "fetched_at": "2026-12-16T23:32:31.225507Z",
+          "published_at": "2026-12-16T19:53:32Z",
+          "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "ADR uses Amazon Bedrock to execute autonomous agents known as Cyber Warriors."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_2775fd85b7c42d1d774b",
+        "title": "Sevii 如何用 Amazon Bedrock 构建自主网络防御智能体",
+        "summary": "AWS 介绍 Sevii 使用 Amazon Bedrock 执行名为 Cyber Warriors 的自主智能体，用于网络防御。",
+        "background": "Amazon Bedrock 是 AWS 的模型服务；自主智能体指可在较少人工干预下执行任务的系统。",
+        "importance": "展示了云平台上的自主网络防御实践，但现有证据仅为方案介绍，未提供效果数据。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_3120dbfcb4ead4240eed"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_32a4f19fa3ab862b7c16",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T16:43:51Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_08199f776e081ed72400",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_36d2dccad09216adbc8a"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_36d2dccad09216adbc8a",
+          "article_id": "art_11fa08c9b1c6bbe028cf8b83",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+          "fetched_at": "2026-12-16T17:31:44.674744Z",
+          "published_at": "2026-12-16T16:43:51Z",
+          "title": "Trust in Depth at work: Let agents do more, on your terms",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In my first post , I introduced Trust in Depth, a way to earn the confidence to give agents more autonomy without losing control."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_32a4f19fa3ab862b7c16",
+        "title": "Trust in Depth：让智能体在可控条件下承担更多工作",
+        "summary": "AWS 介绍 Trust in Depth 方法，旨在让智能体获得更多自主权的同时保持控制。",
+        "background": "智能体自主权与控制之间的平衡是部署中的常见问题；Trust in Depth 被描述为一种建立信任以授予更多自主权的方式。",
+        "importance": "对智能体治理与部署有参考价值，但证据仅为概念介绍，缺少具体机制和结果。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_36d2dccad09216adbc8a"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_c8c5f58858b13ae68f57",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "category": "industry",
+      "status": "verified_primary",
+      "published_at": "2026-12-16T05:16:27Z",
+      "event_at": null,
+      "updated_at": "2026-12-16T08:22:51Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c7cbf89ca6880b4dd027",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e51fd6727078febbf718"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_f6293f2d0b792423ac99",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e51fd6727078febbf718"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e51fd6727078febbf718",
+          "article_id": "art_83a9bdcfc8db6c465a136195",
+          "source_id": "meta-newsroom",
+          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:16:27Z",
+          "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+          "source_name": "Meta Newsroom",
+          "tier": "S",
+          "publisher": "meta",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Muse, Meta’s personal AI agent is now available in India."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c8c5f58858b13ae68f57",
+        "title": "Muse 在印度上线：面向所有人的个人 AI 智能体",
+        "summary": "Meta 新闻室宣布，其个人 AI 智能体 Muse 现已在印度上线。",
+        "background": "Muse 是 Meta 的个人 AI 智能体；该公告仅说明在印度可用。",
+        "importance": "扩大了 Muse 的可用地区，但现有证据未提供功能、价格或用户限制。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_e51fd6727078febbf718"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_98c7688e5b9cd07d56c1",
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-16T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d8638c4be2c966a7921b",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_e8c16eb8c3b475e3fd32"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_e050dc0994ecacead29a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_bc944f6b76b8f6923761"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e8c16eb8c3b475e3fd32",
+          "article_id": "art_433c98ec3607eab3d4b31dd3",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22966",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialog…"
+        },
+        {
+          "evidence_id": "ev_bc944f6b76b8f6923761",
+          "article_id": "art_433c98ec3607eab3d4b31dd3",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22966",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "The effectiveness of this approach is validated through four institutional experiments and two engineering case studies."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_98c7688e5b9cd07d56c1",
+        "title": "证据约束的多智能体框架：面向可审计机械设计与闭环设计分析验证",
+        "summary": "一篇预印本提出由 LLM 驱动的证据约束多智能体框架，用于可审计机械设计，并针对检索增强生成知识未被作为计算前提、对话中工程状态表示不可靠等问题。作者报告称，该方法通过四个机构实验和两个工程案例研究得到验证。",
+        "background": "检索增强生成（RAG）用于为模型提供外部知识；闭环设计分析验证指设计结果需经分析检验。",
+        "importance": "探索 LLM 智能体在长周期机械设计中的可审计应用，但属于预印本，验证范围有限。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_e8c16eb8c3b475e3fd32",
+          "ev_bc944f6b76b8f6923761"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_471341a8e41b563e3f43",
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-16T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f87b8f36a78c768fae05",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_bd8adca20b9f7f036134"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_04aeb3110349c53d74c1",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_f897a0c9acad121554d2"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bd8adca20b9f7f036134",
+          "article_id": "art_600b5819d24a0a44a9dc154c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22994",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers."
+        },
+        {
+          "evidence_id": "ev_f897a0c9acad121554d2",
+          "article_id": "art_600b5819d24a0a44a9dc154c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22994",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Theoretical analysis proves the soundness of POGB, and extensive experiments on diverse logical reasoning benchmarks demonstrate its superior performance."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_471341a8e41b563e3f43",
+        "title": "让求解器推理、让模型理解：证明义务引导的桥接方法",
+        "summary": "一篇预印本提出神经符号方法 POGB，旨在结合神经模型的语言理解与符号求解器的严谨推理。作者报告称，理论分析证明 POGB 的可靠性，并在多种逻辑推理基准上显示更优表现。",
+        "background": "神经符号方法将神经网络与符号求解器结合；证明义务是形式化推理中需要被证明的条件。",
+        "importance": "为逻辑推理提供结合神经与符号方法的思路，但属于预印本，结论需进一步验证。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_bd8adca20b9f7f036134",
+          "ev_f897a0c9acad121554d2"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_7e5e9edb55a0fb82cc03",
+      "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-16T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d2e39760e0d31b4f02e9",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_d3155c1934079a5da4d0"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_2f0e1187287a0a652d68",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_87d911f57e56e7747417"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d3155c1934079a5da4d0",
+          "article_id": "art_b1f3190a9b1addb084ff287d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22981",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Task completion and visually grounded interface control are related but distinct objectives for computer-use agents."
+        },
+        {
+          "evidence_id": "ev_87d911f57e56e7747417",
+          "article_id": "art_b1f3190a9b1addb084ff287d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.22981",
+          "fetched_at": "2026-12-16T06:28:30.768020Z",
+          "published_at": "2026-12-16T05:00:00Z",
+          "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_7e5e9edb55a0fb82cc03",
+        "title": "超越“完成任务”：解耦智能体达成目标与感知行动方式",
+        "summary": "一篇预印本指出，任务完成与基于视觉的界面控制是相关但不同的目标。作者介绍 ScreenPlay 基准，包含来自六个原生开源游戏项目的 90 个任务，提供截图观察、键盘鼠标控制和原生结果验证。",
+        "background": "计算机使用智能体需要理解屏幕并操作界面；该工作将任务完成与视觉界面控制分开评估。",
+        "importance": "为计算机使用智能体提供更细粒度的评估视角，但属于预印本，基准的广泛适用性尚待检验。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_d3155c1934079a5da4d0",
+          "ev_87d911f57e56e7747417"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "Gemini Titanium 的发布方公告与媒体报道相互呼应，但性能数字和合作范围分别来自发布方报告与媒体转述，仍需独立验证。",
+      "event_ids": [
+        "evt_bdfe042c2c67f88063d6",
+        "evt_0ca69589f899d2b2cda9"
+      ]
+    },
+    {
+      "text": "Muse 在印度上线与登陆美国 Meta 眼镜是不同地区的可用性信息，现有证据不足以判断其整体推广范围。",
+      "event_ids": [
+        "evt_c8c5f58858b13ae68f57",
+        "evt_db0dc98cd157f8a0306c"
+      ]
+    }
+  ],
+  "version": "134613-68d379d0dd06"
+}
