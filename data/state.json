@@ -1,7 +1,383 @@
 {
-  "updated_at": "2026-12-17T10:28:08.408242Z",
-  "collected_at": "2026-12-17T10:28:08.408242Z",
+  "updated_at": "2026-12-17T16:53:23.717167Z",
+  "collected_at": "2026-12-17T16:53:23.717167Z",
   "articles": [
+    {
+      "event_id": "evt_638fe4a1cf906f0ccb7a",
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T16:07:20Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_33ff4ed8b787b2e61ea3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_34f5fc5364601be364a9"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_f5fc7f8a421837a58ac0",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0b1b7d04dbc53feac9be"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_34f5fc5364601be364a9",
+          "article_id": "art_ac09c0cdcee745b296303835",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T16:07:20Z",
+          "title": "Where to split large models across GPU nodes, Part 1: Training",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "When a training job spans more than one GPU node, part of every step waits on the network, and every GPU waits with it."
+        },
+        {
+          "evidence_id": "ev_0b1b7d04dbc53feac9be",
+          "article_id": "art_ac09c0cdcee745b296303835",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T16:07:20Z",
+          "title": "Where to split large models across GPU nodes, Part 1: Training",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In our internal tests on two p5en.48xlarge nodes, one choice of layout cost the same model 47 percent of its throughput, and a silent fallback from Elastic Fabric Adapter (EFA) to TCP sockets cost 64 percent."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_83dfa2a06f04272ba3dd",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T16:07:06Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5aa0528740152255fd86",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_15b740550674858e4224"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_6205939d24e26bc1acb1",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_bf1df6badc801d26c6e3"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_15b740550674858e4224",
+          "article_id": "art_41b3cfc5604a7ac8223fefee",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T16:07:06Z",
+          "title": "Where to split large models across GPU nodes, Part 2: Inference",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "When you serve large language models (LLMs) across GPU nodes, the microseconds the network adds reach your users, because generating each token waits on a chain of small messages."
+        },
+        {
+          "evidence_id": "ev_bf1df6badc801d26c6e3",
+          "article_id": "art_41b3cfc5604a7ac8223fefee",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T16:07:06Z",
+          "title": "Where to split large models across GPU nodes, Part 2: Inference",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Time per output token (TPOT) exposes this, so the results report it with output throughput and time to first token (TTFT), from vllm bench serve ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_218ecc5225c91de7c1a1",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T16:02:12Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_762a4768c92f6a3be758",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_852a4475ab2dda86b520"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_6cde059ad7436a17792d",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_cef022a3a92677f9589c"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_852a4475ab2dda86b520",
+          "article_id": "art_77bfa96f58260a9b65a2e42a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T16:02:12Z",
+          "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we walk through the fine-tuning, leaderboard, and model hosting features of SageMaker AI optimizer."
+        },
+        {
+          "evidence_id": "ev_cef022a3a92677f9589c",
+          "article_id": "art_77bfa96f58260a9b65a2e42a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T16:02:12Z",
+          "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "You describe your task and your quality bar, and an AI agent proposes a plan, tests off-the-shelf models from Amazon Bedrock and Amazon SageMaker JumpStart , and tries experiments from prompt optimization to fine-tuning."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_00851e93752a19796c84",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T15:21:16Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T15:21:21Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_fbb424d3ab701d8fd469",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_aca77648787d3cbbe573"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_aca77648787d3cbbe573",
+          "article_id": "art_a12bc9dd0fdde736c93cae2f",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T15:21:16Z",
+          "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Evaluators trying to test AI chatbots for mental health impacts aren’t getting the access they need."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d56c9346c64d90492622",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T14:30:22Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T16:30:19Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0c99114739153213c23b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_cd54be7a75fa867d74be"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cd54be7a75fa867d74be",
+          "article_id": "art_e8802cddc07290ff57f8c889",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T14:30:22Z",
+          "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“Based on what I know, I expect Alice Huang and her associate Kang Wei to be eventually, and I think very soon, indicted,” Lutnick said."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_60bb76be7e3c9a5ae5c0",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d48005981e98c9fb30d3",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_bd2687e28a2b4d753fea"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bd2687e28a2b4d753fea",
+          "article_id": "art_9bbad7c0f8840e97f0975263",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T13:10:00Z",
+          "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Here are 10 charts capturing AI developments in 2026, from Nvidia’s rollercoaster valuation to growing fears about AI ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e8c23bb43dc25a739251",
+      "title": "Open models had a moment this year: Here’s what you need to know about them.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T12:00:05Z",
+      "event_at": null,
+      "updated_at": "2026-12-17T13:38:13Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8bf54f9a035e3c3e6811",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_8b741d3a9cd038a7a38e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_8b741d3a9cd038a7a38e",
+          "article_id": "art_cdd6332d9fef4dced80f572a",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T12:00:05Z",
+          "title": "Open models had a moment this year: Here’s what you need to know about them.",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We’ll explore what people who are already familiar with open source software need to know about how open models are similar to, or meaningfully different from, traditional open source projects and what advantages they offer the companies and developers that use them."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_48732fac6e9d5c969b70",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-17T11:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bdfbb74dba0a240f119a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_2820d3d9b9f2600cb8f9"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2820d3d9b9f2600cb8f9",
+          "article_id": "art_32534dffa407f99434889662",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T11:00:00Z",
+          "title": "Why is the world so worried about China’s control of rare earths?",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "And now, the country has slowed exports of rare earths, new restrictions are set to kick in come January, and global leaders are scrambling."
+        }
+      ]
+    },
     {
       "event_id": "evt_9489146960300e22f169",
       "title": "These 10 charts show what changed in AI in 2026",
@@ -9,7 +385,7 @@
       "status": "reported",
       "published_at": "2026-12-17T09:40:09Z",
       "event_at": null,
-      "updated_at": "2026-12-17T09:43:52Z",
+      "updated_at": "2026-12-17T11:47:06Z",
       "material_update_at": null,
       "facts": [
         {
@@ -451,6 +827,82 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "These allegations, detailed in newly public sworn statements from former Anthropic and OpenAI researchers, provide a rare look at how the companies building the world’s most powerful AI systems make safety decisions behind closed doors."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_20cec63726372bcaea24",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_16656dd8ba6485123efe",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_eb466932aee80a6cdc1b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_eb466932aee80a6cdc1b",
+          "article_id": "art_995fb32450b59999efcb1b63",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T00:00:00Z",
+          "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We introduce the Third-Party AI Evaluator Rolodex, an interactive directory of 72 organizations involved in AI evaluation, alongside guidance on openness and disclosure to support a stronger evaluation ecosystem."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e8a4beee1b604d6ab221",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-17T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dce2b85fc6c8bfbeb822",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_df15262942999834354d"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_df15262942999834354d",
+          "article_id": "art_41ca1e71c1d1023b9e2cd0d5",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "fetched_at": "2026-12-17T16:53:23.717167Z",
+          "published_at": "2026-12-17T00:00:00Z",
+          "title": "SmolSwarm: learning to collaborate through self-distillation",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Text Generation • 9B • Updated about 1 hour ago • 5 • 8"
         }
       ]
     },
@@ -15874,71 +16326,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "collected": 0,
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "collected": 1,
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -15946,47 +16398,47 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "degraded",
       "detail": "article redirected outside the configured path ×1",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "collected": 2,
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -15994,159 +16446,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "collected": 5,
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
-      "status": "ok",
-      "detail": "",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "status": "degraded",
+      "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -16154,7 +16606,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -16162,7 +16614,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -16170,27 +16622,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
-    },
-    {
-      "source_id": "ars-technica",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
+    },
+    {
+      "source_id": "ars-technica",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 3,
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-17T10:28:08.408242Z",
+      "checked_at": "2026-12-17T16:53:23.717167Z",
       "status": "ok",
       "detail": "",
-      "collected": 13,
-      "last_success_at": "2026-12-17T10:28:08.408242Z"
+      "collected": 12,
+      "last_success_at": "2026-12-17T16:53:23.717167Z"
     }
   ],
   "usage": {
