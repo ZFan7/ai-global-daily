@@ -1,7 +1,245 @@
 {
-  "updated_at": "2026-12-18T05:13:29.003372Z",
-  "collected_at": "2026-12-18T05:13:29.003372Z",
+  "updated_at": "2026-12-18T06:28:16.323323Z",
+  "collected_at": "2026-12-18T06:28:16.323323Z",
   "articles": [
+    {
+      "event_id": "evt_0f90140a884e42db0a8a",
+      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-18T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_160cb155138e6f581f53",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_642942af68392d7129f6"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_642942af68392d7129f6",
+          "article_id": "art_0821b05e47a56ed761dcfb35",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.27260",
+          "fetched_at": "2026-12-18T06:28:16.323323Z",
+          "published_at": "2026-12-18T05:00:00Z",
+          "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_44a396dd97dd6a4284f2",
+      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-18T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e5e5038d1c9d7cb4e078",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_285737a5f6b13c306cd9"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_5be416e71c53a106cae3",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_d8c8b043802791bb374d"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_285737a5f6b13c306cd9",
+          "article_id": "art_b3b62f9c9cadfd4341cd7f6c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.27320",
+          "fetched_at": "2026-12-18T06:28:16.323323Z",
+          "published_at": "2026-12-18T05:00:00Z",
+          "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "AI agents now read company records, use production tools, and sometimes act without case-by-case approval."
+        },
+        {
+          "evidence_id": "ev_d8c8b043802791bb374d",
+          "article_id": "art_b3b62f9c9cadfd4341cd7f6c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.27320",
+          "fetched_at": "2026-12-18T06:28:16.323323Z",
+          "published_at": "2026-12-18T05:00:00Z",
+          "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Moreover, benchmark results do not show how an agent performs when work is delegated to it over time."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_53814257b7ae40e15e6e",
+      "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-18T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a4da4a9dc9e511bd3743",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_b1c561e6cbf1dd1279d3"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b1c561e6cbf1dd1279d3",
+          "article_id": "art_f6de8ed04cee1a3953d6b652",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.27239",
+          "fetched_at": "2026-12-18T06:28:16.323323Z",
+          "published_at": "2026-12-18T05:00:00Z",
+          "title": "Offline Abstract World Model for Autonomous Racing from LiDAR",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Autonomous racing remains challenging due to the difficulty of generalizing learned driving policies to unseen tracks."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5a14902574a6cbcac325",
+      "title": "AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-18T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_767cc70978d377182fdc",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_6773bf6ea99e2d6a1809"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6773bf6ea99e2d6a1809",
+          "article_id": "art_ace827b25b2c0a5317463b78",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.27251",
+          "fetched_at": "2026-12-18T06:28:16.323323Z",
+          "published_at": "2026-12-18T05:00:00Z",
+          "title": "AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Recent advances in multimodal agents have steadily improved autonomous game-playing, yet reliable long-range navigation in photorealistic 3D games remains challenging due to open terrain, extended horizons, and the absence of privileged localization."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ada1d709936855325f1b",
+      "title": "Online Predictive Coding for Adaptive Shape Control of Soft Robots",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-18T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6e2d87d0d823b9a15602",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_ee12b109805498caa94e"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_1ae9b221faac8104876a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_20154715b9d4f6ec2724"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ee12b109805498caa94e",
+          "article_id": "art_a27c5008288ef38bbeb2c94c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.27250",
+          "fetched_at": "2026-12-18T06:28:16.323323Z",
+          "published_at": "2026-12-18T05:00:00Z",
+          "title": "Online Predictive Coding for Adaptive Shape Control of Soft Robots",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Soft robots are well suited to tasks requiring adaptability and safe interaction, but their compliance introduces nonlinear effects that make modeling difficult."
+        },
+        {
+          "evidence_id": "ev_20154715b9d4f6ec2724",
+          "article_id": "art_a27c5008288ef38bbeb2c94c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.27250",
+          "fetched_at": "2026-12-18T06:28:16.323323Z",
+          "published_at": "2026-12-18T05:00:00Z",
+          "title": "Online Predictive Coding for Adaptive Shape Control of Soft Robots",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Furthermore, we benchmark recurrent and non-parametric online learners as adaptive forward models in open-and closed-loop tasks, including temporary faults."
+        }
+      ]
+    },
     {
       "event_id": "evt_17564482e0a18c9f25f1",
       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
@@ -17358,71 +17596,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -17430,23 +17668,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -17454,23 +17692,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "collected": 5,
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -17478,159 +17716,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "collected": 3,
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 6,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -17638,7 +17876,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -17646,7 +17884,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -17654,27 +17892,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-18T05:13:29.003372Z",
+      "checked_at": "2026-12-18T06:28:16.323323Z",
       "status": "ok",
       "detail": "",
       "collected": 14,
-      "last_success_at": "2026-12-18T05:13:29.003372Z"
+      "last_success_at": "2026-12-18T06:28:16.323323Z"
     }
   ],
   "usage": {
