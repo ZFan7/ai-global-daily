@@ -1,7 +1,273 @@
 {
-  "updated_at": "2026-12-18T13:17:14.760162Z",
-  "collected_at": "2026-12-18T13:17:14.760162Z",
+  "updated_at": "2026-12-18T18:21:24.400856Z",
+  "collected_at": "2026-12-18T18:21:24.400856Z",
   "articles": [
+    {
+      "event_id": "evt_49b0a3688598f4298339",
+      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T18:17:12Z",
+      "event_at": null,
+      "updated_at": "2026-12-18T18:17:13Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ad4a782ca7f1db7c56cc",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_db3c9bf8b66d2216effd"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_db3c9bf8b66d2216effd",
+          "article_id": "art_d6c677e3b388cadcd6119f77",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T18:17:12Z",
+          "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Fleet cost in AWS Agent Registry , a capability of Amazon Bedrock AgentCore now in preview, provides centralized visibility into agent fleet costs and resource consumption across AWS accounts."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0ab880690e32fdb89872",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-18T17:59:32Z",
+      "event_at": null,
+      "updated_at": "2026-12-18T18:06:17Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d07bcd971be787d17841",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_4d7bb3d6505b54f652e9"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4d7bb3d6505b54f652e9",
+          "article_id": "art_7006916e2d14286c238aae08",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T17:59:32Z",
+          "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "While most of the drone swarm continues its mission, the drone farthest away could travel at its fastest speed of 14 knots to reach a safe distance from the enemy submarine before surfacing to report back to base."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_de308b4960a5c11d5ee5",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-18T17:00:22Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3344483e0b9f8f659d79",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_131c53fa703c53f57eff"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_131c53fa703c53f57eff",
+          "article_id": "art_fac4abea06e12d06f2c62063",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T17:00:22Z",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_623871cf89ca1153bc93",
+      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-18T16:33:45Z",
+      "event_at": null,
+      "updated_at": "2026-12-18T17:34:13Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4a6c5b909fd5805753ae",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_b4e1ccc39b6574d2cfab"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b4e1ccc39b6574d2cfab",
+          "article_id": "art_079f19b76519cc9c95f132f1",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T16:33:45Z",
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Gemini Helium is Google’s new lightweight option, which will eventually replace Gemini 4 Hydrogen (launched just a month ago) across the company’s AI ecosystem."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7ff59349faa490ac95a8",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-18T16:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-18T17:40:42Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8a168ddc1fc30e8795a1",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_436820a7fe313f180779"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_436820a7fe313f180779",
+          "article_id": "art_89e5ed66400dbe232190aa39",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T16:00:00Z",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e6b4f48278c0964c46e0",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T16:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_38dba98a63a2e14a0d89",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_5e3a25cdcb02efbf2047"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5e3a25cdcb02efbf2047",
+          "article_id": "art_74bd76d907156f1c52456cf7",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T16:00:00Z",
+          "title": "Concerto Biosciences is tapping into the power of microbial communities",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Concerto Biosciences, a startup founded by MIT alumni, is trying to tap into the power of microbial interactions to create a slate of high-performing products, from treatments for eczema and yeast infections to healthier food additives."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e7ee3b14202a659fb630",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T13:32:36Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8f50abe0685c38231316",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d7108362e56032a4060b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d7108362e56032a4060b",
+          "article_id": "art_7ff01e4a273d7e4bbcd492ed",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T13:32:36Z",
+          "title": "Separate policy for Copilot in GitHub Mobile",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Previously, the Copilot in the cloud policy governed access on GitHub.com and in GitHub Mobile together."
+        }
+      ]
+    },
     {
       "event_id": "evt_af377db3f9af0a22cc8a",
       "title": "The shocking methane math of the data center boom",
@@ -9,7 +275,7 @@
       "status": "reported",
       "published_at": "2026-12-18T10:00:00Z",
       "event_at": null,
-      "updated_at": "2026-12-18T10:56:36Z",
+      "updated_at": "2026-12-18T16:28:39Z",
       "material_update_at": null,
       "facts": [
         {
@@ -37,6 +303,44 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan to power the facilities at least in part through reciprocating engines, which are known to release significant amounts of unburned methane into the ai…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_333bcea5f04555603843",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_41002937623b91cb8fa2",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_9eb55d84041865107463"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9eb55d84041865107463",
+          "article_id": "art_54074e258ff9ea75eec31b18",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T08:00:00Z",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video."
         }
       ]
     },
@@ -285,7 +589,7 @@
       "status": "reported",
       "published_at": "2026-12-18T01:32:25Z",
       "event_at": null,
-      "updated_at": "2026-12-18T11:59:34Z",
+      "updated_at": "2026-12-18T17:15:07Z",
       "material_update_at": null,
       "facts": [
         {
@@ -347,7 +651,7 @@
       "status": "reported",
       "published_at": "2026-12-18T01:02:00Z",
       "event_at": null,
-      "updated_at": "2026-12-18T04:50:29Z",
+      "updated_at": "2026-12-18T17:24:09Z",
       "material_update_at": null,
       "facts": [
         {
@@ -451,6 +755,44 @@
           "article_kind": "changelog",
           "extraction_status": "full",
           "excerpt": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0a89596ee8775e7397a3",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_35ed67223a9c6b681648",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_678cf8f9b999fcac9d15"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_678cf8f9b999fcac9d15",
+          "article_id": "art_69748ed582278ac19b50f77d",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "fetched_at": "2026-12-18T18:21:24.400856Z",
+          "published_at": "2026-12-18T00:00:00Z",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Image-Text-to-Text • 57B • Updated 10 days ago • 404k • 10.5k"
         }
       ]
     },
@@ -17682,71 +18024,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "collected": 1,
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -17754,23 +18096,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -17778,23 +18120,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "collected": 1,
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -17802,159 +18144,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "collected": 2,
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
-      "collected": 6,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "collected": 3,
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "collected": 0,
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -17962,7 +18304,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -17970,7 +18312,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -17978,27 +18320,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "collected": 5,
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-18T13:17:14.760162Z",
+      "checked_at": "2026-12-18T18:21:24.400856Z",
       "status": "ok",
       "detail": "",
-      "collected": 14,
-      "last_success_at": "2026-12-18T13:17:14.760162Z"
+      "collected": 9,
+      "last_success_at": "2026-12-18T18:21:24.400856Z"
     }
   ],
   "usage": {
