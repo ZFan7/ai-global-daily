@@ -1,7 +1,377 @@
 {
-  "updated_at": "2026-12-18T18:21:24.400856Z",
-  "collected_at": "2026-12-18T18:21:24.400856Z",
+  "updated_at": "2026-12-18T22:24:06.722680Z",
+  "collected_at": "2026-12-18T22:24:06.722680Z",
   "articles": [
+    {
+      "event_id": "evt_49b9ff4810492f6194af",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-18T22:19:44Z",
+      "event_at": null,
+      "updated_at": "2026-12-18T22:19:55Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bf441c60065bae9328a4",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c564a5972135850bc6ae"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c564a5972135850bc6ae",
+          "article_id": "art_5600f3c41c060f453b48dd31",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T22:19:44Z",
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On Thursday , the EFF called Google’s push to integrate AI into Search an example of “self-preferencing from a monopolist,” meaning that it believes Google is leveraging its massive search engine to lock customers into its own ecosystem."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_cfc3391cf052f6c755e2",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-18T21:59:31Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_722013fd2794b155a378",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_652b0de3a9ac22741ad2"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_652b0de3a9ac22741ad2",
+          "article_id": "art_fe4cbae8cf994029532b2bec",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T21:59:31Z",
+          "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_eab133741ea631aec801",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-18T20:48:26Z",
+      "event_at": null,
+      "updated_at": "2026-12-18T20:48:33Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_87bb4a4e8082ff40f1b3",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_bc859b5cfeaeea295a32"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bc859b5cfeaeea295a32",
+          "article_id": "art_f7a0e2eee2b39cf8f707fb7a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T20:48:26Z",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Due to that inconvenient truth, Anthropic CEO Dario Amodei has called for regulation to pace AI development and recently announced steps to do so himself."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e2fe44022f93113a2f8b",
+      "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+      "category": "industry",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T20:00:47Z",
+      "event_at": null,
+      "updated_at": "2026-12-18T20:07:52Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_92b3a4e7879304c09d19",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_b7c5920adbc43bd387dd"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b7c5920adbc43bd387dd",
+          "article_id": "art_9de54abae847f41131685ee0",
+          "source_id": "meta-newsroom",
+          "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T20:00:47Z",
+          "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+          "source_name": "Meta Newsroom",
+          "tier": "S",
+          "publisher": "meta",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c294afcf96e0fb478e67",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T19:18:01Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e230aa38e267ce8da9da",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_034920806e15ba76e68a"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_034920806e15ba76e68a",
+          "article_id": "art_81d5c3cae86dbff8be54d5c4",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T19:18:01Z",
+          "title": "GitHub Copilot models deprecated on December 18, 2026",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions)."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c9e0fa7f31ad7b6dba6b",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T19:10:24Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_81c938f101b29768eb5b",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d2781d69725e6fdd80ab"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_1a79ddcb9972afc76c3a",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d2781d69725e6fdd80ab"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        },
+        {
+          "fact_id": "fact_e0d2139114945666f1df",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5d03ade473c39f54b0ba"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d2781d69725e6fdd80ab",
+          "article_id": "art_dcd3a2af1c52b163dcda9592",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T19:10:24Z",
+          "title": "Introducing GLM 5.4 on Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "GLM 5.4 , the latest flagship model from Z.ai, is now available on Amazon Bedrock ."
+        },
+        {
+          "evidence_id": "ev_5d03ade473c39f54b0ba",
+          "article_id": "art_dcd3a2af1c52b163dcda9592",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T19:10:24Z",
+          "title": "Introducing GLM 5.4 on Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we show you how to try out GLM 5.4 on the Amazon Bedrock console, invoke it through APIs from Python, and connect it to OpenCode for AI-assisted coding."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_12e941863e1734235913",
+      "title": "Gemini Helium in GitHub Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T18:58:43Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7cacac784ace1eb2fb0e",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_23442355302559ebc40f"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_7eca55516dbcc1f519d8",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_23442355302559ebc40f"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_23442355302559ebc40f",
+          "article_id": "art_75074d94d5926bb829512407",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T18:58:43Z",
+          "title": "Gemini Helium in GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Google's Gemini Helium is now generally available in GitHub Copilot."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5f1f63edcc3eae8032e4",
+      "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-18T18:44:55Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e9d889559a5ad71ccf18",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e8fd07370a93ff0d8a6e"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_e1383a389185762d91a1",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_23f54d355cf776609033"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e8fd07370a93ff0d8a6e",
+          "article_id": "art_8d3771b92a34df7c27e72d67",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T18:44:55Z",
+          "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re announcing numeric performance targets for SageMaker AI inference recommendations."
+        },
+        {
+          "evidence_id": "ev_23f54d355cf776609033",
+          "article_id": "art_8d3771b92a34df7c27e72d67",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T18:44:55Z",
+          "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Production generative AI workloads usually have a specific requirement: a latency limit for 90 percent of responses, a minimum throughput at peak, or a cost ceiling per million tokens."
+        }
+      ]
+    },
     {
       "event_id": "evt_49b0a3688598f4298339",
       "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
@@ -776,6 +1146,15 @@
             "ev_678cf8f9b999fcac9d15"
           ],
           "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_0c89874b33794b0bb53b",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_a387da2f7eac99040dd1"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
         }
       ],
       "evidence": [
@@ -793,6 +1172,21 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Image-Text-to-Text • 57B • Updated 10 days ago • 404k • 10.5k"
+        },
+        {
+          "evidence_id": "ev_a387da2f7eac99040dd1",
+          "article_id": "art_69748ed582278ac19b50f77d",
+          "source_id": "hugging-face",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "fetched_at": "2026-12-18T22:24:06.722680Z",
+          "published_at": "2026-12-18T00:00:00Z",
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "source_name": "Hugging Face 技术博客",
+          "tier": "S",
+          "publisher": "hugging-face",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Image-Text-to-Text • 57B • Updated 11 days ago • 404k • 10.6k"
         }
       ]
     },
@@ -18024,71 +18418,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "collected": 1,
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -18096,23 +18490,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -18120,23 +18514,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -18144,159 +18538,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "collected": 1,
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "collected": 5,
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -18304,7 +18698,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -18312,7 +18706,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -18320,27 +18714,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "collected": 4,
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-18T18:21:24.400856Z",
+      "checked_at": "2026-12-18T22:24:06.722680Z",
       "status": "ok",
       "detail": "",
-      "collected": 9,
-      "last_success_at": "2026-12-18T18:21:24.400856Z"
+      "collected": 5,
+      "last_success_at": "2026-12-18T22:24:06.722680Z"
     }
   ],
   "usage": {
