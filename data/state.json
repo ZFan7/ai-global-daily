@@ -1,7 +1,269 @@
 {
-  "updated_at": "2026-12-21T05:28:45.572858Z",
-  "collected_at": "2026-12-21T05:28:45.572858Z",
+  "updated_at": "2026-12-21T07:08:10.299366Z",
+  "collected_at": "2026-12-21T07:08:10.299366Z",
   "articles": [
+    {
+      "event_id": "evt_45147c5b49e1e07a54aa",
+      "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-21T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0a70b55cd2718e291f0d",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_6baef83e728cecfa0b59"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_b62f6f43ad84c83f7be5",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_eb1c5a8da4e4d5171434"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6baef83e728cecfa0b59",
+          "article_id": "art_809bf0b5e998d6538fb48ec9",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.29491",
+          "fetched_at": "2026-12-21T07:08:10.299366Z",
+          "published_at": "2026-12-21T05:00:00Z",
+          "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments."
+        },
+        {
+          "evidence_id": "ev_eb1c5a8da4e4d5171434",
+          "article_id": "art_809bf0b5e998d6538fb48ec9",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.29491",
+          "fetched_at": "2026-12-21T07:08:10.299366Z",
+          "published_at": "2026-12-21T05:00:00Z",
+          "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5843629e70628f5e367d",
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-21T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8dc4d88623113f0f8daa",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_f956da49703c5ac13d72"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_b3a57d6e907f8a7380ec",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_f015ac16bcfeb9d4a805"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f956da49703c5ac13d72",
+          "article_id": "art_9be2f67f71da1e7853c37409",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.29452",
+          "fetched_at": "2026-12-21T07:08:10.299366Z",
+          "published_at": "2026-12-21T05:00:00Z",
+          "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers."
+        },
+        {
+          "evidence_id": "ev_f015ac16bcfeb9d4a805",
+          "article_id": "art_9be2f67f71da1e7853c37409",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.29452",
+          "fetched_at": "2026-12-21T07:08:10.299366Z",
+          "published_at": "2026-12-21T05:00:00Z",
+          "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_58ed3a12110dbcbcf2db",
+      "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-21T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_6ee77c84c62344c47150",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_b88058aa6d686a859690"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b88058aa6d686a859690",
+          "article_id": "art_663039c65d81afdf9321f36d",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.29460",
+          "fetched_at": "2026-12-21T07:08:10.299366Z",
+          "published_at": "2026-12-21T05:00:00Z",
+          "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c4afd09f0b982d2d50e1",
+      "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-21T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a115a0624cb32505c37a",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_5087fe6001ff9fdfc009"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_4af4719d95e7294d27da",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_6422d1901251725194d9"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5087fe6001ff9fdfc009",
+          "article_id": "art_694bd1f402015b703b8bb975",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.29495",
+          "fetched_at": "2026-12-21T07:08:10.299366Z",
+          "published_at": "2026-12-21T05:00:00Z",
+          "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time."
+        },
+        {
+          "evidence_id": "ev_6422d1901251725194d9",
+          "article_id": "art_694bd1f402015b703b8bb975",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.29495",
+          "fetched_at": "2026-12-21T07:08:10.299366Z",
+          "published_at": "2026-12-21T05:00:00Z",
+          "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Experiments on three datasets show that TTS-Route achieves the strongest performance--cost trade-off among strong baselines and generalizes to monetary budgets and out-of-distribution queries."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d5eea9c54707266efa1a",
+      "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-21T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a0910e17acfa157b831a",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_15b47b519bdb08d6b1bc"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_15b47b519bdb08d6b1bc",
+          "article_id": "art_ceeb4e2f0245ec2e61e3a1f8",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.29482",
+          "fetched_at": "2026-12-21T07:08:10.299366Z",
+          "published_at": "2026-12-21T05:00:00Z",
+          "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures."
+        }
+      ]
+    },
     {
       "event_id": "evt_f312633e28800c944bed",
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -18760,71 +19022,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -18832,23 +19094,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -18856,23 +19118,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "collected": 5,
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -18880,159 +19142,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -19040,7 +19302,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -19048,7 +19310,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -19056,27 +19318,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-21T05:28:45.572858Z",
+      "checked_at": "2026-12-21T07:08:10.299366Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-21T05:28:45.572858Z"
+      "last_success_at": "2026-12-21T07:08:10.299366Z"
     }
   ],
   "usage": {
