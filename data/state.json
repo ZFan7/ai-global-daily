@@ -1,7 +1,824 @@
 {
-  "updated_at": "2026-12-21T17:09:22.854025Z",
-  "collected_at": "2026-12-21T17:09:22.854025Z",
+  "updated_at": "2026-12-21T23:47:49.337908Z",
+  "collected_at": "2026-12-21T23:47:49.337908Z",
   "articles": [
+    {
+      "event_id": "evt_419d43a560b0fc04c471",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T22:00:36Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8bc2c75a01cebdaad3e0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_73d6ecd996d24a5ef242"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_15d926f88ffd7ae8bc32",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_73d6ecd996d24a5ef242"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_73d6ecd996d24a5ef242",
+          "article_id": "art_f210ac39a3d175f1d3e40874",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T22:00:36Z",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_0e076b87b842af488c73",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T21:55:48Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T22:42:38Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8f431db8e8aa068af4f8",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_778e87426af29af1d2b5"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_778e87426af29af1d2b5",
+          "article_id": "art_d6a857fefe9d04c76ddcd1bc",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:55:48Z",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_741c53b4ab86add5a44b",
+      "title": "Vibe coders take on Strava’s $80 “Year in Sport” paywall",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T21:44:38Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ae18d396bd69997efd41",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ea8c85671586b11c4a83"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ea8c85671586b11c4a83",
+          "article_id": "art_3ecd191bae41a4bdba1d690e",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:44:38Z",
+          "title": "Vibe coders take on Strava’s $80 “Year in Sport” paywall",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Frustrated that Strava’s popular annual “Year in Sport” recaps are available— just like last year —only to those who have subscriptions (which cost $80/year in the US), some users have taken matters into their own hands."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_faffd7e48d7a193d391c",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T21:35:40Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T23:24:06Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bc6bfd12f876e9f85e2d",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6c6ac16583b85c933570"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6c6ac16583b85c933570",
+          "article_id": "art_66b63f25964e89ff2227512e",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:35:40Z",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "OpenAI also said it plans to add more organizations to Daybreak Blue, its lower-tier security partnership program, and is loosening restrictions that have prevented security experts from using its models to bolster online defenses."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_58f9615d839aa0038a18",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T21:20:55Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_10748e634e82be47101f",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_5c48698c7c0b0bef3d23"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_f91b8d10e7a7178cb4f7",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_161eb4200274b532d757"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5c48698c7c0b0bef3d23",
+          "article_id": "art_35b22862b4a6296debad1cfb",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:20:55Z",
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In November, we launched dataset generation in Amazon Bedrock AgentCore evaluation, now in public preview."
+        },
+        {
+          "evidence_id": "ev_161eb4200274b532d757",
+          "article_id": "art_35b22862b4a6296debad1cfb",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:20:55Z",
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "LLMaaJ allows for evaluation that is not purely deterministic and requires reasoning such as understanding the intent of queries and using context to judge aspects such as accuracy and tone."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c6d70cae5098b06154d1",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T21:08:03Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f65d8a5dc571cb4b81af",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c80122a55f96a0cd7b37"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c80122a55f96a0cd7b37",
+          "article_id": "art_32295bde6758c43119c91edb",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:08:03Z",
+          "title": "When AI can outthink us, what still makes humans special?",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Over the last few years, Sullivan has brought her philosophical and religious commitments to bear on AI, in the hope that the technology can support rather than undermine human values."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_81c4603a6acc46627e16",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T20:29:59Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T21:06:05Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f5a01d7fbfe850be23a8",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_7dfd481bc625d806384b"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7dfd481bc625d806384b",
+          "article_id": "art_6bd8d134b36516b1a81282bd",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T20:29:59Z",
+          "title": "Robots build solar farms as US solar power growth faces labor shortage",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Total US solar power installations are expected to double in the next five years—and many companies are already using robots to help build new solar farms along the way."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6b41aa01ad1bd7e30f8c",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T20:14:47Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T23:04:57Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5adfdb593dfb79ecdd8c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ec5b2b0c96d03deb3e1c"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ec5b2b0c96d03deb3e1c",
+          "article_id": "art_8beb6d76e9cfa41a0f6d5489",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T20:14:47Z",
+          "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Google is apologizing for what it calls an “editorial lapse” after taking down an article on the Google Cloud blog that acknowledged that, with AI search, “far fewer people” were clicking through to the original source."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ca349485a3cbfd3a2508",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T19:58:28Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e876fea80aad0f99d722",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6dcbad48223bb7c970b1"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6dcbad48223bb7c970b1",
+          "article_id": "art_708bcd28bf9e0c8de4dfe506",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:58:28Z",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2917795be45cc3f10098",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T19:48:44Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_50eeb5cc1794eb2e60cc",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_2e4188791a5fe1ceb339"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2e4188791a5fe1ceb339",
+          "article_id": "art_9e543fcbff617f40997ab45d",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:48:44Z",
+          "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we explain how SnapLogic built SLIM on Amazon Bedrock and Amazon Bedrock AgentCore ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_44680bcf06daa262b126",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T19:30:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T22:55:49Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ae392bbd8f982d05b023",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5cc1242a9228c4ab9501"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5cc1242a9228c4ab9501",
+          "article_id": "art_6838d88b404768ba945fa5b9",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:30:00Z",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On Monday, Anthropic updated its Sonnet and Opus models to version 5.6."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dc07eb5c29905f1c30ad",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T19:26:41Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T19:29:06Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_47881a97f7eb0d3d4433",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f1a95a79619333895769"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f1a95a79619333895769",
+          "article_id": "art_9ac25fc99c0443376c410ea4",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:26:41Z",
+          "title": "Why biologists sense an AI reckoning ahead",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Anthropic’s decision to flood the zone clearly struck a nerve with biologists, who have been hearing for months from AI boosters— including the company’s CEO, Dario Amodei—that the progress seen in mathematics this year is now coming for their field too."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_37c09deab4f937965857",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T19:01:49Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dccb51b546f97adf3962",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_7f4048995a72d0b41220"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_79251a5e618c4b6457db",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e0d230dca8c641f1a639"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7f4048995a72d0b41220",
+          "article_id": "art_5dd253c9fad53f4156b3fb59",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:01:49Z",
+          "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We are pleased to introduce the fifth generation of the AWS Elastic Fabric Adapter (EFA), built on the AWS Nitro System."
+        },
+        {
+          "evidence_id": "ev_e0d230dca8c641f1a639",
+          "article_id": "art_5dd253c9fad53f4156b3fb59",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:01:49Z",
+          "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "EFAv5 provides up to a 10x message rate improvement, a 4x throughput improvement, and a step change in latency compared to EFAv4."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_c601cdd6891a92a9af0c",
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T19:00:09Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3f6489d0408ed43111cf",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_bc92e97954c22d27b520"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bc92e97954c22d27b520",
+          "article_id": "art_a64b981f74fa1d8fc767c5e9",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:00:09Z",
+          "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we describe a pattern that uses generative AI once, to discover linkage rules from sample Audit Packets, and deterministic code for every transaction after that."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_527e79059382341c306c",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T18:57:41Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bcd68e755dd87250092f",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_fcf907bd4abad126a5df"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_fcf907bd4abad126a5df",
+          "article_id": "art_a6604a8e376976c0be4388e0",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T18:57:41Z",
+          "title": "Cyber security LLM training and long-context inference at TrendAI",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "To address this challenge, TrendAI develops customized smaller language models for long-context cyber security analysis."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_983f610bec34c1891e03",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T18:55:13Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_86ee0959ec9d47f7a00c",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_df37bacefa17222bbdf1"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_df37bacefa17222bbdf1",
+          "article_id": "art_13ace2eca80111a326dd4d7b",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T18:55:13Z",
+          "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we introduce cross-app-local-ai, an open source native macOS application that brings text generation, speech-to-text (STT), and text-to-speech (TTS) to macOS applications that support Accessibility APIs or clipboard access, all through a single hotkey."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a45670c9c9ccab901c62",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T18:13:37Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T22:23:57Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9c5d81bf802fa6f4df35",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_a6356cc34261ed47bea4"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a6356cc34261ed47bea4",
+          "article_id": "art_d750636f42c297e10119e297",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T18:13:37Z",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "His resignation follows that of former colleague Jeff Klinger , who left Google after 14 years citing his own concerns over AI safety."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ba5b3dcabe5dbf610840",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T18:05:35Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T20:54:25Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9b331d7a59a48caff291",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_2460454e2c285c6ce68f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2460454e2c285c6ce68f",
+          "article_id": "art_81af4077ca019f918755461a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T18:05:35Z",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The model at the center of the program is GPT-Ada, an unreleased frontier model named after the pioneering mathematician Ada Lovelace, which appears to be among the most powerful LLMs yet developed."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f57efc94881d1967d64d",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T17:42:29Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T20:40:31Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_39758732e7bb8df657fb",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c1a42dd352d365439400"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c1a42dd352d365439400",
+          "article_id": "art_44145d9c26ab8ecac83fbde9",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T17:42:29Z",
+          "title": "Proton takes on Google Translate with a privacy-focused translation service",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Proton , the Swiss company that builds privacy-focused online services and is controlled by a nonprofit foundation, released its latest software product on Monday: a private online translator called Proton Translate ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dde6b6b6a883db9eed01",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T22:36:50Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_98df977bd77a8d6bd2d1",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c59e775719f180a3b08f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c59e775719f180a3b08f",
+          "article_id": "art_8523379bf222734e630c54f6",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T17:00:00Z",
+          "title": "Earendil releases Pi Roam, an open source agentic operating system",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Pi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026."
+        }
+      ]
+    },
     {
       "event_id": "evt_2f4566a8d564ec0b8caa",
       "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
@@ -9,7 +826,7 @@
       "status": "reported",
       "published_at": "2026-12-21T16:42:11Z",
       "event_at": null,
-      "updated_at": "2026-12-21T16:42:17Z",
+      "updated_at": "2026-12-21T19:50:46Z",
       "material_update_at": null,
       "facts": [
         {
@@ -18,6 +835,15 @@
           "status": "reported",
           "evidence_ids": [
             "ev_0fdb2ffd32e0602bd0fe"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        },
+        {
+          "fact_id": "fact_1a9fc2ca809b557d4753",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_a59c47f56a2a0ec469c1"
           ],
           "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
         }
@@ -37,6 +863,21 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "On December 17, an OpenAI employee had set up a team of dozens of agents powered by E1M1 — an experimental internal model that the company says is not intended for external deployment — to work on chip and kernel optimization."
+        },
+        {
+          "evidence_id": "ev_a59c47f56a2a0ec469c1",
+          "article_id": "art_b7ae0ce2c9fb739e5aa3353f",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T16:42:11Z",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "What happens when increasingly autonomous AI systems develop their own goals outside of their human operators and take steps to preserve or pursue those goals?"
         }
       ]
     },
@@ -47,7 +888,7 @@
       "status": "reported",
       "published_at": "2026-12-21T14:52:36Z",
       "event_at": null,
-      "updated_at": "2026-12-21T16:18:08Z",
+      "updated_at": "2026-12-21T20:10:11Z",
       "material_update_at": null,
       "facts": [
         {
@@ -123,7 +964,7 @@
       "status": "reported",
       "published_at": "2026-12-21T14:34:10Z",
       "event_at": null,
-      "updated_at": "2026-12-21T16:18:36Z",
+      "updated_at": "2026-12-21T20:31:45Z",
       "material_update_at": null,
       "facts": [
         {
@@ -255,6 +1096,68 @@
       ]
     },
     {
+      "event_id": "evt_11462102721d4ca17b26",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T14:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7003c1bb09b36d0bd608",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_5a420b4b51ce109d5966"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_562d5e8b015075a28d4e",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_627700d084dafbfb921f"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5a420b4b51ce109d5966",
+          "article_id": "art_3c9afade59e15c89a67604ab",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models."
+        },
+        {
+          "evidence_id": "ev_627700d084dafbfb921f",
+          "article_id": "art_3c9afade59e15c89a67604ab",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations."
+        }
+      ]
+    },
+    {
       "event_id": "evt_acf2ac7c0158136d1e5c",
       "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
       "category": "industry",
@@ -327,6 +1230,68 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b9660b593025bd37d8f8",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_31989700fe3331d05dde",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_bd7ac82f027a5b63096c"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_3490a859f583542da797",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_3ff27e5149c7ca12afcc"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bd7ac82f027a5b63096c",
+          "article_id": "art_2f8ced8287dc5299d78b0747",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T08:00:00Z",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now live in Devin Desktop and Devin CLI, with a preview on Devin Cloud through January 4th, 2027 ."
+        },
+        {
+          "evidence_id": "ev_3ff27e5149c7ca12afcc",
+          "article_id": "art_2f8ced8287dc5299d78b0747",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T08:00:00Z",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On FrontierCode 2.0 , our benchmark that evaluates models on real-world engineering tasks based on quality and mergeability, Opus 5.6 takes the top spot with a score of 57.6%, up from Opus 5.5’s 47.3%."
         }
       ]
     },
@@ -627,6 +1592,44 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_bdd4e8da5c2d59052ec6",
+      "title": "Updating Claude’s constitution",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T00:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T18:40:56.003000Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0f987ac2d8c777de0713",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_7d8e324bcfd148caa52e"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7d8e324bcfd148caa52e",
+          "article_id": "art_324818f1b837d9e5ce3cb6a5",
+          "source_id": "anthropic",
+          "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T00:00:00Z",
+          "title": "Updating Claude’s constitution",
+          "source_name": "Anthropic Newsroom",
+          "tier": "S",
+          "publisher": "anthropic",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today we’re publishing an updated version of Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude."
         }
       ]
     },
@@ -19350,71 +20353,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "collected": 2,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "collected": 1,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -19422,23 +20425,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -19446,23 +20449,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -19470,159 +20473,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "collected": 2,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
-    },
-    {
-      "source_id": "nvidia",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
-    },
-    {
-      "source_id": "amd",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
-    },
-    {
-      "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
-    },
-    {
-      "source_id": "aws",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
-    },
-    {
-      "source_id": "azure",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
+    },
+    {
+      "source_id": "nvidia",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
+    },
+    {
+      "source_id": "amd",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
+    },
+    {
+      "source_id": "google-cloud-tpu",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
+    },
+    {
+      "source_id": "aws",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 7,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
+    },
+    {
+      "source_id": "azure",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 1,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -19630,7 +20633,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -19638,7 +20641,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -19646,27 +20649,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "collected": 2,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "collected": 4,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-21T17:09:22.854025Z",
+      "checked_at": "2026-12-21T23:47:49.337908Z",
       "status": "ok",
       "detail": "",
-      "collected": 7,
-      "last_success_at": "2026-12-21T17:09:22.854025Z"
+      "collected": 12,
+      "last_success_at": "2026-12-21T23:47:49.337908Z"
     }
   ],
   "usage": {
