@@ -1,7 +1,335 @@
 {
-  "updated_at": "2026-12-21T07:08:10.299366Z",
-  "collected_at": "2026-12-21T07:08:10.299366Z",
+  "updated_at": "2026-12-21T17:09:22.854025Z",
+  "collected_at": "2026-12-21T17:09:22.854025Z",
   "articles": [
+    {
+      "event_id": "evt_2f4566a8d564ec0b8caa",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T16:42:11Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T16:42:17Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_77027eddee99132841cf",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0fdb2ffd32e0602bd0fe"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0fdb2ffd32e0602bd0fe",
+          "article_id": "art_b7ae0ce2c9fb739e5aa3353f",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T16:42:11Z",
+          "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On December 17, an OpenAI employee had set up a team of dozens of agents powered by E1M1 — an experimental internal model that the company says is not intended for external deployment — to work on chip and kernel optimization."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2c08b40af27dcb1abf59",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T14:52:36Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T16:18:08Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_aa400e07ffeef6d78f9e",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1c85fb637df11f31b120"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1c85fb637df11f31b120",
+          "article_id": "art_2284c5388eab7a5b64d2c20b",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T14:52:36Z",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "While this is arguably better than just blocking Instinct from Amazon, users of the AI agent will likely be disappointed that they’ll have to switch to a different agent to actually do anything on the site, like find related products or make a purchase."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d684dd30244896459246",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T14:43:59Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7b52f88ee38f7ecc5565",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_29d39cb64ec58fd747c3"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_29d39cb64ec58fd747c3",
+          "article_id": "art_73c4a70be09a06ebdc51f17b",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T14:43:59Z",
+          "title": "GPT-Ada is now in private preview for GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_dd0157645f8f27d34b24",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T14:34:10Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T16:18:36Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bec5d0422b1066b6574a",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_3969e5a165548aa7be5f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3969e5a165548aa7be5f",
+          "article_id": "art_5a897c624745392118bd0194",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T14:34:10Z",
+          "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Under Pachocki’s proposal, AI companies could agree on shared limits based on perplexity, effectively binding them to a collective limit on the pace of research."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a2f99e4950cb515ec819",
+      "title": "Introducing OpenAI Voyager",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T14:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dc59ab08e18d5a32cd4c",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e55442827b0e57c04735"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_d28c2d930a6831033472",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f1cbe03313dbde02654e"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e55442827b0e57c04735",
+          "article_id": "art_b285b7b2d59b1061f852f6d6",
+          "source_id": "openai",
+          "url": "https://openai.com/index/voyager/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "Introducing OpenAI Voyager",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier."
+        },
+        {
+          "evidence_id": "ev_f1cbe03313dbde02654e",
+          "article_id": "art_b285b7b2d59b1061f852f6d6",
+          "source_id": "openai",
+          "url": "https://openai.com/index/voyager/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "Introducing OpenAI Voyager",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_aded8dc11b0c9a8d1e69",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "category": "chips",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T14:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T17:03:47Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_be45172823c32633ac97",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_13d6309692dcdac514e2"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_13d6309692dcdac514e2",
+          "article_id": "art_aac28601f5be19b9897b9fb9",
+          "source_id": "azure",
+          "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+          "source_name": "Microsoft Azure Blog",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "December 21 5 min read GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust By Naomi Moneypenny , view all posts by this author , Partner Group Product Manager, Microsoft Foundry / 1x"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_acf2ac7c0158136d1e5c",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T13:10:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_cfbd8a4b4bc5cd2b3e2c",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d070b462d61e8fde3133"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d070b462d61e8fde3133",
+          "article_id": "art_eff93960f46636cedb9dfc1f",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T13:10:00Z",
+          "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost methane emissions, a powerful greenhouse gas."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1d0b700a731ff5993d75",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T12:00:51Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T13:27:25Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_90d0c16b7f2a6bcfd2b0",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_32dc9239d5d00c0e18e7"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_32dc9239d5d00c0e18e7",
+          "article_id": "art_d38cc4fdf18feafc4e4f8a27",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T12:00:51Z",
+          "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "2026 ended with Big Tech in denial that communities across the US had overwhelmingly voted to restrict AI data centers."
+        }
+      ]
+    },
     {
       "event_id": "evt_45147c5b49e1e07a54aa",
       "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
@@ -19022,71 +19350,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "collected": 1,
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -19094,23 +19422,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -19118,23 +19446,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -19142,159 +19470,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "collected": 1,
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "collected": 1,
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -19302,7 +19630,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -19310,7 +19638,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -19318,27 +19646,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "collected": 1,
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "collected": 1,
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-21T07:08:10.299366Z",
+      "checked_at": "2026-12-21T17:09:22.854025Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-21T07:08:10.299366Z"
+      "collected": 7,
+      "last_success_at": "2026-12-21T17:09:22.854025Z"
     }
   ],
   "usage": {
