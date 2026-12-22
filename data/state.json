@@ -1,7 +1,335 @@
 {
-  "updated_at": "2026-12-22T14:33:43.748308Z",
-  "collected_at": "2026-12-22T14:33:43.748308Z",
+  "updated_at": "2026-12-22T20:31:13.821054Z",
+  "collected_at": "2026-12-22T20:31:13.821054Z",
   "articles": [
+    {
+      "event_id": "evt_11f5127c4a8b1f941225",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T20:15:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_40ec3fd91ca9cdc6e5ef",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_cc7020ffd768f5e72ffe"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cc7020ffd768f5e72ffe",
+          "article_id": "art_bc00551f48e646dd88368451",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T20:15:00Z",
+          "title": "MIT community members elected to the National Academy of Inventors for 2026",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The National Academy of Inventors (NAI) has named 15 MIT affiliates as members of the 2026 Class of NAI Fellows ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_528e6c74684ad69c7a8a",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T19:42:53Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_282e30b602b0c07ceb28",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_92a10d13595d548df1c7"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_92a10d13595d548df1c7",
+          "article_id": "art_9f7bf1184d471a426da73671",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T19:42:53Z",
+          "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This report describes a joint AWS–SAP engagement in which we post-trained and evaluated Amazon Nova 2 Lite in two different settings that public corpora cover only sparsely, corresponding to two distinct categories of “low resource.” The first is a genuinely low-resource languag…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1ff899ec0144ac0e4ab3",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T19:38:45Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4f5e2d230930e4c65d63",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_026c9a6210c8f15827fd"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_026c9a6210c8f15827fd",
+          "article_id": "art_3be9851aa425f46b660e8267",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T19:38:45Z",
+          "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In-house legal teams answer many questions from the business every day, and agentic workflows can help with the work behind each answer."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_ee5f23a083fd61ad192f",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-22T17:20:26Z",
+      "event_at": null,
+      "updated_at": "2026-12-22T18:27:50Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3aefcddafdb75ea8129b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0b81fed795b074b64bc9"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0b81fed795b074b64bc9",
+          "article_id": "art_71c683c4ef2f7c32c37b0b68",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T17:20:26Z",
+          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_37bcc3496345c7b7350f",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T16:48:34Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_196c4027a35f85aa6858",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_4fb276a8d126664c7c0e"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_8c0dbe1007e053c3a6d3",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_49cbfff9bdd654087503"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4fb276a8d126664c7c0e",
+          "article_id": "art_e648fc3c7fe24039197cca70",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T16:48:34Z",
+          "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amazon Bedrock AgentCore Evaluations , a capability of Amazon Bedrock AgentCore, supports four kinds of evaluators: built-in evaluators, managed third-party evaluators from open-source libraries such as DeepEval, custom LLM-as-a-Judge, and custom code-based evaluators."
+        },
+        {
+          "evidence_id": "ev_49cbfff9bdd654087503",
+          "article_id": "art_e648fc3c7fe24039197cca70",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T16:48:34Z",
+          "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Corner-cutting under pressure – In our experiments, when deployment fails repeatedly, coding agents approximate complex evaluators with simpler built-ins or single-prompt judges to save time and tokens, silently dropping logic you need."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_963be41c50d90e00dcc6",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-22T16:41:50Z",
+      "event_at": null,
+      "updated_at": "2026-12-22T18:23:31Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9326edad0e99a0b2e1af",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_b24f7f11be89caa3696b"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b24f7f11be89caa3696b",
+          "article_id": "art_4f28525cabac4d26b0283162",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T16:41:50Z",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Cognition, the applied AI lab now valued at $78 billion , is bringing its AI coding assistant Devin to the iPhone and iPad."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3783f2f37397f8cf2af0",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-22T15:45:15Z",
+      "event_at": null,
+      "updated_at": "2026-12-22T18:53:40Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_29ae814dd8a5d076583f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_34c9ba703d568befcdd8"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_34c9ba703d568befcdd8",
+          "article_id": "art_83f1cdf14155f95e98bcea72",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T15:45:15Z",
+          "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Meta suggests this type of Muse-to-Muse communication could free people up to focus on other things, while the AI agents work together to coordinate logistics around tasks like scheduling pickups or adjusting travel plans."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4d8b5802e77acfbe15ed",
+      "title": "Are we in the middle of the next crypto war?",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-22T15:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-22T19:47:02Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8d6a36512b82b8477cd1",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e6753780044b27b9ca88"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e6753780044b27b9ca88",
+          "article_id": "art_9b477168eaddfa0822e2a0a3",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T15:00:00Z",
+          "title": "Are we in the middle of the next crypto war?",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Grubbs wrote in a blog post published December 8 that he felt that the “NSA could win the next Crypto War without firing a shot, all in the name of AI safety.” By that, he meant that the recent restrictions amounted to a naked power grab for the agency."
+        }
+      ]
+    },
     {
       "event_id": "evt_26081eb1e3ec2cb61176",
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
@@ -9,7 +337,7 @@
       "status": "reported",
       "published_at": "2026-12-22T13:33:18Z",
       "event_at": null,
-      "updated_at": "2026-12-22T13:33:24Z",
+      "updated_at": "2026-12-22T20:05:37Z",
       "material_update_at": null,
       "facts": [
         {
@@ -85,7 +413,7 @@
       "status": "reported",
       "published_at": "2026-12-22T10:00:00Z",
       "event_at": null,
-      "updated_at": null,
+      "updated_at": "2026-12-22T16:12:48Z",
       "material_update_at": null,
       "facts": [
         {
@@ -270,7 +598,7 @@
       "status": "reported",
       "published_at": "2026-12-21T21:44:38Z",
       "event_at": null,
-      "updated_at": null,
+      "updated_at": "2026-12-22T15:37:34Z",
       "material_update_at": null,
       "facts": [
         {
@@ -20605,71 +20933,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
-    },
-    {
-      "source_id": "deepmind",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
+    },
+    {
+      "source_id": "deepmind",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 1,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -20677,23 +21005,23 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -20701,7 +21029,7 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "unavailable",
       "detail": "response exceeds the size limit",
       "collected": 0,
@@ -20709,15 +21037,15 @@
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -20725,159 +21053,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
-    },
-    {
-      "source_id": "stanford-hai",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
-      "status": "degraded",
-      "detail": "article title does not match the listing ×1",
-      "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
-    },
-    {
-      "source_id": "codex",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
-    },
-    {
-      "source_id": "claude-code",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
-    },
-    {
-      "source_id": "cursor",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
-    },
-    {
-      "source_id": "github-copilot",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
-      "source_id": "windsurf-devin",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "source_id": "stanford-hai",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×1",
+      "collected": 0,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
+    },
+    {
+      "source_id": "codex",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
-      "source_id": "nvidia",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "source_id": "claude-code",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
-      "source_id": "amd",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "source_id": "cursor",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
-      "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
-    },
-    {
-      "source_id": "aws",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 7,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
-    },
-    {
-      "source_id": "azure",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "source_id": "github-copilot",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
+    },
+    {
+      "source_id": "windsurf-devin",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
+    },
+    {
+      "source_id": "nvidia",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
+    },
+    {
+      "source_id": "amd",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
+    },
+    {
+      "source_id": "google-cloud-tpu",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
+    },
+    {
+      "source_id": "aws",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 4,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
+    },
+    {
+      "source_id": "azure",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -20885,7 +21213,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -20893,7 +21221,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -20901,27 +21229,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "collected": 2,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-22T14:33:43.748308Z",
+      "checked_at": "2026-12-22T20:31:13.821054Z",
       "status": "ok",
       "detail": "",
-      "collected": 12,
-      "last_success_at": "2026-12-22T14:33:43.748308Z"
+      "collected": 6,
+      "last_success_at": "2026-12-22T20:31:13.821054Z"
     }
   ],
   "usage": {
