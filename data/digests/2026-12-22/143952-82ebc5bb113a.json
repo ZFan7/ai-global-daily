@@ -1,0 +1,644 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T06:39:52.252178+00:00",
+  "window_start": "2026-12-21T00:17:00+00:00",
+  "window_end": "2026-12-22T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "82ebc5bb113ae07cf0c6508af276a9d34b8365c4a30e9600187c5e1bfa084832",
+  "overview": [
+    "evt_37c09deab4f937965857",
+    "evt_11462102721d4ca17b26",
+    "evt_419d43a560b0fc04c471",
+    "evt_58f9615d839aa0038a18",
+    "evt_b9660b593025bd37d8f8"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_37c09deab4f937965857",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T19:01:49Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dccb51b546f97adf3962",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_7f4048995a72d0b41220"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_79251a5e618c4b6457db",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e0d230dca8c641f1a639"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7f4048995a72d0b41220",
+          "article_id": "art_5dd253c9fad53f4156b3fb59",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:01:49Z",
+          "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We are pleased to introduce the fifth generation of the AWS Elastic Fabric Adapter (EFA), built on the AWS Nitro System."
+        },
+        {
+          "evidence_id": "ev_e0d230dca8c641f1a639",
+          "article_id": "art_5dd253c9fad53f4156b3fb59",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:01:49Z",
+          "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "EFAv5 provides up to a 10x message rate improvement, a 4x throughput improvement, and a step change in latency compared to EFAv4."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_37c09deab4f937965857",
+        "title": "EFAv5 发布：AWS Nitro 上近十年的工程积累",
+        "summary": "AWS 宣布基于 AWS Nitro System 的第五代 Elastic Fabric Adapter（EFA）。AWS 报告称，与 EFAv4 相比，EFAv5 提供最高 10x 的消息速率提升、4x 的吞吐量提升，以及延迟上的阶跃式改善。",
+        "background": "EFA 是 AWS 的网络适配器，用于高性能计算场景；Nitro System 是其底层基础。上述性能数字为 AWS 自身报告，未经独立验证。",
+        "importance": "网络性能提升对分布式训练等高性能计算负载有潜在价值，但具体影响取决于实际工作负载。",
+        "score": 7,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_7f4048995a72d0b41220",
+          "ev_e0d230dca8c641f1a639"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_11462102721d4ca17b26",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T14:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7003c1bb09b36d0bd608",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_5a420b4b51ce109d5966"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_562d5e8b015075a28d4e",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_627700d084dafbfb921f"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5a420b4b51ce109d5966",
+          "article_id": "art_3c9afade59e15c89a67604ab",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "For Daybreak Blue customers: We’re inviting a larger set of individuals and companies to test GPT‑6 Astra and GPT‑6.1 Sol with fewer refusals as we prepare to expand access to our latest cyber-critical models."
+        },
+        {
+          "evidence_id": "ev_627700d084dafbfb921f",
+          "article_id": "art_3c9afade59e15c89a67604ab",
+          "source_id": "openai",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "GPT‑6.2 Cyber and GPT‑6.3 Astra substantially outperform past models on cybersecurity evaluations."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_11462102721d4ca17b26",
+        "title": "Daybreak 推出 GPT‑6.2 Cyber 与网络安全关键模型",
+        "summary": "OpenAI 表示，面向 Daybreak Blue 客户，正邀请更多个人与公司测试 GPT‑6 Astra 和 GPT‑6.1 Sol，并减少拒绝，为扩大最新网络安全关键模型的访问做准备。OpenAI 还报告，GPT‑6.2 Cyber 与 GPT‑6.3 Astra 在网络安全评估上大幅优于过往模型。",
+        "background": "Daybreak Blue 是 OpenAI 的安全合作项目；减少拒绝指放宽模型对相关请求的拒绝。性能比较为 OpenAI 自身报告，未经独立验证。",
+        "importance": "面向网络安全专业人员的模型访问调整，可能影响安全防御工作流，但评估结果需独立验证。",
+        "score": 7,
+        "category": "models",
+        "evidence_ids": [
+          "ev_5a420b4b51ce109d5966",
+          "ev_627700d084dafbfb921f"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_419d43a560b0fc04c471",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T22:00:36Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8bc2c75a01cebdaad3e0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_73d6ecd996d24a5ef242"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_15d926f88ffd7ae8bc32",
+          "kind": "availability",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_73d6ecd996d24a5ef242"
+          ],
+          "uncertainty": "已核实官方上线表述。地区、账户、价格和实际可用性以产品文档为准。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_73d6ecd996d24a5ef242",
+          "article_id": "art_f210ac39a3d175f1d3e40874",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T22:00:36Z",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_419d43a560b0fc04c471",
+        "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 登陆 GitHub Copilot",
+        "summary": "GitHub Copilot 宣布 Anthropic 最新的 Opus 与 Sonnet 模型 Claude Opus 5.6 和 Claude Sonnet 5.6 已在 GitHub Copilot 中正式可用。",
+        "background": "GitHub Copilot 是代码补全与编程助手工具；此次公告说明两款模型已在该工具中正式可用。",
+        "importance": "对使用 GitHub Copilot 的开发者而言，可直接选用 Anthropic 最新模型，影响面集中在编程助手用户。",
+        "score": 6,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_73d6ecd996d24a5ef242"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_faffd7e48d7a193d391c",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T21:35:40Z",
+      "event_at": null,
+      "updated_at": "2026-12-21T23:24:06Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_bc6bfd12f876e9f85e2d",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6c6ac16583b85c933570"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6c6ac16583b85c933570",
+          "article_id": "art_66b63f25964e89ff2227512e",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:35:40Z",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "OpenAI also said it plans to add more organizations to Daybreak Blue, its lower-tier security partnership program, and is loosening restrictions that have prevented security experts from using its models to bolster online defenses."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_faffd7e48d7a193d391c",
+        "title": "OpenAI 放宽面向网络安全专业人员的模型限制",
+        "summary": "据 TechCrunch 报道，OpenAI 表示计划将更多组织加入其较低层级的 Daybreak Blue 安全合作项目，并放宽此前阻止安全专家使用其模型加强网络防御的限制。",
+        "background": "Daybreak Blue 是 OpenAI 的安全合作项目；报道称相关限制正在放宽。",
+        "importance": "可能影响网络安全专业人员使用 OpenAI 模型的方式，但细节以媒体报道为准。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_6c6ac16583b85c933570"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_58f9615d839aa0038a18",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T21:20:55Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_10748e634e82be47101f",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_5c48698c7c0b0bef3d23"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_f91b8d10e7a7178cb4f7",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_161eb4200274b532d757"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5c48698c7c0b0bef3d23",
+          "article_id": "art_35b22862b4a6296debad1cfb",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:20:55Z",
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In November, we launched dataset generation in Amazon Bedrock AgentCore evaluation, now in public preview."
+        },
+        {
+          "evidence_id": "ev_161eb4200274b532d757",
+          "article_id": "art_35b22862b4a6296debad1cfb",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:20:55Z",
+          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "LLMaaJ allows for evaluation that is not purely deterministic and requires reasoning such as understanding the intent of queries and using context to judge aspects such as accuracy and tone."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_58f9615d839aa0038a18",
+        "title": "Amazon Bedrock AgentCore 评估支持用数据集生成校准 LLM 评审",
+        "summary": "AWS 表示，Amazon Bedrock AgentCore 评估中的数据集生成功能已推出并处于公开预览。AWS 还称，LLMaaJ 支持非纯确定性的评估，需要理解查询意图并利用上下文判断准确性和语气等方面。",
+        "background": "LLM 作为评审（LLMaaJ）用于需要推理的评估场景，而非仅依赖确定性规则；数据集生成功能处于公开预览，意味着可用范围与限制仍可能变化。",
+        "importance": "为智能体评估提供更贴近人类判断的校准方式，对构建和评估智能体的团队有实用价值，但公开预览阶段需注意限制。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_5c48698c7c0b0bef3d23",
+          "ev_161eb4200274b532d757"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_b9660b593025bd37d8f8",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T08:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_31989700fe3331d05dde",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_bd7ac82f027a5b63096c"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_3490a859f583542da797",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_3ff27e5149c7ca12afcc"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bd7ac82f027a5b63096c",
+          "article_id": "art_2f8ced8287dc5299d78b0747",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T08:00:00Z",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now live in Devin Desktop and Devin CLI, with a preview on Devin Cloud through January 4th, 2027 ."
+        },
+        {
+          "evidence_id": "ev_3ff27e5149c7ca12afcc",
+          "article_id": "art_2f8ced8287dc5299d78b0747",
+          "source_id": "windsurf-devin",
+          "url": "https://devin.ai/blog/claude-opus-5-6-sonnet-5-6",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T08:00:00Z",
+          "title": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin",
+          "source_name": "Windsurf / Devin Desktop",
+          "tier": "S",
+          "publisher": "cognition",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On FrontierCode 2.0 , our benchmark that evaluates models on real-world engineering tasks based on quality and mergeability, Opus 5.6 takes the top spot with a score of 57.6%, up from Opus 5.5’s 47.3%."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_b9660b593025bd37d8f8",
+        "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 在 Devin 上线",
+        "summary": "Devin 宣布 Claude Opus 5.6 与 Claude Sonnet 5.6 已在 Devin Desktop 和 Devin CLI 上线，并在 Devin Cloud 提供预览至 January 4th, 2027。Devin 还报告，在其 FrontierCode 2.0 基准上，Opus 5.6 以 57.6% 的得分居首，高于 Opus 5.5 的 47.3%。",
+        "background": "FrontierCode 2.0 是 Devin 用于评估真实工程任务质量与可合并性的基准；上述得分为 Devin 自身报告。",
+        "importance": "为 Devin 用户提供新模型选项，并给出厂商自报的基准对比，但需注意其来源。",
+        "score": 6,
+        "category": "coding",
+        "evidence_ids": [
+          "ev_bd7ac82f027a5b63096c",
+          "ev_3ff27e5149c7ca12afcc"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_0e076b87b842af488c73",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-21T21:55:48Z",
+      "event_at": null,
+      "updated_at": "2026-12-22T02:01:51Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8f431db8e8aa068af4f8",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_778e87426af29af1d2b5"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        },
+        {
+          "fact_id": "fact_bc2598c8cf5875679f55",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_07c9d6b1838b9d277702"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_778e87426af29af1d2b5",
+          "article_id": "art_d6a857fefe9d04c76ddcd1bc",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T21:55:48Z",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+        },
+        {
+          "evidence_id": "ev_07c9d6b1838b9d277702",
+          "article_id": "art_d6a857fefe9d04c76ddcd1bc",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+          "fetched_at": "2026-12-22T06:34:14.142203Z",
+          "published_at": "2026-12-21T21:55:48Z",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but also for cashing in on the crises of their own making."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_0e076b87b842af488c73",
+        "title": "微软 CEO 批评 AI 实验室制造网络安全危机又从中获利",
+        "summary": "据 TechCrunch 报道，Nadella 在个人博客文章中批评 AI 实验室不仅制造了当前局面，还从自己制造的危机中获利。",
+        "background": "该内容为媒体报道的 Nadella 个人观点，属于行业评论。",
+        "importance": "反映行业高层对 AI 与网络安全关系的公开批评，可能影响相关讨论，但不构成技术进展。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_778e87426af29af1d2b5",
+          "ev_07c9d6b1838b9d277702"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_ca349485a3cbfd3a2508",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T19:58:28Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e876fea80aad0f99d722",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_6dcbad48223bb7c970b1"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_6dcbad48223bb7c970b1",
+          "article_id": "art_708bcd28bf9e0c8de4dfe506",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+          "fetched_at": "2026-12-21T23:47:49.337908Z",
+          "published_at": "2026-12-21T19:58:28Z",
+          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Today, we’re announcing Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon Bedrock and Claude Platform on AWS ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_ca349485a3cbfd3a2508",
+        "title": "AWS 推出 Claude Opus 5.6 与 Claude Sonnet 5.6",
+        "summary": "AWS 宣布 Claude Opus 5.6 和 Claude Sonnet 5.6 登陆 Amazon Bedrock 与 Claude Platform on AWS。",
+        "background": "Amazon Bedrock 是 AWS 的模型托管服务，Claude Platform on AWS 是 AWS 上的 Claude 平台；公告仅说明两款模型已在这些平台推出。",
+        "importance": "为 AWS 上的模型用户提供 Anthropic 最新模型选项，属于平台可用性更新。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_6dcbad48223bb7c970b1"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_a2f99e4950cb515ec819",
+      "title": "Introducing OpenAI Voyager",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-21T14:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_dc59ab08e18d5a32cd4c",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_e55442827b0e57c04735"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_d28c2d930a6831033472",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f1cbe03313dbde02654e"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e55442827b0e57c04735",
+          "article_id": "art_b285b7b2d59b1061f852f6d6",
+          "source_id": "openai",
+          "url": "https://openai.com/index/voyager/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "Introducing OpenAI Voyager",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We’re introducing OpenAI Voyager, a new program that brings companies and research organizations closer to the AI frontier."
+        },
+        {
+          "evidence_id": "ev_f1cbe03313dbde02654e",
+          "article_id": "art_b285b7b2d59b1061f852f6d6",
+          "source_id": "openai",
+          "url": "https://openai.com/index/voyager/",
+          "fetched_at": "2026-12-21T17:09:22.854025Z",
+          "published_at": "2026-12-21T14:00:00Z",
+          "title": "Introducing OpenAI Voyager",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The goal was to outperform an out-of-order RISC-V reference core while staying within a fixed limit on chip area."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_a2f99e4950cb515ec819",
+        "title": "OpenAI 推出 OpenAI Voyager",
+        "summary": "OpenAI 介绍 OpenAI Voyager，称这是一个让公司与研究机构更接近 AI 前沿的项目。OpenAI 还报告，其目标是超越一个乱序 RISC-V 参考核心，同时保持在固定的芯片面积限制内。",
+        "background": "RISC-V 是开放指令集架构；乱序执行是处理器设计方式。上述目标为 OpenAI 自身描述，未提供结果数据。",
+        "importance": "项目定位面向企业与研究机构，但证据未说明具体成果或可用范围。",
+        "score": 5,
+        "category": "models",
+        "evidence_ids": [
+          "ev_e55442827b0e57c04735",
+          "ev_f1cbe03313dbde02654e"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "Claude Opus 5.6 与 Claude Sonnet 5.6 同时出现在 GitHub Copilot、AWS 和 Devin 的公告中，显示多平台同步上线，但各平台可用范围不同。",
+      "event_ids": [
+        "evt_419d43a560b0fc04c471",
+        "evt_ca349485a3cbfd3a2508",
+        "evt_b9660b593025bd37d8f8"
+      ]
+    },
+    {
+      "text": "网络安全相关模型访问调整同时出现在 OpenAI 公告与媒体报道中，但性能比较为厂商自报，需独立验证。",
+      "event_ids": [
+        "evt_11462102721d4ca17b26",
+        "evt_faffd7e48d7a193d391c"
+      ]
+    }
+  ],
+  "version": "143952-82ebc5bb113a"
+}
