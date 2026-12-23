@@ -1,7 +1,273 @@
 {
-  "updated_at": "2026-12-23T14:51:12.578919Z",
-  "collected_at": "2026-12-23T14:51:12.578919Z",
+  "updated_at": "2026-12-23T20:35:55.439728Z",
+  "collected_at": "2026-12-23T20:35:55.439728Z",
   "articles": [
+    {
+      "event_id": "evt_18050190a9dc9513b339",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-23T18:51:10Z",
+      "event_at": null,
+      "updated_at": "2026-12-23T19:03:56Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_2cb162e9edd1f49ae76b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_1a3f0e7c3e9ff05f380e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1a3f0e7c3e9ff05f380e",
+          "article_id": "art_0b064ee74d93b6c6daa4537c",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "fetched_at": "2026-12-23T20:35:55.439728Z",
+          "published_at": "2026-12-23T18:51:10Z",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_65ead769f3144ca08b6f",
+      "title": "“Avoid Americanisms”: Drowning in AI complaints, UK judge suggests better prompts",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-23T18:30:32Z",
+      "event_at": null,
+      "updated_at": "2026-12-23T18:31:37Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b57d0e46e4f5a64f7cc7",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ca64271b35ca1eee0126"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ca64271b35ca1eee0126",
+          "article_id": "art_0c03e5f7c0aca42bceb1201d",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "fetched_at": "2026-12-23T20:35:55.439728Z",
+          "published_at": "2026-12-23T18:30:32Z",
+          "title": "“Avoid Americanisms”: Drowning in AI complaints, UK judge suggests better prompts",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like “putting treacle rather than oil into a machine.”"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_67883dd8ed65c05a190a",
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-23T17:22:03Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d89623311930bbadcf9f",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_934bb11f4358660f2086"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_934bb11f4358660f2086",
+          "article_id": "art_f3dfeb78785951eb6d0c7e08",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "fetched_at": "2026-12-23T20:35:55.439728Z",
+          "published_at": "2026-12-23T17:22:03Z",
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Left as is, the export curbs could deepen a chip crunch in 2027, impacting consumers and companies globally, analysts forecasted, and further delaying shipments of popular consumer products."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_a664ddbcd5904c096075",
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-23T17:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_41216c41e8730ba5b831",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_f46ed485525d9c067922"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f46ed485525d9c067922",
+          "article_id": "art_77dd9fc472c299888e829459",
+          "source_id": "mit-technology-review",
+          "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+          "fetched_at": "2026-12-23T20:35:55.439728Z",
+          "published_at": "2026-12-23T17:00:00Z",
+          "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+          "source_name": "MIT Technology Review",
+          "tier": "A",
+          "publisher": "mit-technology-review",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In Southern California, local policing agencies along the border said they routinely review other surveillance video in death investigations but rarely if ever see footage from the border towers; some said they had never even requested it."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_36946599e24636ab847c",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-23T16:43:29Z",
+      "event_at": null,
+      "updated_at": "2026-12-23T16:43:38Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_030cc8cb6e023d0ee358",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_523ba7a25301f536ccce"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_523ba7a25301f536ccce",
+          "article_id": "art_97f29dd5695c59fe0b20fd0c",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "fetched_at": "2026-12-23T20:35:55.439728Z",
+          "published_at": "2026-12-23T16:43:29Z",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Internet infrastructure provider Cloudflare says that calls to its cyberattack response team have increased by 3,000% since December 1, as hackers increasingly use autonomous AI tools to carry out their attacks."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6d4bf1a351617a6f1ad8",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-23T16:21:50Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3fac0f055f918715d8bc",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_a91901db8c0e1244d9d8"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a91901db8c0e1244d9d8",
+          "article_id": "art_172b42babdbafe5f92a161d9",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+          "fetched_at": "2026-12-23T20:35:55.439728Z",
+          "published_at": "2026-12-23T16:21:50Z",
+          "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "When you centralize your dashboards in AWS Quick , your users don’t see the data pipelines."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_6a84690a62a13b27317d",
+      "title": "US AI regulations, from principles to (a lack of) actions",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-23T16:01:07Z",
+      "event_at": null,
+      "updated_at": "2026-12-23T16:11:08Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_aa0a3ca1332d6000f374",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_5b60f7ff461c81d719af"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5b60f7ff461c81d719af",
+          "article_id": "art_427fda9871f4f408903be60d",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+          "fetched_at": "2026-12-23T20:35:55.439728Z",
+          "published_at": "2026-12-23T16:01:07Z",
+          "title": "US AI regulations, from principles to (a lack of) actions",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Many people have developed a sense of learned helplessness about AI regulation given the lack of action so far, but the discussion reminded us that things could be very different if we develop the political will to drive change."
+        }
+      ]
+    },
     {
       "event_id": "evt_c45a4160694656275b2a",
       "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
@@ -337,6 +603,44 @@
           "article_kind": "preprint",
           "extraction_status": "full",
           "excerpt": "Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against whether the concept is true."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_40ad20547a184b240204",
+      "title": "Animating worlds",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-23T00:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0b9c76e623553754610a",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_db01c44428d506fbb108"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_db01c44428d506fbb108",
+          "article_id": "art_8c6187c1440573c83208f2e8",
+          "source_id": "openai",
+          "url": "https://openai.com/index/animating-worlds/",
+          "fetched_at": "2026-12-23T20:35:55.439728Z",
+          "published_at": "2026-12-23T00:00:00Z",
+          "title": "Animating worlds",
+          "source_name": "OpenAI",
+          "tier": "S",
+          "publisher": "openai",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Advances in coding and tool use have made it possible for these models to build and animate entire worlds, while giving artists precise control over everything from the lighting of a scene to the timing of a character’s smile."
         }
       ]
     },
@@ -21571,71 +21875,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "collected": 1,
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -21643,15 +21947,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -21659,7 +21963,7 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -21667,23 +21971,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -21691,159 +21995,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "collected": 1,
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
-      "collected": 7,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "collected": 5,
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
-      "status": "ok",
-      "detail": "",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "status": "degraded",
+      "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -21851,7 +22155,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -21859,7 +22163,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -21867,27 +22171,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "collected": 2,
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "collected": 3,
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-23T14:51:12.578919Z",
+      "checked_at": "2026-12-23T20:35:55.439728Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-23T14:51:12.578919Z"
+      "collected": 4,
+      "last_success_at": "2026-12-23T20:35:55.439728Z"
     }
   ],
   "usage": {
