@@ -1,0 +1,478 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:54:50.470680+00:00",
+  "window_start": "2026-12-22T00:17:00+00:00",
+  "window_end": "2026-12-23T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "bac6aaea7bab3e8e21535b8241c317d1cbc573e42d72a1aeddc85ad02d217738",
+  "overview": [
+    "evt_e7b47657cfb6cf7c1b83",
+    "evt_a86afcb7c5caa6dad4a5",
+    "evt_87eed741be08c13feef1",
+    "evt_528e6c74684ad69c7a8a",
+    "evt_13b5cee0a591d84b953c"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_e7b47657cfb6cf7c1b83",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T23:26:22Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_54fcdaad78dde5714279",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_98d47c9ad7d871f63af6"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_1296550a8e9e5451f039",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d7e2c45fd53fe16e18b9"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_98d47c9ad7d871f63af6",
+          "article_id": "art_e702e41132f0761dbd82e24a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "fetched_at": "2026-12-23T00:42:32.702641Z",
+          "published_at": "2026-12-22T23:26:22Z",
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "With AgentCore optimization recommendations (a capability of Amazon Bedrock AgentCore), we improved the agent’s system prompt from traces in AgentCore observability, without any training."
+        },
+        {
+          "evidence_id": "ev_d7e2c45fd53fe16e18b9",
+          "article_id": "art_e702e41132f0761dbd82e24a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+          "fetched_at": "2026-12-23T00:42:32.702641Z",
+          "published_at": "2026-12-22T23:26:22Z",
+          "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we show the three steps that Zuora took, starting with a replayable mock environment built from production traces."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_e7b47657cfb6cf7c1b83",
+        "title": "Zuora 闭合代理优化循环：用生产追踪进行代理强化学习，结合 Amazon Bedrock AgentCore 与 Amazon SageMaker AI",
+        "summary": "AWS 介绍 Zuora 使用 AgentCore optimization recommendations（Amazon Bedrock AgentCore 的一项能力），基于 AgentCore observability 中的追踪改进代理系统提示，无需训练。作者报告称，Zuora 采取三个步骤，首先是从生产追踪构建可重放的模拟环境。",
+        "background": "代理强化学习指利用运行追踪改进代理行为；AgentCore optimization recommendations 用于基于追踪优化系统提示，可重放模拟环境用于复现生产场景。",
+        "importance": "展示了从生产追踪到代理优化的闭环实践，对代理运维有参考价值，但结果仅为作者报告。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_98d47c9ad7d871f63af6",
+          "ev_d7e2c45fd53fe16e18b9"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_a86afcb7c5caa6dad4a5",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T22:45:37Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1ecbb609b7ad2e6c1fbb",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_29079fa66a3f74892708"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_d4f3bcb4b306040b2a67",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_6758b8b15e44e92af3cb"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_29079fa66a3f74892708",
+          "article_id": "art_3a8ca996351b14524ff04f5a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+          "fetched_at": "2026-12-23T00:42:32.702641Z",
+          "published_at": "2026-12-22T22:45:37Z",
+          "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "You deploy a self-correcting Text-to-SQL agent built with the Strands Agents SDK and Amazon Bedrock, and host it on Amazon Bedrock AgentCore runtime , a capability of Amazon Bedrock AgentCore, with traces in AgentCore observability."
+        },
+        {
+          "evidence_id": "ev_6758b8b15e44e92af3cb",
+          "article_id": "art_3a8ca996351b14524ff04f5a",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+          "fetched_at": "2026-12-23T00:42:32.702641Z",
+          "published_at": "2026-12-22T22:45:37Z",
+          "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The cache serves a near-exact repeat directly in about 170 ms with the model bypassed entirely (about 85 times faster than the same question without the cache, measured on our eight-question benchmark described in Results and evaluation)."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_a86afcb7c5caa6dad4a5",
+        "title": "在 Amazon Bedrock 上构建带语义缓存的自纠正 Text-to-SQL 代理",
+        "summary": "AWS 介绍使用 Strands Agents SDK 和 Amazon Bedrock 部署自纠正 Text-to-SQL 代理，并托管在 Amazon Bedrock AgentCore runtime，通过 AgentCore observability 查看追踪。作者报告称，在其八题基准测试中，缓存对近乎完全重复的问题可直接返回，耗时约 170 ms，完全绕过模型，比无缓存时快约 85 倍。",
+        "background": "Text-to-SQL 代理将自然语言问题转为 SQL 查询；语义缓存用于复用相似查询结果，自纠正指代理在出错时尝试修正。上述性能数字为作者在其基准测试中的报告。",
+        "importance": "语义缓存与自纠正机制对降低查询延迟有实用价值，但性能结论仅来自作者的小规模基准。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_29079fa66a3f74892708",
+          "ev_6758b8b15e44e92af3cb"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_87eed741be08c13feef1",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T21:40:14Z",
+      "event_at": null,
+      "updated_at": "2026-12-22T21:40:59Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_13a92e4d4c9cef2790d8",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_cbcf0baf35dcaa6d1ea6"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_cbcf0baf35dcaa6d1ea6",
+          "article_id": "art_8045730627f53b74f167f65b",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-23T00:42:32.702641Z",
+          "published_at": "2026-12-22T21:40:14Z",
+          "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "To enforce those rules, you first turn them into policies for AgentCore policy , a capability of Amazon Bedrock AgentCore that evaluates them against the tool calls that an agent makes through the AgentCore gateway ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_87eed741be08c13feef1",
+        "title": "在编码代理中为 Amazon Bedrock AgentCore 编写 Dogwood 策略",
+        "summary": "AWS 介绍如何将规则转化为 AgentCore policy 策略，由该能力针对代理通过 AgentCore gateway 发起的工具调用进行评估。",
+        "background": "AgentCore policy 是 Amazon Bedrock AgentCore 的一项能力，用于在代理调用工具时执行策略检查；Dogwood 是文中提到的策略编写方式。",
+        "importance": "为代理工具调用提供策略约束，对构建受控代理的开发者有实用价值。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_cbcf0baf35dcaa6d1ea6"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_528e6c74684ad69c7a8a",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T19:42:53Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_282e30b602b0c07ceb28",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_92a10d13595d548df1c7"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_92a10d13595d548df1c7",
+          "article_id": "art_9f7bf1184d471a426da73671",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T19:42:53Z",
+          "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This report describes a joint AWS–SAP engagement in which we post-trained and evaluated Amazon Nova 2 Lite in two different settings that public corpora cover only sparsely, corresponding to two distinct categories of “low resource.” The first is a genuinely low-resource languag…"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_528e6c74684ad69c7a8a",
+        "title": "SAP 如何用 Amazon Nova Forge 对 Amazon Nova 进行 ABAP 与专有企业代码的后训练",
+        "summary": "AWS 报告介绍一项 AWS 与 SAP 的合作，对 Amazon Nova 2 Lite 在两个公共语料覆盖稀疏的场景中进行后训练与评估，其中一个场景是真正的低资源语言。",
+        "background": "后训练指在基础模型上针对特定领域数据继续训练；ABAP 是 SAP 的企业编程语言，该报告关注公共语料覆盖不足的专有企业代码与低资源语言场景。",
+        "importance": "对企业专有代码与低资源语言场景的模型适配有参考意义，但报告未给出可独立核实的性能结论。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_92a10d13595d548df1c7"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_13b5cee0a591d84b953c",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T23:03:22Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3f73b9b3a0944175c240",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d2208d8e20a13ee1c9be"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d2208d8e20a13ee1c9be",
+          "article_id": "art_cf7617b3e5053b3a3b3778dc",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+          "fetched_at": "2026-12-23T00:42:32.702641Z",
+          "published_at": "2026-12-22T23:03:22Z",
+          "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we walk through how Nice One moved from a traditional keyword search to AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_13b5cee0a591d84b953c",
+        "title": "从关键词到意图：Nice One 如何在 Amazon Bedrock 上构建 AI 驱动的阿拉伯语商品搜索",
+        "summary": "AWS 发布文章，介绍 Nice One 如何从传统关键词搜索转向基于 Amazon Bedrock 和 Amazon OpenSearch Service 的 AI 语义搜索。",
+        "background": "语义搜索通过理解查询意图而非仅匹配关键词来检索商品；该文以阿拉伯语商品搜索为案例，涉及 Amazon Bedrock 与 Amazon OpenSearch Service。",
+        "importance": "对多语言电商搜索的工程实践有参考价值，但属于单一客户案例分享。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_d2208d8e20a13ee1c9be"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_ee5f23a083fd61ad192f",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-22T17:20:26Z",
+      "event_at": null,
+      "updated_at": "2026-12-22T18:27:50Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_3aefcddafdb75ea8129b",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_0b81fed795b074b64bc9"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_0b81fed795b074b64bc9",
+          "article_id": "art_71c683c4ef2f7c32c37b0b68",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T17:20:26Z",
+          "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "This week, Congress unanimously passed a sweeping package of AI chip export controls that threaten to scramble Donald Trump’s trade truce with China."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_ee5f23a083fd61ad192f",
+        "title": "国会刚让特朗普维持对华贸易休战变得更加困难",
+        "summary": "据 Ars Technica 报道，国会本周一致通过一揽子 AI 芯片出口管制措施，可能打乱特朗普与中国的贸易休战。",
+        "background": "该报道涉及 AI 芯片出口管制立法及其对贸易关系的影响；报道未提供具体条款细节。",
+        "importance": "出口管制可能影响 AI 芯片供应链，但报道信息有限，影响尚待观察。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_0b81fed795b074b64bc9"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_963be41c50d90e00dcc6",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-22T16:41:50Z",
+      "event_at": null,
+      "updated_at": "2026-12-22T18:23:31Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9326edad0e99a0b2e1af",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_b24f7f11be89caa3696b"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b24f7f11be89caa3696b",
+          "article_id": "art_4f28525cabac4d26b0283162",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "fetched_at": "2026-12-22T20:31:13.821054Z",
+          "published_at": "2026-12-22T16:41:50Z",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Cognition, the applied AI lab now valued at $78 billion , is bringing its AI coding assistant Devin to the iPhone and iPad."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_963be41c50d90e00dcc6",
+        "title": "Cognition 将其 AI 编码代理 Devin 带到 iPhone 和 iPad",
+        "summary": "据 TechCrunch 报道，Cognition 正将其 AI 编码助手 Devin 引入 iPhone 和 iPad；报道称该公司估值达 $78 billion。",
+        "background": "Devin 是 Cognition 的 AI 编码代理；该报道仅说明移动端扩展，未提供功能细节或上线范围。",
+        "importance": "移动端可用性可能提升编码代理的使用便利性，但报道信息有限。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_b24f7f11be89caa3696b"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_cb98d43d4a13ab0b13ae",
+      "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-22T10:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f3b5dcf7d4a24804b875",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_ddc8930f613d1a05bf1b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ddc8930f613d1a05bf1b",
+          "article_id": "art_253530a76ce893de8e0cbb58",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+          "fetched_at": "2026-12-22T14:33:43.748308Z",
+          "published_at": "2026-12-22T10:00:00Z",
+          "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The AI models learn how frequent ramp-ups and restarts degrade materials in the device over time and how to balance that degradation with factors like electricity prices and production demand."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_cb98d43d4a13ab0b13ae",
+        "title": "MIT 工程师用 AI 减少绿氢生产中的磨损",
+        "summary": "MIT 新闻称，AI 模型学习设备中频繁升载和重启如何随时间导致材料退化，并学习如何在退化与电价、生产需求等因素之间取得平衡。",
+        "background": "绿氢生产设备在频繁升载和重启时可能加速材料退化；该研究用 AI 模型学习退化规律并权衡运行因素。",
+        "importance": "将 AI 用于能源设备运维具有潜在应用价值，但公告未提供量化效果。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_ddc8930f613d1a05bf1b"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "多篇 AWS 文章围绕 Amazon Bedrock AgentCore 的追踪、策略与运行时能力展开，显示代理可观测性与治理是当前工程关注点。",
+      "event_ids": [
+        "evt_e7b47657cfb6cf7c1b83",
+        "evt_a86afcb7c5caa6dad4a5",
+        "evt_87eed741be08c13feef1"
+      ]
+    }
+  ],
+  "version": "135450-bac6aaea7bab"
+}
