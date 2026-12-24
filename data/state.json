@@ -1,7 +1,159 @@
 {
-  "updated_at": "2026-12-24T15:04:49.861758Z",
-  "collected_at": "2026-12-24T15:04:49.861758Z",
+  "updated_at": "2026-12-24T20:36:15.372477Z",
+  "collected_at": "2026-12-24T20:36:15.372477Z",
   "articles": [
+    {
+      "event_id": "evt_bf097ae2e920382f811a",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "category": "coding",
+      "status": "verified_primary",
+      "published_at": "2026-12-24T19:35:18Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_745b7a4232c24b50dadc",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_38773f360778de66a156"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_38773f360778de66a156",
+          "article_id": "art_9e2b77cc67b95ab3652b718c",
+          "source_id": "github-copilot",
+          "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+          "fetched_at": "2026-12-24T20:36:15.372477Z",
+          "published_at": "2026-12-24T19:35:18Z",
+          "title": "Automations cron trigger and more in Copilot for JetBrains",
+          "source_name": "GitHub Changelog / Copilot",
+          "tier": "S",
+          "publisher": "microsoft",
+          "article_kind": "changelog",
+          "extraction_status": "full",
+          "excerpt": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e582b9a69ef62c69fb2f",
+      "title": "MIT at COP31: Progress beyond the negotiating table",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-24T16:40:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_662b6070f336b1ed53d4",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_30f1451c628ffbb53d09"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_30f1451c628ffbb53d09",
+          "article_id": "art_a5cd8b4c35bb8569ebfeef6b",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+          "fetched_at": "2026-12-24T20:36:15.372477Z",
+          "published_at": "2026-12-24T16:40:00Z",
+          "title": "MIT at COP31: Progress beyond the negotiating table",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "However, progress was made on several fronts, some with members of the MIT delegation in the lead."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_38cd5340557b5ef2899d",
+      "title": "Why tech made us feel insane this year",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-24T16:01:28Z",
+      "event_at": null,
+      "updated_at": "2026-12-24T16:01:36Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5cd63437f038a64b0a23",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e818e6c31a868d5e81c4"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e818e6c31a868d5e81c4",
+          "article_id": "art_7d4a715e87ef99d0d05d8d67",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "fetched_at": "2026-12-24T20:36:15.372477Z",
+          "published_at": "2026-12-24T16:01:28Z",
+          "title": "Why tech made us feel insane this year",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Last year, we watched as AI got better and the tech oligarchy became further intertwined with the White House — but it was also a year when Elon Musk made his own AI anime waifu , Bryan Johnson livestreamed his shrooms trip , and Sam Altman used olive oil wrong ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_06248a117b42bae09c7c",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-24T15:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_8e7d22ea9a5ffe6f8881",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_54b07a7c64f5c08aed8f"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_54b07a7c64f5c08aed8f",
+          "article_id": "art_ffc4db7543a2a95299df3efb",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "fetched_at": "2026-12-24T20:36:15.372477Z",
+          "published_at": "2026-12-24T15:00:00Z",
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Things , a popular to-do app and Apple’s 2026 Mac App of the Year , is opening its doors to AI assistants."
+        }
+      ]
+    },
     {
       "event_id": "evt_2bf59c87a09dc53fe9fc",
       "title": "AI is giving people an extreme case of future shock",
@@ -22413,71 +22565,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -22485,15 +22637,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -22501,7 +22653,7 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -22509,23 +22661,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -22533,159 +22685,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "collected": 1,
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "collected": 1,
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "collected": 3,
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -22693,7 +22845,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -22701,7 +22853,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -22709,27 +22861,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "collected": 1,
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "collected": 0,
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-24T15:04:49.861758Z",
+      "checked_at": "2026-12-24T20:36:15.372477Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-24T15:04:49.861758Z"
+      "collected": 3,
+      "last_success_at": "2026-12-24T20:36:15.372477Z"
     }
   ],
   "usage": {
