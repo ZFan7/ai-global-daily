@@ -1,7 +1,307 @@
 {
-  "updated_at": "2026-12-24T00:46:45.297517Z",
-  "collected_at": "2026-12-24T00:46:45.297517Z",
+  "updated_at": "2026-12-24T05:57:59.441839Z",
+  "collected_at": "2026-12-24T05:57:59.441839Z",
   "articles": [
+    {
+      "event_id": "evt_1f201bbbb1af08068cf8",
+      "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-24T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0c57e4288c7906d32033",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_9eeb936e6c521e025472"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_51391c0d5a33c0c9036c",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_ce3a548307ab4b6b74a6"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9eeb936e6c521e025472",
+          "article_id": "art_e77fdd8fbc109a5f82ff66f9",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.37792",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T05:00:00Z",
+          "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached."
+        },
+        {
+          "evidence_id": "ev_ce3a548307ab4b6b74a6",
+          "article_id": "art_e77fdd8fbc109a5f82ff66f9",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.37792",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T05:00:00Z",
+          "title": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Experiments with larger models and additional training data also yield higher full-episode success."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_2d07acd4140a738f4ecc",
+      "title": "(Why) Are AI Models Dishonest?",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-24T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_70cec9bdee15a81f2bb8",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_337a19ee4e2f17d766e9"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_4a3ada93bfb3b255ff00",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_ddb0501866c66b209804"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_337a19ee4e2f17d766e9",
+          "article_id": "art_f3bc297e3678b810eca16416",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.37768",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T05:00:00Z",
+          "title": "(Why) Are AI Models Dishonest?",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so."
+        },
+        {
+          "evidence_id": "ev_ddb0501866c66b209804",
+          "article_id": "art_f3bc297e3678b810eca16416",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.37768",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T05:00:00Z",
+          "title": "(Why) Are AI Models Dishonest?",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_66762d771d49bf38c2bc",
+      "title": "Decision Assistants",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-24T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_34767de6e7ae9cf24e09",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_205866539955f341cdff"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_205866539955f341cdff",
+          "article_id": "art_11293d62af0856a6a8933f29",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.37771",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T05:00:00Z",
+          "title": "Decision Assistants",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_d5968ec522c9e962d7ac",
+      "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-24T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_1ad57de6337d4c40a8f8",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_a4614ff21914a99187b2"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_a4614ff21914a99187b2",
+          "article_id": "art_837e819fade1e81d1b4e9d1b",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.37772",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T05:00:00Z",
+          "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Animals remember where they found water and return when thirsty."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_fa5be20bd23a9eb7d9ea",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-24T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_aefb9fa8abb29d80c69d",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_af7a410c18bc639a3caf"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_2c8dc20a7be31af3f9c2",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_dfc76744bdbcadd5ef2e"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_af7a410c18bc639a3caf",
+          "article_id": "art_edec36c9bc01306682b61688",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.37838",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T05:00:00Z",
+          "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "AI agents are increasingly used for complex, real-world engineering work."
+        },
+        {
+          "evidence_id": "ev_dfc76744bdbcadd5ef2e",
+          "article_id": "art_edec36c9bc01306682b61688",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.37838",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T05:00:00Z",
+          "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_b194241b93ca5dc11c8c",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-24T01:38:04Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_eeb2e0b6b6489f253fc3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_352f2d2dae40fbd8bd06"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_352f2d2dae40fbd8bd06",
+          "article_id": "art_99bfe6a1aca0fd4c5ac0dd5c",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-24T01:38:04Z",
+          "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In June 2026, we announced support for Amazon Bedrock Guardrails in AgentCore policy, a capability of Amazon Bedrock AgentCore and pre-announced support for third-party guardrail providers ."
+        }
+      ]
+    },
     {
       "event_id": "evt_45744c5619ea647ed69e",
       "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
@@ -147,7 +447,7 @@
       "status": "reported",
       "published_at": "2026-12-23T18:51:10Z",
       "event_at": null,
-      "updated_at": "2026-12-23T21:55:46Z",
+      "updated_at": "2026-12-24T04:18:11Z",
       "material_update_at": null,
       "facts": [
         {
@@ -156,6 +456,15 @@
           "status": "reported",
           "evidence_ids": [
             "ev_1a3f0e7c3e9ff05f380e"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        },
+        {
+          "fact_id": "fact_e9d5a9271165be178140",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_7e9604fc4923e5e30381"
           ],
           "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
         }
@@ -175,6 +484,21 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "Anthropic, the first publicly-traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company."
+        },
+        {
+          "evidence_id": "ev_7e9604fc4923e5e30381",
+          "article_id": "art_0b064ee74d93b6c6daa4537c",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-23T18:51:10Z",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Anthropic, the first publicly traded AI frontier lab, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the company."
         }
       ]
     },
@@ -213,6 +537,44 @@
           "article_kind": "news",
           "extraction_status": "full",
           "excerpt": "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like “putting treacle rather than oil into a machine.”"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_86a9a8280ec97a8a4e2a",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-23T18:12:10Z",
+      "event_at": null,
+      "updated_at": "2026-12-24T03:49:16Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_eda29bce1d3cb0b5d7b3",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_df9afebdff76589e19ea"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_df9afebdff76589e19ea",
+          "article_id": "art_1cc0345fc45a9f5e190ffebd",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "fetched_at": "2026-12-24T05:57:59.441839Z",
+          "published_at": "2026-12-23T18:12:10Z",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum."
         }
       ]
     },
@@ -299,7 +661,7 @@
       "status": "reported",
       "published_at": "2026-12-23T16:43:29Z",
       "event_at": null,
-      "updated_at": "2026-12-23T16:43:38Z",
+      "updated_at": "2026-12-24T03:42:32Z",
       "material_update_at": null,
       "facts": [
         {
@@ -22013,71 +22375,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -22085,15 +22447,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -22101,7 +22463,7 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -22109,23 +22471,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -22133,159 +22495,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "collected": 4,
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -22293,7 +22655,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -22301,7 +22663,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -22309,27 +22671,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-24T00:46:45.297517Z",
+      "checked_at": "2026-12-24T05:57:59.441839Z",
       "status": "ok",
       "detail": "",
-      "collected": 3,
-      "last_success_at": "2026-12-24T00:46:45.297517Z"
+      "collected": 4,
+      "last_success_at": "2026-12-24T05:57:59.441839Z"
     }
   ],
   "usage": {
@@ -22479,6 +22841,13 @@
       "prompt_tokens": 3084,
       "completion_tokens": 2730,
       "total_tokens": 5814
+    },
+    "2026-12-24": {
+      "date": "2026-12-24",
+      "requests": 1,
+      "prompt_tokens": 3367,
+      "completion_tokens": 2912,
+      "total_tokens": 6279
     }
   },
   "analysis_cache": {
@@ -24972,6 +25341,143 @@
       "category": "industry",
       "evidence_ids": [
         "ev_0b81fed795b074b64bc9"
+      ]
+    },
+    "e1ef243142cafeea41b07b32d8c4078afdecf6d34a0759ad3fc440c2fa69dec5": {
+      "event_id": "evt_07bc4571ab01c33f4b13",
+      "title": "基于专家分析训练的语言模型智能体可重建相干X射线衍射数据",
+      "summary": "一篇预印本论文报告，相干X射线衍射成像通常依赖专家引导的非凸相位恢复流程，每个数据集都需要仔细调整算法链和候选解；作者称，训练为语言模型智能体提供了判断力，使其通过从监督分析中提炼的技能和稳健流程达到专家结果。",
+      "background": "相干X射线衍射成像用于以纳米空间分辨率测绘晶体内部应变，其分析涉及非凸相位恢复，通常需要专家针对每个数据集调整算法链和候选解。该预印本探索用语言模型智能体承担这类专家判断。",
+      "importance": "若作者报告的结果可复现，可能减少科学数据分析对人工调参的依赖，但当前仅为预印本阶段。",
+      "score": 6,
+      "category": "research",
+      "evidence_ids": [
+        "ev_36eb7ffc0acb5b84414e",
+        "ev_386e1b74ff5b664b97a0"
+      ]
+    },
+    "36138a32e22a0c8c3270fcd830cb2490b5050f3eae79dec3c2127167dbc066de": {
+      "event_id": "evt_18050190a9dc9513b339",
+      "title": "Anthropic内部：AI智能体主导运营，人类努力追赶",
+      "summary": "据TechCrunch报道，援引员工和两名嵌入公司的独立研究者的报告，Anthropic由数万个智能体运营，而人类难以跟上。",
+      "background": "报道描述的是AI智能体在AI前沿实验室内部运营中的使用情况；相关说法来自媒体援引的员工和独立研究者报告。",
+      "importance": "该报道引发对AI实验室内部智能体规模化运营及人类监督能力的关注，但具体细节尚待独立核实。",
+      "score": 6,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_1a3f0e7c3e9ff05f380e",
+        "ev_7e9604fc4923e5e30381"
+      ]
+    },
+    "774587e86b76de0865d014aeec11e2db2f479edd0db11af1ad9529e5acc9e564": {
+      "event_id": "evt_45744c5619ea647ed69e",
+      "title": "HPE如何用AWS Quick构建多云财务管理",
+      "summary": "AWS方面表示，HPE通过在AWS Quick上构建AI驱动的语义层，使多云财务管理实现自助服务；HPE方面称，需要一种通过自然语言实现成本数据自助服务的方式，同时不牺牲准确性或业务单元之间的安全边界。",
+      "background": "语义层用于在数据与自然语言查询之间建立可理解的映射；该案例将其与AWS Quick结合，用于多云成本数据的自助查询。",
+      "importance": "展示了企业将自然语言自助分析用于多云成本管理的实践，对关注财务运营和AI分析落地的团队有参考价值。",
+      "score": 6,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_c64e4155775b1b4a7908",
+        "ev_075b585f4024d373ef6d"
+      ]
+    },
+    "d1ec878c7daab523af5446d939a18d6b3e950abc83c01f9717e985a22007f08e": {
+      "event_id": "evt_5949bac54d78185cab4f",
+      "title": "CSForge：面向计算机科学研究智能体的可验证环境自主构建",
+      "summary": "一篇预印本论文指出，基于LLM的智能体正越来越多地用于端到端计算机科学研究，进一步进展依赖可大规模构建的可靠环境；作者报告，CSForge可复现参考实验并构建可执行环境，检查其与源工件、报告发现及重复运行的一致性。",
+      "background": "计算机科学研究智能体的评估和改进需要可复现、可执行的环境；该预印本提出自动构建此类环境的方法，并以与源工件和重复运行的一致性作为检查。",
+      "importance": "若方法有效，可能为研究智能体提供可扩展的评估基础设施，但目前仅为预印本报告。",
+      "score": 6,
+      "category": "research",
+      "evidence_ids": [
+        "ev_08bb29afa9bb272fee08",
+        "ev_eaadf2ee9cef0e4cc093"
+      ]
+    },
+    "f95b017788524eb228251b4e84a7b30a9ad39d8f5fc4d36cd7207244b2fba9bd": {
+      "event_id": "evt_65ead769f3144ca08b6f",
+      "title": "“避免美式表达”：面对大量AI投诉，英国法官建议改进提示词",
+      "summary": "据Ars Technica报道，英格兰和威尔士就业法庭收到的AI生成投诉激增，法庭主席Barry Clarke法官称这种情况就像“往机器里倒糖浆而不是油”，并建议改进提示词。",
+      "background": "报道涉及AI生成内容进入就业法庭投诉流程后带来的处理压力，以及法官对提示词质量的建议。",
+      "importance": "反映了生成式AI在公共司法流程中的实际影响，但报道未提供可核实的规模数据。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_ca64271b35ca1eee0126"
+      ]
+    },
+    "9ae580fe606d246bc8254f9e68bc0df459f4f1731fecbd346c7dac90560a98e1": {
+      "event_id": "evt_67883dd8ed65c05a190a",
+      "title": "芯片短缺预计2027年加剧，特朗普警告“大规模贸易战”",
+      "summary": "据Ars Technica报道，分析师预测，若出口限制维持现状，可能加深2027年的芯片短缺，影响全球消费者和企业，并进一步推迟热门消费产品的发货；报道同时提到特朗普警告“大规模贸易战”。",
+      "background": "报道将出口限制与芯片供应紧张联系起来，并引述分析师对2027年供应和消费产品发货的预测。",
+      "importance": "芯片供应与出口政策可能影响广泛的消费电子和企业供应链，但相关影响属于分析师预测。",
+      "score": 7,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_934bb11f4358660f2086"
+      ]
+    },
+    "466785926ae2b66ccc89fc9f669a48cb096b2bb0f46562a4913355d61666e60f": {
+      "event_id": "evt_86a9a8280ec97a8a4e2a",
+      "title": "Palo Alto Networks将收购Terra Security以应对AI安全威胁",
+      "summary": "据TechCrunch报道，网络安全公司Palo Alto Networks表示将收购以色列初创公司Terra Security，交易金额未披露。",
+      "background": "报道将此次收购置于应对AI安全威胁的背景下，但未披露交易金额或Terra Security的具体技术细节。",
+      "importance": "大型安全厂商通过收购布局AI安全，可能影响相关安全产品市场，但交易细节有限。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_df9afebdff76589e19ea"
+      ]
+    },
+    "5a496748f403da6f88b244ffd9c37e30c02e44ccc9f424e196ab4a487baff43d": {
+      "event_id": "evt_adcbdfe5c874e4ea8fcd",
+      "title": "Sam Altman提议设立新联邦机构，称AI安全“需要联邦政府关注”",
+      "summary": "据TechCrunch报道，Sam Altman提议设立新的联邦机构，并称“模型现在在某些重要方面比人更聪明，这是一种质变，需要联邦政府的关注”。",
+      "background": "报道呈现的是Altman对AI安全治理的公开主张，涉及联邦政府层面的监管关注。",
+      "importance": "AI安全治理主张可能影响政策讨论，但目前仅为媒体报道的个人提议。",
+      "score": 6,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_ad65958a10ea99c1198b"
+      ]
+    },
+    "8f3c4f4ed58ded3f9aad3ab049dac2ebc17a26ec1343c851c41a3e81712d421d": {
+      "event_id": "evt_aea37afbe9b1a12c93d4",
+      "title": "重新思考世界模型：将中间结果转化为前提",
+      "summary": "一篇预印本论文探讨神经网络应如何组织计算，并以此审视世界模型的设计；作者报告，对中间命题进行干预的实验表明，机器会利用其生成的内容。",
+      "background": "世界模型是用于表征环境动态的模型；该预印本关注中间计算结果如何被组织为后续推理的前提，并通过干预实验检验其使用情况。",
+      "importance": "为世界模型的计算组织提供了一种研究视角，但结论来自预印本实验。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_80471f6dc9fc494d29b4",
+        "ev_6f9aacd51c6213b5caad"
+      ]
+    },
+    "846b4df0e056add05bbeefe4ac1cb1aecc26512d1ed500f842bcdcfbba800b90": {
+      "event_id": "evt_b04336cb5e86beb6754e",
+      "title": "兵棋推演中的人工智能与未来作战规划",
+      "summary": "一篇预印本论文指出，行动方案制定的自动化已相当成熟。",
+      "background": "该预印本讨论人工智能在兵棋推演和作战规划中的应用，并提到行动方案制定自动化的进展。",
+      "importance": "涉及军事规划自动化，但现有证据仅支持对行动方案制定自动化成熟度的概括判断。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_e915325146900519a624"
+      ]
+    },
+    "ab37f381d454245dc1c76790311c3cbd2b07a9784bf601b3194d64b5837d4ff8": {
+      "event_id": "evt_6d4bf1a351617a6f1ad8",
+      "title": "通过智能体BI迁移将仪表板集中到AWS Quick",
+      "summary": "AWS方面表示，当用户将仪表板集中到AWS Quick时，用户不会看到数据管道。",
+      "background": "该公告涉及将仪表板集中到AWS Quick，并以智能体BI迁移为背景；证据仅说明集中后用户不直接看到数据管道。",
+      "importance": "对需要整合BI仪表板的团队有潜在实用性，但公告未提供迁移能力或效果细节。",
+      "score": 4,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_a91901db8c0e1244d9d8"
       ]
     }
   }
