@@ -1,7 +1,145 @@
 {
-  "updated_at": "2026-12-23T20:35:55.439728Z",
-  "collected_at": "2026-12-23T20:35:55.439728Z",
+  "updated_at": "2026-12-24T00:46:45.297517Z",
+  "collected_at": "2026-12-24T00:46:45.297517Z",
   "articles": [
+    {
+      "event_id": "evt_45744c5619ea647ed69e",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-23T23:54:25Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_7e27d081700c5a5a92f1",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_c64e4155775b1b4a7908"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_71f6bd1240fd89f1d894",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_075b585f4024d373ef6d"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c64e4155775b1b4a7908",
+          "article_id": "art_6c60bc4d4c641e9d5e45bda8",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+          "fetched_at": "2026-12-24T00:46:45.297517Z",
+          "published_at": "2026-12-23T23:54:25Z",
+          "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "At HPE, we made multicloud financial management self-service by building an AI-powered semantic layer on AWS Quick ."
+        },
+        {
+          "evidence_id": "ev_075b585f4024d373ef6d",
+          "article_id": "art_6c60bc4d4c641e9d5e45bda8",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+          "fetched_at": "2026-12-24T00:46:45.297517Z",
+          "published_at": "2026-12-23T23:54:25Z",
+          "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "We needed a way to make cost data self-service through natural language, without sacrificing accuracy or security boundaries between business units."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_adcbdfe5c874e4ea8fcd",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-23T22:19:38Z",
+      "event_at": null,
+      "updated_at": "2026-12-23T22:19:44Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a01d6295d0338b9f4929",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_ad65958a10ea99c1198b"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ad65958a10ea99c1198b",
+          "article_id": "art_e9de73f7f78de208187020d7",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "fetched_at": "2026-12-24T00:46:45.297517Z",
+          "published_at": "2026-12-23T22:19:38Z",
+          "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "“Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.”"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_edd21d7fdbf1f2e6dbdc",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-23T21:52:19Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_fc715f4242af46bcf2e4",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_071bdb08890df2b800fa"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_071bdb08890df2b800fa",
+          "article_id": "art_5576c234f354a465e6ea73fb",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+          "fetched_at": "2026-12-24T00:46:45.297517Z",
+          "published_at": "2026-12-23T21:52:19Z",
+          "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "On October 13, 2026, more than 120 customers, partners, and Amazonians joined the inaugural meetup of the Seattle AWS Quick User Group to learn and build with agentic AI using AWS Quick ."
+        }
+      ]
+    },
     {
       "event_id": "evt_18050190a9dc9513b339",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
@@ -9,7 +147,7 @@
       "status": "reported",
       "published_at": "2026-12-23T18:51:10Z",
       "event_at": null,
-      "updated_at": "2026-12-23T19:03:56Z",
+      "updated_at": "2026-12-23T21:55:46Z",
       "material_update_at": null,
       "facts": [
         {
@@ -21875,71 +22013,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "collected": 0,
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -21947,15 +22085,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -21963,7 +22101,7 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -21971,23 +22109,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -21995,159 +22133,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
-      "collected": 5,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "collected": 3,
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -22155,7 +22293,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -22163,7 +22301,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -22171,27 +22309,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-23T20:35:55.439728Z",
+      "checked_at": "2026-12-24T00:46:45.297517Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-23T20:35:55.439728Z"
+      "collected": 3,
+      "last_success_at": "2026-12-24T00:46:45.297517Z"
     }
   ],
   "usage": {
