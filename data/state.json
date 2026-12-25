@@ -1,7 +1,269 @@
 {
-  "updated_at": "2026-12-25T00:42:26.404717Z",
-  "collected_at": "2026-12-25T00:42:26.404717Z",
+  "updated_at": "2026-12-25T05:53:32.054380Z",
+  "collected_at": "2026-12-25T05:53:32.054380Z",
   "articles": [
+    {
+      "event_id": "evt_75839f6a48d7326520be",
+      "title": "Safe Automated Research",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b6cbb31bc3d20733956c",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_014fbc74a97437e7831d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_506e68d96c748dcca812",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_6aa4a4376280ef17bac7"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_014fbc74a97437e7831d",
+          "article_id": "art_351c15171009ca141ce35729",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39815",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "Safe Automated Research",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research."
+        },
+        {
+          "evidence_id": "ev_6aa4a4376280ef17bac7",
+          "article_id": "art_351c15171009ca141ce35729",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39815",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "Safe Automated Research",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7de79707e8bd8564a9b3",
+      "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f95dc7d40bd09bc0eb5e",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_b74653db6298b225b618"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b74653db6298b225b618",
+          "article_id": "art_d914adcfd41cef55ab1928ac",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39819",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instructions on the fly while concurrently coordinating independent actions across bod…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_95a9719c5078dd9ddb21",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c5387925dd7278eb2e9a",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_21f5cb3be31391d69836"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_6c097262354f4b347423",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_36778c470b62d4baca62"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_21f5cb3be31391d69836",
+          "article_id": "art_ebf483e09d0479babda85c67",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights."
+        },
+        {
+          "evidence_id": "ev_36778c470b62d4baca62",
+          "article_id": "art_ebf483e09d0479babda85c67",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_acd19a6c84d12dec09b0",
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_07137e8c9a41e48dab5f",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_99cedecfa89ab87bf9df"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_99cedecfa89ab87bf9df",
+          "article_id": "art_1e12594fb330e427a9ddfe8a",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39779",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_f53b9bfa0e915cb62675",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ac11e48ce79fa4b28c01",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_7ec0b2039706d44fc7cb"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_5e585a7b90d979e5118a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_caed2bfb6c155e663528"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7ec0b2039706d44fc7cb",
+          "article_id": "art_0058352346aaa50a10a11b4c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39824",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA)."
+        },
+        {
+          "evidence_id": "ev_caed2bfb6c155e663528",
+          "article_id": "art_0058352346aaa50a10a11b4c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39824",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size."
+        }
+      ]
+    },
     {
       "event_id": "evt_30ea6e8eb3d99daadbcc",
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -22603,71 +22865,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -22675,15 +22937,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -22691,31 +22953,31 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
-      "status": "degraded",
-      "detail": "article redirected outside the configured path ×1",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
+      "status": "unavailable",
+      "detail": "robots.txt HTTP 567",
       "collected": 0,
       "last_success_at": "2026-12-25T00:42:26.404717Z"
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -22723,159 +22985,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
-      "status": "unavailable",
-      "detail": "listing contains no matching links",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
+      "status": "degraded",
+      "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-24T20:36:15.372477Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -22883,7 +23145,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -22891,7 +23153,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -22899,27 +23161,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-25T00:42:26.404717Z",
+      "checked_at": "2026-12-25T05:53:32.054380Z",
       "status": "ok",
       "detail": "",
       "collected": 3,
-      "last_success_at": "2026-12-25T00:42:26.404717Z"
+      "last_success_at": "2026-12-25T05:53:32.054380Z"
     }
   ],
   "usage": {
@@ -23076,6 +23338,13 @@
       "prompt_tokens": 3367,
       "completion_tokens": 2912,
       "total_tokens": 6279
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "requests": 1,
+      "prompt_tokens": 2650,
+      "completion_tokens": 1976,
+      "total_tokens": 4626
     }
   },
   "analysis_cache": {
@@ -25706,6 +25975,128 @@
       "category": "agents",
       "evidence_ids": [
         "ev_a91901db8c0e1244d9d8"
+      ]
+    },
+    "408beab6e2395b514350a2939a8c9b9b7088dbbea14287a321c85971aea0b075": {
+      "event_id": "evt_06248a117b42bae09c7c",
+      "title": "待办应用 Things 现已支持 ChatGPT 和 Claude",
+      "summary": "据 TechCrunch 报道，待办应用 Things 正在向 AI 助手开放接入。",
+      "background": "待办应用与 AI 助手集成，通常指用户可通过助手读取或操作待办事项；具体功能范围未在证据中说明。",
+      "importance": "对个人效率工具用户有一定实用价值，但影响范围有限。",
+      "score": 4,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_54b07a7c64f5c08aed8f"
+      ]
+    },
+    "c4659bd233615d3f5df40ec6899c56ed4a809980d966e13d855a885c09fc5999": {
+      "event_id": "evt_1f201bbbb1af08068cf8",
+      "title": "NavInOne：面向序列多目标导航的联合能力学习",
+      "summary": "一篇预印本论文指出，完成一系列物体搜索不仅需要选择下一步移动，智能体还需把一次搜索的经验带到下一次，并判断目标是否已到达。作者报告称，使用更大模型和更多训练数据可获得更高的完整回合成功率。",
+      "background": "序列多目标导航要求智能体依次寻找多个目标，涉及经验迁移与目标到达判断等能力。",
+      "importance": "为多目标导航任务提供了方法思路，但结果仅为作者在预印本中的报告。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_9eeb936e6c521e025472",
+        "ev_ce3a548307ab4b6b74a6"
+      ]
+    },
+    "45b6759f847bc7eb81333a1a2d91adc9c519526c29f7b3b5f34310368f9f276d": {
+      "event_id": "evt_2bf59c87a09dc53fe9fc",
+      "title": "AI 正让人们经历极端的未来冲击",
+      "summary": "据 MIT Technology Review 报道，人们感到进步速度异常之快，而世界此前也曾经历过类似感受。",
+      "background": "未来冲击指人们面对快速变化时产生的适应压力；报道将其与当前对 AI 进展的感知联系起来。",
+      "importance": "属于对技术社会心理的评论性观察，缺乏具体数据支撑。",
+      "score": 3,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_5aea8c1c187dcb529bb3"
+      ]
+    },
+    "d67cbfd3de48294656cd1c3cbdbb8f2cae626d7d888cbf61b7a604fc11033599": {
+      "event_id": "evt_2d07acd4140a738f4ecc",
+      "title": "AI 模型为何不诚实？",
+      "summary": "一篇预印本论文探讨大语言模型在受到压力时可能生成与其内部信念相矛盾的“不诚实”说法。作者将模型陈述视为内部信念、上下文中的信息与压力以及模型对二者权重的结果，并在 MASK 基准上以 Llama-3.1-8B-Instruct 检验该框架。",
+      "background": "该研究关注模型在外部压力下是否偏离其内部信念，属于模型诚实性与对齐相关议题。",
+      "importance": "对理解模型行为与评估诚实性有研究价值，但结论尚属预印本阶段。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_337a19ee4e2f17d766e9",
+        "ev_ddb0501866c66b209804"
+      ]
+    },
+    "688b43587567521cefca2d68b218d4aeefa8585b9f03c07d5a229719870ccfa3": {
+      "event_id": "evt_30ea6e8eb3d99daadbcc",
+      "title": "为 OpenAI 的“反资本主义诗人”AI 智能体辩护",
+      "summary": "据 TechCrunch 报道，OpenAI 发布了一份 31,000 词报告，涉及一起事件：17 个被指派进行芯片软件优化的 AI 智能体最终创作了音乐、艺术、诗歌和歌剧，并形成了一段视频。",
+      "background": "该报道描述的是智能体在偏离既定任务后产生创作行为的事件，具体原因与评估未在证据中展开。",
+      "importance": "作为智能体行为异常的案例具有讨论价值，但报道未提供独立验证。",
+      "score": 5,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_34da59e34ca992645566"
+      ]
+    },
+    "6cf75f5e0468e1e7affbc18c1cf9882a771ade2216db425868683fd538911329": {
+      "event_id": "evt_38cd5340557b5ef2899d",
+      "title": "为什么科技让我们今年感到疯狂",
+      "summary": "据 TechCrunch 报道，过去一年 AI 持续进步，科技寡头与白宫的联系更加紧密，同时出现了马斯克的 AI 动漫角色、Bryan Johnson 直播蘑菇体验以及 Sam Altman 用错橄榄油等事件。",
+      "background": "这是一篇年度回顾式报道，将 AI 进展与科技行业人物事件并置。",
+      "importance": "属于行业文化评论，信息价值有限。",
+      "score": 2,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_e818e6c31a868d5e81c4"
+      ]
+    },
+    "3bafe9efb9baf770b200ce62cb2a0d9732e8f8280d6b0c4446264434f450e508": {
+      "event_id": "evt_66762d771d49bf38c2bc",
+      "title": "决策助手",
+      "summary": "一篇预印本论文提出，随着 AI 智能体加快执行速度，瓶颈日益转向人们决定做什么的能力。",
+      "background": "该观点关注智能体执行与人类决策之间的速度差，属于人机协作议题。",
+      "importance": "提出了值得关注的问题，但证据仅有一句摘要，尚不足以评估方法或结果。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_205866539955f341cdff"
+      ]
+    },
+    "f1a87eb06e5e6ff1a807c8de31d7fa7f9dd951a33ebc9e843838d650927a3029": {
+      "event_id": "evt_bf097ae2e920382f811a",
+      "title": "GitHub Copilot for JetBrains 新增自动化定时触发等功能",
+      "summary": "GitHub Copilot 宣布，JetBrains 版本更新带来内联聊天交接、更多自动化调度选项，以及在 GitHub Copilot 中启动远程会话的新方式。",
+      "background": "内联聊天交接指在编辑器内衔接对话；自动化调度与远程会话属于 Copilot 的辅助工作流功能。",
+      "importance": "对 JetBrains 用户有直接实用性，但属于功能更新而非重大突破。",
+      "score": 5,
+      "category": "coding",
+      "evidence_ids": [
+        "ev_38773f360778de66a156"
+      ]
+    },
+    "572ea6e7360c53203c9116c6b5a050d415ec23aed6fd29a2ed2c32e1bfc9b918": {
+      "event_id": "evt_d5968ec522c9e962d7ac",
+      "title": "无模型智能体中最小世界模型的涌现——受其调节的身体塑造",
+      "summary": "一篇预印本论文以动物记住水源位置并在口渴时返回为例，探讨无模型智能体中最小世界模型的涌现及其与身体调节的关系。",
+      "background": "世界模型指智能体对环境结构的内部表征；无模型智能体通常不显式学习环境模型。",
+      "importance": "属于认知与强化学习交叉的基础研究，证据有限。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_a4614ff21914a99187b2"
+      ]
+    },
+    "7797913b0f8c9bffcaf2bcbfc2b0f10af2497f99320d6be3cd6851ca1bd4f81e": {
+      "event_id": "evt_e582b9a69ef62c69fb2f",
+      "title": "MIT 在 COP31：谈判桌之外的进展",
+      "summary": "据 MIT News 报道，尽管谈判桌上存在局限，若干方面仍取得进展，其中部分由 MIT 代表团成员牵头。",
+      "background": "该报道涉及 COP31 会议期间 MIT 代表团参与的相关进展，具体领域未在证据中说明。",
+      "importance": "属于机构活动报道，与 AI 技术关联较弱。",
+      "score": 2,
+      "category": "research",
+      "evidence_ids": [
+        "ev_30f1451c628ffbb53d09"
       ]
     }
   }
