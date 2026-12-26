@@ -1,0 +1,363 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T05:46:32.886881+00:00",
+  "window_start": "2026-12-25T00:17:00+00:00",
+  "window_end": "2026-12-26T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "2d34f80cb31ee58962295c77d1b1c5a8e8aa9f162874458895cd8098c1bad860",
+  "overview": [
+    "evt_75839f6a48d7326520be",
+    "evt_95a9719c5078dd9ddb21",
+    "evt_acd19a6c84d12dec09b0",
+    "evt_f53b9bfa0e915cb62675",
+    "evt_7de79707e8bd8564a9b3"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_75839f6a48d7326520be",
+      "title": "Safe Automated Research",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b6cbb31bc3d20733956c",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_014fbc74a97437e7831d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_506e68d96c748dcca812",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_6aa4a4376280ef17bac7"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_014fbc74a97437e7831d",
+          "article_id": "art_351c15171009ca141ce35729",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39815",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "Safe Automated Research",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research."
+        },
+        {
+          "evidence_id": "ev_6aa4a4376280ef17bac7",
+          "article_id": "art_351c15171009ca141ce35729",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39815",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "Safe Automated Research",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_75839f6a48d7326520be",
+        "title": "安全自动化研究",
+        "summary": "一篇预印本论文讨论AI系统在推理与问题求解能力接近人类水平时，对齐研究自动化的机会；作者报告称，其开发的辩论协议可让非专家评审在缺乏领域知识的情况下，以88%的准确率评估专家结论。",
+        "background": "对齐研究旨在使AI系统的行为符合人类意图；辩论协议是一种让模型相互质证、以辅助验证AI生成研究输出的方法。上述88%准确率为作者在预印本中报告的结果，尚未经独立验证。",
+        "importance": "若辩论协议的有效性得到进一步验证，可能为AI生成研究结果的审查提供可扩展手段，但当前仅为初步结果。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_014fbc74a97437e7831d",
+          "ev_6aa4a4376280ef17bac7"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_acd19a6c84d12dec09b0",
+      "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_07137e8c9a41e48dab5f",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_99cedecfa89ab87bf9df"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_99cedecfa89ab87bf9df",
+          "article_id": "art_1e12594fb330e427a9ddfe8a",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39779",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_acd19a6c84d12dec09b0",
+        "title": "PeerEval：按同行评审对LLM排名的开放工具包与排行榜",
+        "summary": "一篇预印本论文提出PeerEval，指出大语言模型越来越多地由其他LLM评估，但单一评审会带入自身偏好，包括对自身答案的强烈偏好。",
+        "background": "LLM-as-a-judge指用大语言模型充当评审来评估其他模型；单一评审的自我偏好可能使排名产生偏差，PeerEval试图以同行评审方式应对这一问题。",
+        "importance": "评估偏差直接影响模型排名与选型，开放工具包与排行榜对开发者有实用价值，但证据仅为预印本摘要。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_99cedecfa89ab87bf9df"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_95a9719c5078dd9ddb21",
+      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c5387925dd7278eb2e9a",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_21f5cb3be31391d69836"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_6c097262354f4b347423",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_36778c470b62d4baca62"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_21f5cb3be31391d69836",
+          "article_id": "art_ebf483e09d0479babda85c67",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights."
+        },
+        {
+          "evidence_id": "ev_36778c470b62d4baca62",
+          "article_id": "art_ebf483e09d0479babda85c67",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39780",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_95a9719c5078dd9ddb21",
+        "title": "语言模型智能体可从DNA与蛋白质模型权重中推断什么",
+        "summary": "一篇预印本论文探讨语言模型智能体能否直接从神经网络权重推断其性质；作者报告称，在五个大语言模型中，仅用transformer块时分支准确率为6-50%，加入每个分支一个带标签参考后升至92-100%。",
+        "background": "该研究关注从模型权重直接推断网络性质的可能性，并以DNA与蛋白质模型的分支分类作为测试场景；上述准确率为作者在预印本中报告的结果。",
+        "importance": "若权重可被语言模型智能体有效解读，可能影响模型审计与可解释性研究，但当前证据有限且属初步结果。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_21f5cb3be31391d69836",
+          "ev_36778c470b62d4baca62"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_f53b9bfa0e915cb62675",
+      "title": "Design and Analysis of Nano Medical Foundation Models",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ac11e48ce79fa4b28c01",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_7ec0b2039706d44fc7cb"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_5e585a7b90d979e5118a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_caed2bfb6c155e663528"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_7ec0b2039706d44fc7cb",
+          "article_id": "art_0058352346aaa50a10a11b4c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39824",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA)."
+        },
+        {
+          "evidence_id": "ev_caed2bfb6c155e663528",
+          "article_id": "art_0058352346aaa50a10a11b4c",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39824",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "Design and Analysis of Nano Medical Foundation Models",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_f53b9bfa0e915cb62675",
+        "title": "纳米级医疗基础模型的设计与分析",
+        "summary": "一篇预印本论文提出从零设计并分析参数量低于100 million的仅解码器语言模型、用于医疗问答的可复现流程；作者报告称，在ChatGPT-5评估的金标准数据集上，所提模型正确回答38%的问题，而347M参数的BioGPT为13%。",
+        "background": "仅解码器语言模型是常见的生成式语言模型架构；该研究关注小参数量模型在医疗问答中的表现。上述38%与13%为作者在预印本中报告的结果，比较尚未经独立验证。",
+        "importance": "若小模型能在医疗问答中取得有竞争力的表现，可能降低部署成本，但当前仅为初步研究且评估方式依赖单一模型。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_7ec0b2039706d44fc7cb",
+          "ev_caed2bfb6c155e663528"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_7de79707e8bd8564a9b3",
+      "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-25T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_f95dc7d40bd09bc0eb5e",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_b74653db6298b225b618"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b74653db6298b225b618",
+          "article_id": "art_d914adcfd41cef55ab1928ac",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.39819",
+          "fetched_at": "2026-12-25T05:53:32.054380Z",
+          "published_at": "2026-12-25T05:00:00Z",
+          "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instructions on the fly while concurrently coordinating independent actions across bod…"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_7de79707e8bd8564a9b3",
+        "title": "SSPARC：稳定流式并行文本到动作人形机器人控制器",
+        "summary": "一篇预印本论文提出SSPARC，面向人形机器人的自然语言控制，关注机器人需在执行过程中纳入新到达的指令，并同时协调身体各部位的独立动作。",
+        "background": "文本到动作（text-to-motion）指将自然语言指令转化为机器人动作；流式与并行控制意味着系统需在运行中持续接收指令并协调多部位动作，而非仅执行孤立提示。",
+        "importance": "该方向针对真实交互中的连续指令与多部位协调问题，对自然人机交互有潜在实用价值，但证据仅为预印本摘要，效果未获验证。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_b74653db6298b225b618"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "本次请求中的研究类事件均为预印本，所引数字与比较均为作者报告，尚待独立验证。",
+      "event_ids": [
+        "evt_75839f6a48d7326520be",
+        "evt_95a9719c5078dd9ddb21",
+        "evt_acd19a6c84d12dec09b0",
+        "evt_f53b9bfa0e915cb62675",
+        "evt_7de79707e8bd8564a9b3"
+      ]
+    },
+    {
+      "text": "多篇预印本涉及模型评估与验证方法，包括辩论协议、同行评审排名和权重推断，显示评估可靠性是当前关注点之一。",
+      "event_ids": [
+        "evt_75839f6a48d7326520be",
+        "evt_95a9719c5078dd9ddb21",
+        "evt_acd19a6c84d12dec09b0"
+      ]
+    }
+  ],
+  "version": "134632-2d34f80cb31e"
+}
