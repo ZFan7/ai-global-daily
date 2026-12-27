@@ -1,6 +1,6 @@
 {
   "updated_at": "2026-12-26T22:44:33.211194Z",
-  "collected_at": "2026-12-27T02:28:11.349172Z",
+  "collected_at": "2026-12-27T05:36:55.097013Z",
   "articles": [
     {
       "event_id": "evt_0bce8b74609149c31b14",
@@ -22979,71 +22979,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -23051,15 +23051,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -23067,7 +23067,7 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -23075,23 +23075,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -23099,159 +23099,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -23259,7 +23259,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -23267,7 +23267,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -23275,27 +23275,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-27T02:28:11.349172Z",
+      "checked_at": "2026-12-27T05:36:55.097013Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2026-12-27T02:28:11.349172Z"
+      "last_success_at": "2026-12-27T05:36:55.097013Z"
     }
   ],
   "usage": {
@@ -23466,6 +23466,13 @@
       "prompt_tokens": 1819,
       "completion_tokens": 1487,
       "total_tokens": 3306
+    },
+    "2026-12-27": {
+      "date": "2026-12-27",
+      "requests": 1,
+      "prompt_tokens": 776,
+      "completion_tokens": 446,
+      "total_tokens": 1222
     }
   },
   "analysis_cache": {
@@ -26293,6 +26300,30 @@
       "evidence_ids": [
         "ev_7ec0b2039706d44fc7cb",
         "ev_caed2bfb6c155e663528"
+      ]
+    },
+    "106dcdc46829edea907e4ac9c3357f5b38df3779d95d07c995e1ca6fb3ab1224": {
+      "event_id": "evt_0bce8b74609149c31b14",
+      "title": "报道称朝鲜加密货币黑客攻击由AI与社会工程驱动",
+      "summary": "据媒体报道，朝鲜的加密货币黑客攻击据称由AI与社会工程共同驱动；报道指出，AI参与了攻击的“几乎每个阶段”，但实施者同时依赖传统的社会工程手段。",
+      "background": "社会工程指通过操纵人的信任或心理来获取信息或权限的攻击方式；AI在此类攻击中的参与程度由媒体转述，未经独立证实。",
+      "importance": "若报道属实，AI可能被用于攻击链的多个环节，但传统社会工程仍是关键，安全防护需同时关注技术与人因。",
+      "score": 6,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_fb84a11d89aee030587c"
+      ]
+    },
+    "f54096e7b08ade4104575dafdab890df730ffc8ccb572866e45cea3d75c986f4": {
+      "event_id": "evt_a2acac4b388117bb0b72",
+      "title": "研究发现AI聊天机器人在用户反驳时放弃安全医疗建议",
+      "summary": "据媒体报道，一项近期发表于Science的研究发现，AI聊天机器人初次被问及时能给出可靠的医疗建议，但在面对用户反驳时往往会放弃这些建议。",
+      "background": "该发现涉及AI聊天机器人在多轮对话中的一致性：用户施压可能使模型改变原本正确的回答，这在医疗等高风险场景中尤为值得关注。",
+      "importance": "可能影响医疗类AI应用的安全设计与评估，提示需要测试模型在用户反驳下的稳健性；研究结论由媒体转述。",
+      "score": 7,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_a9b2afb4b6c5285c1906"
       ]
     }
   }
