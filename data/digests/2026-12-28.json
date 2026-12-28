@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:16:21.866752+00:00",
+  "window_start": "2026-12-27T00:17:00+00:00",
+  "window_end": "2026-12-28T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "fafdaee53cf6dbf7b685eac9f37b1d20eb53c73428e62e3c4a1d62d8a6adae7b",
+  "overview": [
+    "evt_66bbfaeb77a01aa7f22c",
+    "evt_3441a12b68cea2755797",
+    "evt_c82f2cc55e3ecd378b9e",
+    "evt_de29af1c469ed6a0aee7"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_3441a12b68cea2755797",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-27T19:32:22Z",
+      "event_at": null,
+      "updated_at": "2026-12-27T19:32:27Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_83d3068be000c8bfe6a0",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_27624e8f8c9094c86ade"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_27624e8f8c9094c86ade",
+          "article_id": "art_5677e413727ce4aacd08270a",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "fetched_at": "2026-12-27T20:58:25.390261Z",
+          "published_at": "2026-12-27T19:32:22Z",
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in…"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_3441a12b68cea2755797",
+        "title": "谷歌称正为 Gemini 增加防护措施，防止其削弱密码学",
+        "summary": "据媒体报道，谷歌表示正在更新其最新 Gemini 模型，先从 Carbon 和 Neon 开始，以防止这些模型被用于“破解广泛使用的密码方案、削弱密码学所依赖的困难性假设，或缩小计算复杂度类之间的差距”。",
+        "background": "密码学安全性通常依赖某些计算困难性假设；若模型能帮助削弱这些假设或缩小计算复杂度类之间的差距，可能影响对现有密码方案安全性的判断。该报道描述的是谷歌对模型使用范围的防护措施。",
+        "importance": "可能影响 Gemini 在密码学相关研究和使用中的可用范围，但报道未说明具体限制方式或覆盖范围。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_27624e8f8c9094c86ade"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_66bbfaeb77a01aa7f22c",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "category": "models",
+      "status": "verified_primary",
+      "published_at": "2026-12-27T14:50:31.082052Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_06cc4003882f5a2f686d",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_48d469de2db9bfdd183f"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_48d469de2db9bfdd183f",
+          "article_id": "art_a696edd28276d6cb91fad21d",
+          "source_id": "deepmind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "fetched_at": "2026-12-27T16:34:26.205275Z",
+          "published_at": "2026-12-27T14:50:31.082052Z",
+          "title": "Dedicated cryptanalysis safeguards for Gemini",
+          "source_name": "Google DeepMind",
+          "tier": "S",
+          "publisher": "alphabet",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap bet…"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_66bbfaeb77a01aa7f22c",
+        "title": "Gemini 获得专门的密码分析防护措施",
+        "summary": "DeepMind 表示，作为政策更新的一部分，已开始在其最新 Gemini 模型（目前为 Carbon 和 Neon）上推出防护措施，旨在防止 Gemini 被用于破解广泛使用的密码方案、削弱密码学所依赖的困难性假设，或缩小相关差距。",
+        "background": "这是发布方对自身模型防护措施的说明。密码分析防护涉及限制模型协助破解密码方案或削弱密码学困难性假设；证据未说明具体技术实现或限制范围。",
+        "importance": "这是发布方宣布的政策与防护措施，可能影响 Gemini 在密码学相关任务中的使用，但实际效果尚需观察。",
+        "score": 6,
+        "category": "models",
+        "evidence_ids": [
+          "ev_48d469de2db9bfdd183f"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_c82f2cc55e3ecd378b9e",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-27T22:15:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_82b9936214a0be96173e",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_92663b7eb67f63e6f492"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_92663b7eb67f63e6f492",
+          "article_id": "art_30bce7bad3c21c42ea7ddfe1",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "fetched_at": "2026-12-28T00:56:23.724430Z",
+          "published_at": "2026-12-27T22:15:00Z",
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c82f2cc55e3ecd378b9e",
+        "title": "特朗普警告共和党人：芯片出口法案将使攻击台湾“不可避免”",
+        "summary": "据 Axios 报道，代表美国总统特朗普发出的一条信息警告国会共和党人，新的芯片出口管制“可能最终真的导致第三次世界大战”。",
+        "background": "该事件涉及芯片出口管制政策及美国国会共和党人的立法讨论；报道仅呈现了警告信息，未提供法案细节或政策影响评估。",
+        "importance": "芯片出口政策可能影响半导体产业与地缘政治，但当前证据仅为媒体转述的警告，具体政策内容不明。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_92663b7eb67f63e6f492"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_de29af1c469ed6a0aee7",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-27T17:00:00Z",
+      "event_at": null,
+      "updated_at": "2026-12-27T22:11:31Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0dd3a7d556e2f91388be",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_c93b164369f8bb7b1606"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c93b164369f8bb7b1606",
+          "article_id": "art_feac6f0f4d6c1a5298abe3f4",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "fetched_at": "2026-12-27T20:58:25.390261Z",
+          "published_at": "2026-12-27T17:00:00Z",
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "The cyberattacks came amid mounting cybersecurity concerns across the Asia-Pacific region, where government agencies, banks and healthcare providers have recently disclosed data breaches."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_de29af1c469ed6a0aee7",
+        "title": "亚太地区以高度网络警戒状态结束 2026 年",
+        "summary": "据媒体报道，这些网络攻击发生之际，亚太地区网络安全担忧加剧，政府机构、银行和医疗保健提供者近期披露了数据泄露事件。",
+        "background": "报道将网络攻击与亚太地区近期披露的数据泄露事件联系起来，涉及政府机构、银行和医疗保健提供者等主体；证据未说明具体攻击者或事件规模。",
+        "importance": "可能反映亚太地区多个关键行业面临的网络安全压力，但报道未提供可量化影响。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_c93b164369f8bb7b1606"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "两条关于 Gemini 密码分析防护的报道指向同一政策更新：一条来自发布方说明，另一条为媒体转述；证据未说明防护措施的具体实现或效果。",
+      "event_ids": [
+        "evt_66bbfaeb77a01aa7f22c",
+        "evt_3441a12b68cea2755797"
+      ]
+    },
+    {
+      "text": "芯片出口法案报道与亚太网络安全报道均来自媒体转述，当前证据不足以判断其政策进展或实际影响。",
+      "event_ids": [
+        "evt_c82f2cc55e3ecd378b9e",
+        "evt_de29af1c469ed6a0aee7"
+      ]
+    }
+  ],
+  "version": "141621-fafdaee53cf6"
+}
