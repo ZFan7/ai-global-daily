@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:00:02.480812+00:00",
+  "window_start": "2026-12-28T00:17:00+00:00",
+  "window_end": "2026-12-29T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "83551814bfb7c6f11e3d35cecb843408b59d7594e5fc0606fde73496734cb928",
+  "overview": [
+    "evt_c6683a0b7290b5e67979",
+    "evt_eafb21e1ba4b110bc8f0",
+    "evt_c075fd8e68d08867a9c5",
+    "evt_e0d31fc072a4106736bb"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_c6683a0b7290b5e67979",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-28T17:08:11Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_2a29317be3371c8aecff",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_80d679ed3c9c3a825f1b"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_80d679ed3c9c3a825f1b",
+          "article_id": "art_e866f46456a6f44be1dab7c4",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+          "fetched_at": "2026-12-28T18:54:18.073320Z",
+          "published_at": "2026-12-28T17:08:11Z",
+          "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "With Amazon Bedrock Managed Agents for OpenAI (BMA), you can build and run stateful, long-running agents with OpenAI models."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c6683a0b7290b5e67979",
+        "title": "推出 Amazon Bedrock Managed Agents for OpenAI（预览）",
+        "summary": "AWS 宣布推出 Amazon Bedrock Managed Agents for OpenAI（BMA）预览，称可用 OpenAI 模型构建和运行有状态、长时间运行的智能体。",
+        "background": "有状态、长时间运行的智能体指在多次交互中保留状态并持续执行任务的智能体；该产品以预览形式发布。",
+        "importance": "为使用 OpenAI 模型的开发者提供托管式智能体运行方式，但当前仅为预览，实际可用范围和限制需以发布方说明为准。",
+        "score": 7,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_80d679ed3c9c3a825f1b"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_eafb21e1ba4b110bc8f0",
+      "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-28T18:05:17Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c9acdbe8e1bd3eb7ae18",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_bb073a0a5216de8cef30"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_bb073a0a5216de8cef30",
+          "article_id": "art_29a94ad86f3e69249e3e55a0",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-28T18:54:18.073320Z",
+          "published_at": "2026-12-28T18:05:17Z",
+          "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we share how WEX and AWS Professional Services built the WEX MCP Gateway on AgentCore gateway, a capability of Amazon Bedrock AgentCore, and AgentCore identity."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_eafb21e1ba4b110bc8f0",
+        "title": "WEX 如何用 Amazon Bedrock AgentCore 为人和智能体构建共享的身份感知 MCP 网关",
+        "summary": "AWS 发布文章称，WEX 与 AWS Professional Services 基于 Amazon Bedrock AgentCore 的 AgentCore gateway 和 AgentCore identity 构建了 WEX MCP Gateway。",
+        "background": "MCP 网关是面向模型上下文协议（MCP）工具的接入层；AgentCore gateway 与 AgentCore identity 是 Amazon Bedrock AgentCore 的能力，用于网关接入与身份相关处理。",
+        "importance": "展示了企业将 MCP 工具接入与身份管理结合的一种实践，对需要让人类用户和智能体共享工具访问的团队有参考价值。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_bb073a0a5216de8cef30"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_c075fd8e68d08867a9c5",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-28T16:30:45Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_051e87b8e2d0a15ff8c3",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_d7d1bb978240dcb9cde5"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d7d1bb978240dcb9cde5",
+          "article_id": "art_b9d3fd04362da4be5d140907",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
+          "fetched_at": "2026-12-28T18:54:18.073320Z",
+          "published_at": "2026-12-28T16:30:45Z",
+          "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Then a deprecation notice arrives through AWS Health: the model version the workload depends on is moving to Legacy and will reach End-of-Life (EOL) sooner than the team expected."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c075fd8e68d08867a9c5",
+        "title": "为快速变化的模型设计：管理 Amazon Bedrock 上的基础模型生命周期终止",
+        "summary": "AWS 文章描述了一种情形：通过 AWS Health 收到弃用通知，工作负载依赖的模型版本将转为 Legacy，并比团队预期更早到达生命周期终止（EOL）。",
+        "background": "基础模型版本会经历弃用和生命周期终止；Legacy 表示进入旧版状态，EOL 表示停止支持。文章讨论的是围绕模型快速变化进行设计。",
+        "importance": "模型版本退役会直接影响依赖特定版本的生产工作负载，提前规划迁移对使用托管基础模型的团队具有实用意义。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_d7d1bb978240dcb9cde5"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_e0d31fc072a4106736bb",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2026-12-28T20:33:01Z",
+      "event_at": null,
+      "updated_at": "2026-12-28T23:04:58Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a99d778ad7e38b835ade",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_e7dd8d322b0ec202bd88"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_e7dd8d322b0ec202bd88",
+          "article_id": "art_54e26f838491972df5411dfa",
+          "source_id": "techcrunch-ai",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "fetched_at": "2026-12-29T02:19:29.722740Z",
+          "published_at": "2026-12-28T20:33:01Z",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "source_name": "TechCrunch AI",
+          "tier": "A",
+          "publisher": "techcrunch",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "As AI giants move beyond their core businesses and increasingly “up the stack” into the apps and services built on top of their technology, many AI startup founders are building products they’re at least a little worried OpenAI or Anthropic could wipe out tomorrow."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_e0d31fc072a4106736bb",
+        "title": "当 OpenAI 发布你的路线图：给 2027 年 AI 创始人的 5 条经验",
+        "summary": "TechCrunch 报道称，AI 巨头正超越核心业务，向技术之上的应用和服务层扩展，许多 AI 创业公司创始人担心 OpenAI 或 Anthropic 可能迅速推出类似产品。",
+        "background": "“向技术栈上层移动”指基础模型提供方进入其技术之上的应用与服务领域，从而与依赖这些模型的创业公司形成潜在竞争。",
+        "importance": "反映了 AI 创业公司面临的平台方竞争风险，对产品定位和差异化策略有参考意义。",
+        "score": 5,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_e7dd8d322b0ec202bd88"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "本期 AWS 相关事件集中在智能体托管、MCP 网关和模型生命周期管理，显示企业级智能体基础设施仍是关注重点。",
+      "event_ids": [
+        "evt_c6683a0b7290b5e67979",
+        "evt_eafb21e1ba4b110bc8f0",
+        "evt_c075fd8e68d08867a9c5"
+      ]
+    }
+  ],
+  "version": "150002-83551814bfb7"
+}
