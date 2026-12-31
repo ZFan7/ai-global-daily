@@ -1,7 +1,145 @@
 {
-  "updated_at": "2026-12-31T06:10:16.505044Z",
-  "collected_at": "2026-12-31T07:53:42.103277Z",
+  "updated_at": "2026-12-31T16:18:21.523814Z",
+  "collected_at": "2026-12-31T16:18:21.523814Z",
   "articles": [
+    {
+      "event_id": "evt_564fcdb5a7d4faeef4e4",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-31T16:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_47a34565981acf01eea0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_289bc0ba6a867aaa620e"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_dbe76a6f9da940343c59",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_dd21d6abdd121be73208"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_289bc0ba6a867aaa620e",
+          "article_id": "art_50dd9c0c8210964bf6e2e70e",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+          "fetched_at": "2026-12-31T16:18:21.523814Z",
+          "published_at": "2026-12-31T16:00:00Z",
+          "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Increasing the amount of electric current that such magnets can carry could further reduce the size and cost of not only of fusion reactors, but also particle accelerators, advanced medical imaging machines, and more."
+        },
+        {
+          "evidence_id": "ev_dd21d6abdd121be73208",
+          "article_id": "art_50dd9c0c8210964bf6e2e70e",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+          "fetched_at": "2026-12-31T16:18:21.523814Z",
+          "published_at": "2026-12-31T16:00:00Z",
+          "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Now MIT researchers have developed an artificial intelligence-powered approach that quickly simulates the results of thousands of experiments to improve the current density of superconducting magnets."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_7eb66373de860093887b",
+      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-31T15:38:20Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e1ccfd4999971dac22ae",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_43bf0e34b3bdfdd1fea1"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_43bf0e34b3bdfdd1fea1",
+          "article_id": "art_0ddddd12221a06dba1219287",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-31T16:18:21.523814Z",
+          "published_at": "2026-12-31T15:38:20Z",
+          "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Samsung Account, which connects approximately 2.1 billion users worldwide to Samsung devices and services, runs a multiagent AIOps system built on Amazon Bedrock AgentCore ."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5e13f7976856f277e923",
+      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-31T15:38:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_21d016c0badfef8d3ad2",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_5e79b74939dfbadd4656"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5e79b74939dfbadd4656",
+          "article_id": "art_b7c3f48830caf4524f5555e1",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-31T16:18:21.523814Z",
+          "published_at": "2026-12-31T15:38:00Z",
+          "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we introduce the agentic AIOps system that the Samsung Account SRE team built to address that complexity."
+        }
+      ]
+    },
     {
       "event_id": "evt_345027c779d8b9e64f3f",
       "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
@@ -24795,71 +24933,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -24867,15 +25005,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -24883,7 +25021,7 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -24891,23 +25029,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -24915,159 +25053,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "stanford-hai",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "degraded",
-      "detail": "article title does not match the listing ×1",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "codex",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "claude-code",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "cursor",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "github-copilot",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "windsurf-devin",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "nvidia",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "amd",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "aws",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "azure",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
-      "status": "ok",
-      "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
-    },
-    {
-      "source_id": "us-white-house",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "stanford-hai",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "degraded",
+      "detail": "article title does not match the listing ×1",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "codex",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "claude-code",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "cursor",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "github-copilot",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "windsurf-devin",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "nvidia",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "amd",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "google-cloud-tpu",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "aws",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 6,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "azure",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
+    },
+    {
+      "source_id": "us-white-house",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
+      "status": "ok",
+      "detail": "",
+      "collected": 1,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "degraded",
-      "detail": "article title does not match the listing ×2",
+      "detail": "article title does not match the listing ×4",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -25075,7 +25213,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -25083,7 +25221,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -25091,27 +25229,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-31T07:53:42.103277Z",
+      "checked_at": "2026-12-31T16:18:21.523814Z",
       "status": "ok",
       "detail": "",
-      "collected": 1,
-      "last_success_at": "2026-12-31T07:53:42.103277Z"
+      "collected": 0,
+      "last_success_at": "2026-12-31T16:18:21.523814Z"
     }
   ],
   "usage": {
