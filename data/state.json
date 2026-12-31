@@ -1,7 +1,278 @@
 {
-  "updated_at": "2026-12-31T00:38:26.210782Z",
-  "collected_at": "2026-12-31T00:38:26.210782Z",
+  "updated_at": "2026-12-31T06:10:16.505044Z",
+  "collected_at": "2026-12-31T06:10:16.505044Z",
   "articles": [
+    {
+      "event_id": "evt_345027c779d8b9e64f3f",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d64c1869039c536adaee",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_c878321149d7f91d4eba"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_4502c2e41ed415e172e5",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_8ad0b98ad8feb1647a28"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c878321149d7f91d4eba",
+          "article_id": "art_56754c85d34fe5ae64a65302",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47207",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity."
+        },
+        {
+          "evidence_id": "ev_8ad0b98ad8feb1647a28",
+          "article_id": "art_56754c85d34fe5ae64a65302",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47207",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_461470946fd4a135c5bb",
+      "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b0d4e9c721d8d469d7d2",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_824c712887bdaac16d5a"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_824c712887bdaac16d5a",
+          "article_id": "art_7c0c6f3087882ce7a01ba22f",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47265",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_4bf52ee18bf574207725",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c0a38a812f65987e577d",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_ad24cfeb61983310287d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_895c7b7d130d4f6344cc",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_ad24cfeb61983310287d"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ad24cfeb61983310287d",
+          "article_id": "art_a687e02050296bf7405d9bfb",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47240",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_e00a91ea073f5f43f834",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_797b5ed963e21acdfa86",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_05c7e19f27c057558203"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_81b1fff9ee4ccb224a06",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_1d532ddd92b3a623a7e8"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_05c7e19f27c057558203",
+          "article_id": "art_e1200f4444a1e7d62fa8fe02",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47202",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems."
+        },
+        {
+          "evidence_id": "ev_1d532ddd92b3a623a7e8",
+          "article_id": "art_e1200f4444a1e7d62fa8fe02",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47202",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_eb61704c2aa4cfdaa4c6",
+      "title": "Machine Studying",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_109623b037d80ced4a59",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_2a3620bb26d41498fa42"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_bd49e952afbb5d41ff7a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_c93483c255f9e727fd1e"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_2a3620bb26d41498fa42",
+          "article_id": "art_948e6a8ba07e9015cc9b2be6",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47254",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Machine Studying",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book."
+        },
+        {
+          "evidence_id": "ev_c93483c255f9e727fd1e",
+          "article_id": "art_948e6a8ba07e9015cc9b2be6",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47254",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Machine Studying",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy."
+        }
+      ]
+    },
     {
       "event_id": "evt_a5f101dadabc40ed6206",
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
@@ -24524,71 +24795,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -24596,15 +24867,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -24612,31 +24883,31 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
-      "status": "degraded",
-      "detail": "article redirected outside the configured path ×1",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
+      "status": "unavailable",
+      "detail": "robots.txt HTTP 567",
       "collected": 0,
       "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -24644,159 +24915,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 4,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -24804,7 +25075,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -24812,7 +25083,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -24820,27 +25091,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "checked_at": "2026-12-31T06:10:16.505044Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2026-12-31T00:38:26.210782Z"
+      "last_success_at": "2026-12-31T06:10:16.505044Z"
     }
   ],
   "usage": {
@@ -25039,6 +25310,13 @@
       "prompt_tokens": 3125,
       "completion_tokens": 2695,
       "total_tokens": 5820
+    },
+    "2026-12-31": {
+      "date": "2026-12-31",
+      "requests": 1,
+      "prompt_tokens": 2833,
+      "completion_tokens": 2626,
+      "total_tokens": 5459
     }
   },
   "analysis_cache": {
@@ -28170,6 +28448,141 @@
       "category": "industry",
       "evidence_ids": [
         "ev_52bc2b107700e1a6683b"
+      ]
+    },
+    "d38604919fb72bf375a5358940a59409f260618c3cbd138403ccb32e28428c51": {
+      "event_id": "evt_a5f101dadabc40ed6206",
+      "title": "Amazon SageMaker 生成式 AI 推理优化建议现已在 SageMaker HyperPod 集群上可用",
+      "summary": "Amazon SageMaker 宣布，其生成式 AI 推理优化建议功能现已在 SageMaker HyperPod 集群上可用。据发布方说明，该功能会运行一个循环：用户提供模型、描述流量，并选择一个目标——最大化吞吐量、最小化首 token 时间（TTFT）或降低成本。",
+      "background": "SageMaker HyperPod 是用于大规模模型训练的集群环境；推理优化建议则围绕吞吐量、首 token 延迟和成本等目标，对模型部署配置给出建议。",
+      "importance": "该功能把推理调优建议扩展到 HyperPod 集群，可能帮助用户按明确目标调整部署；具体效果取决于用户流量描述与所选目标。",
+      "score": 6,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_9b7391a1b62b49fb8a99"
+      ]
+    },
+    "8fdba47ce3cfa556425fb80c2de09e01eee3b789d8f58ddf54d63f2c3b2fdc81": {
+      "event_id": "evt_40950e79986ebe6365e1",
+      "title": "特朗普总统签署 65 项国会法案成为法律",
+      "summary": "白宫发布消息称，特朗普总统签署了 65 项国会法案成为法律。所给摘录仅提到其中一项法案，即授权在国家广场设立纪念约翰·亚当斯总统及其遗产的纪念设施，并延长亚当斯纪念委员会权限的法案。",
+      "background": "该事件属于政策与立法动态；所给证据只涉及签署行为及其中一项法案的内容，未提供其他法案细节。",
+      "importance": "这是白宫发布的立法签署消息，但现有证据未显示与 AI 或技术政策直接相关，对技术读者的直接影响有限。",
+      "score": 3,
+      "category": "policy",
+      "evidence_ids": [
+        "ev_4e65a6f04f6fefebc44e"
+      ]
+    },
+    "4c95caa2cd7ef414b73e91dc75e585926c2aee5a8c72d76605b3abdea06ff0b5": {
+      "event_id": "evt_3e97e5dd4743d8413c85",
+      "title": "Senpex 如何在 Amazon Bedrock AgentCore 上构建物流 MCP 服务器",
+      "summary": "AWS 发布文章介绍，AWS Premier Tier Services Partner New Math Data 为 Senpex 构建了一个运行在 Amazon Bedrock AgentCore 上的 Model Context Protocol（MCP）服务器。",
+      "background": "MCP 是用于连接模型与外部工具或数据的协议；Amazon Bedrock AgentCore 是 AWS 的智能体运行与托管相关服务。该案例展示了物流场景中的 MCP 服务器实现。",
+      "importance": "该案例为在 AgentCore 上构建 MCP 服务器提供了实践参考，但现有证据未给出性能、规模或效果数据。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_3ffe3291b363e9d78ea0"
+      ]
+    },
+    "84f06a4a98d422b26ef5dc3fd1b34c881cc39d02067dba0dcdf99367151b0c59": {
+      "event_id": "evt_c7168b1d201907ff3df7",
+      "title": "Dropbox 借助 AWS Quick 改造产品发布流程",
+      "summary": "AWS 发布文章称，拥有超过 700 million 注册用户的文件共享与协作公司 Dropbox 使用 AWS Quick 改造其产品团队的产品发布流程。文章还称，Dropbox 使用 AWS Quick 构建了 Launch Readiness Content Orchestration Platform（LRCOP）。",
+      "background": "AWS Quick 被描述为面向工作的 AI 助手；LRCOP 是 Dropbox 用于产品发布准备内容编排的平台。",
+      "importance": "该案例展示了 AI 助手在大型产品发布流程中的应用，但效果目前仅为发布方报告，缺少独立验证。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_71297aa2b3f8897017ee",
+        "ev_d75fa38f6be1c8b5a80d"
+      ]
+    },
+    "9be9786187cfb4f14d109fbf2a444d9baa37476744719b5d6dd614bf92371367": {
+      "event_id": "evt_d4e0fe7f7dd46413b47f",
+      "title": "从首次登录到可用应用：AWS Quick 用户组——班加罗尔",
+      "summary": "AWS 发布消息介绍在印度举行的首次 AWS Quick 用户组活动，主题为从首次登录到可用应用。",
+      "background": "用户组活动通常用于分享产品使用经验；所给证据仅说明这是印度首次 AWS Quick 用户组活动。",
+      "importance": "该事件主要是社区活动信息，现有证据未提供产品更新或技术成果，重要性有限。",
+      "score": 2,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_8c78bec8c99d00ad48f1"
+      ]
+    },
+    "2c17518a3aa97949245205563e244abb5fc57dd25f9c6eb7b4d4184eb36a201f": {
+      "event_id": "evt_f9f822713550e83202e2",
+      "title": "如何关闭 Google Docs 中的 AI 弹窗",
+      "summary": "TechCrunch 报道称，其作者正在撰写如何从 Google Docs 屏幕中移除 AI 弹窗的内容。所给摘录未提供具体操作步骤。",
+      "background": "该报道涉及 Google Docs 中 AI 弹窗对写作界面的干扰；证据未说明弹窗的具体功能或关闭方法。",
+      "importance": "该报道反映用户对文档界面中 AI 提示的体验问题，但现有证据不足以评估其影响范围。",
+      "score": 3,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_521d186fde49c4f41721"
+      ]
+    },
+    "34b414f6cb6c10d562a43e2bcb9765072bcf1d890c12d7d80a16fcbd603cd7c6": {
+      "event_id": "evt_90c1c4088c10ea851c0c",
+      "title": "金融时间序列生成：分类、评估、数据集与开放挑战的系统综述",
+      "summary": "一篇预印本综述讨论生成式 AI 推动量化金融从传统点预测转向金融时间序列生成（FTSG），涵盖外推、插补和全规模数据生成等方向。作者还整理了金融数据库与基准套件，并讨论数据集构建中的实践陷阱。",
+      "background": "金融时间序列生成指用生成模型产生或补全金融时间序列数据；综述涉及分类体系、评估方法、数据集和开放挑战。",
+      "importance": "该综述可能为金融时间序列生成研究提供统一框架和数据集参考，但作为预印本，其结论尚需同行评审。",
+      "score": 6,
+      "category": "research",
+      "evidence_ids": [
+        "ev_b6d1195475d3f3754c07",
+        "ev_cb310c6768f4f2cabd6b"
+      ]
+    },
+    "f210be6671d3fb1b135aa819195c501df7d0fbafa621efeb95b0e61ff3eb4f79": {
+      "event_id": "evt_db7a69b5128793c4bce6",
+      "title": "超越热启动：更好的发现何时能转化为更好的自我改进？",
+      "summary": "一篇预印本研究指出，以迄今最佳候选来评估自我改进智能体，会掩盖有限反馈能否部署发现或选择有用父代的问题。",
+      "background": "自我改进智能体通常通过候选生成与反馈迭代提升表现；该研究关注评估方式是否真正反映发现能否被部署和利用。",
+      "importance": "该研究提出对自我改进智能体评估方法的质疑，可能影响相关基准设计，但目前仅为预印本。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_1c95e351935b1225da37"
+      ]
+    },
+    "d85ee84bcc2d6ceced95df14c6868bde42c6a2a431704a5820ba5b8049b61fde": {
+      "event_id": "evt_e9893801c1414329d35a",
+      "title": "LLM 能路由多少智能体？生产级多智能体路由系统中的准确率、延迟与成本",
+      "summary": "一篇预印本指出，随着子智能体、工具或技能数量快速增长，大规模路由成为多智能体系统的关键瓶颈。作者报告，在一个包含 9.7K+ 子智能体的公开基准上，其免训练方法达到与微调模型相当的表现。",
+      "background": "多智能体路由指由 LLM 将任务分配给合适的子智能体、工具或技能；该研究同时关注准确率、延迟和成本。",
+      "importance": "该工作针对多智能体系统的扩展瓶颈提出免训练路由方法，若结果可复现，对生产系统有实用价值；目前为预印本作者报告。",
+      "score": 6,
+      "category": "research",
+      "evidence_ids": [
+        "ev_23eacaaae77e4fc3c604",
+        "ev_3639a3cf07c34339104f"
+      ]
+    },
+    "de5ee41a5e83907c56c2ecb036268b882f30f9610649f294fae86da4bd76b721": {
+      "event_id": "evt_ecf8a08755360f9bde7b",
+      "title": "基于机器学习的氡监测系统",
+      "summary": "一篇预印本讨论基于机器学习的氡监测系统。所给摘录仅指出氡因其放射性而对细胞构成生物威胁。",
+      "background": "氡是一种放射性气体；该研究涉及用机器学习进行氡监测，但现有证据未提供系统设计或结果细节。",
+      "importance": "该主题涉及环境与健康监测，但现有证据不足以判断方法创新或实际效果。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_09d31e4b94f827c6e287"
+      ]
+    },
+    "e651020239d99b12be8197577196ad44e49eb1bfb1d990c900765caf92c94790": {
+      "event_id": "evt_ef307f2099f8ed0fc659",
+      "title": "无固定方法的偏好 elicitation：用先验数据拟合网络推断多准则方法及其参数",
+      "summary": "一篇预印本讨论多准则决策辅助中的偏好 elicitation：通过决策者对少量问题的回答推断方法参数。该工作提出使用先验数据拟合网络来推断多准则方法及其参数，而不预设固定方法。",
+      "background": "偏好 elicitation 旨在从决策者的少量回答中推断其偏好；多准则决策辅助通常需要确定评价方法与参数。",
+      "importance": "该研究尝试放宽对固定偏好 elicitation 方法的依赖，可能对决策支持系统有参考价值，但目前仅为预印本。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_d54b66aa893bf7821c8f"
       ]
     }
   }

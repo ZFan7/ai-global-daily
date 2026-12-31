@@ -1,0 +1,419 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:11:29.314248+00:00",
+  "window_start": "2026-12-30T00:17:00+00:00",
+  "window_end": "2026-12-31T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "f1f198e7dd27853c4045062cce9e996a7ea09ca3099cb2e069436ee49b256f31",
+  "overview": [
+    "evt_a5f101dadabc40ed6206",
+    "evt_3e97e5dd4743d8413c85",
+    "evt_c7168b1d201907ff3df7",
+    "evt_90c1c4088c10ea851c0c",
+    "evt_e9893801c1414329d35a"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_a5f101dadabc40ed6206",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-30T23:30:18Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ce4c531f2405ba4ecfbe",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_9b7391a1b62b49fb8a99"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_ff46b4aa063777f7b083",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9b7391a1b62b49fb8a99"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9b7391a1b62b49fb8a99",
+          "article_id": "art_610b85876180905a75039f15",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "fetched_at": "2026-12-31T00:38:26.210782Z",
+          "published_at": "2026-12-30T23:30:18Z",
+          "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amazon SageMaker Optimized Generative AI inference recommendations runs this loop for you: you bring your model, describe your traffic and choose one goal (maximize throughput, minimize time to first token (TTFT), or lower cost)."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_a5f101dadabc40ed6206",
+        "title": "Amazon SageMaker 生成式 AI 推理优化建议现已在 SageMaker HyperPod 集群上可用",
+        "summary": "Amazon SageMaker 宣布，其生成式 AI 推理优化建议功能现已在 SageMaker HyperPod 集群上可用。据发布方说明，该功能会运行一个循环：用户提供模型、描述流量，并选择一个目标——最大化吞吐量、最小化首 token 时间（TTFT）或降低成本。",
+        "background": "SageMaker HyperPod 是用于大规模模型训练的集群环境；推理优化建议则围绕吞吐量、首 token 延迟和成本等目标，对模型部署配置给出建议。",
+        "importance": "该功能把推理调优建议扩展到 HyperPod 集群，可能帮助用户按明确目标调整部署；具体效果取决于用户流量描述与所选目标。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_9b7391a1b62b49fb8a99"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_90c1c4088c10ea851c0c",
+      "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-30T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5a72de0f97666ec9549d",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_b6d1195475d3f3754c07"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_c611d09b6cdddec7c271",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_cb310c6768f4f2cabd6b"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_b6d1195475d3f3754c07",
+          "article_id": "art_9cd206de68ed8c3a7729c5fa",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.45402",
+          "fetched_at": "2026-12-30T06:11:28.286634Z",
+          "published_at": "2026-12-30T05:00:00Z",
+          "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG) across extrapolation, imputation, and full-scale data…"
+        },
+        {
+          "evidence_id": "ev_cb310c6768f4f2cabd6b",
+          "article_id": "art_9cd206de68ed8c3a7729c5fa",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.45402",
+          "fetched_at": "2026-12-30T06:11:28.286634Z",
+          "published_at": "2026-12-30T05:00:00Z",
+          "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Furthermore, we catalog curated financial databases and benchmark suites while addressing empirical dataset construction pitfalls."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_90c1c4088c10ea851c0c",
+        "title": "金融时间序列生成：分类、评估、数据集与开放挑战的系统综述",
+        "summary": "一篇预印本综述讨论生成式 AI 推动量化金融从传统点预测转向金融时间序列生成（FTSG），涵盖外推、插补和全规模数据生成等方向。作者还整理了金融数据库与基准套件，并讨论数据集构建中的实践陷阱。",
+        "background": "金融时间序列生成指用生成模型产生或补全金融时间序列数据；综述涉及分类体系、评估方法、数据集和开放挑战。",
+        "importance": "该综述可能为金融时间序列生成研究提供统一框架和数据集参考，但作为预印本，其结论尚需同行评审。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_b6d1195475d3f3754c07",
+          "ev_cb310c6768f4f2cabd6b"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_e9893801c1414329d35a",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-30T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_b42a5f5257c330a18a19",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_23eacaaae77e4fc3c604"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_1ed896854c8cc4e9c17e",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_3639a3cf07c34339104f"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_23eacaaae77e4fc3c604",
+          "article_id": "art_c7e56687eb4353a1c3fcd1d3",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.45484",
+          "fetched_at": "2026-12-30T06:11:28.286634Z",
+          "published_at": "2026-12-30T05:00:00Z",
+          "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems."
+        },
+        {
+          "evidence_id": "ev_3639a3cf07c34339104f",
+          "article_id": "art_c7e56687eb4353a1c3fcd1d3",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.45484",
+          "fetched_at": "2026-12-30T06:11:28.286634Z",
+          "published_at": "2026-12-30T05:00:00Z",
+          "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "On a public benchmark (9.7K+ sub-agents), our training-free approach reaches performance comparable to the fine-tuned model."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_e9893801c1414329d35a",
+        "title": "LLM 能路由多少智能体？生产级多智能体路由系统中的准确率、延迟与成本",
+        "summary": "一篇预印本指出，随着子智能体、工具或技能数量快速增长，大规模路由成为多智能体系统的关键瓶颈。作者报告，在一个包含 9.7K+ 子智能体的公开基准上，其免训练方法达到与微调模型相当的表现。",
+        "background": "多智能体路由指由 LLM 将任务分配给合适的子智能体、工具或技能；该研究同时关注准确率、延迟和成本。",
+        "importance": "该工作针对多智能体系统的扩展瓶颈提出免训练路由方法，若结果可复现，对生产系统有实用价值；目前为预印本作者报告。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_23eacaaae77e4fc3c604",
+          "ev_3639a3cf07c34339104f"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_3e97e5dd4743d8413c85",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-30T19:26:23Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_94c7fe3bba2f8a1e25e0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_3ffe3291b363e9d78ea0"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3ffe3291b363e9d78ea0",
+          "article_id": "art_6df6252a1e14e6ce946e17b3",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-31T00:38:26.210782Z",
+          "published_at": "2026-12-30T19:26:23Z",
+          "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we describe what New Math Data, an AWS Premier Tier Services Partner, built for Senpex: a Model Context Protocol (MCP) server on Amazon Bedrock AgentCore."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_3e97e5dd4743d8413c85",
+        "title": "Senpex 如何在 Amazon Bedrock AgentCore 上构建物流 MCP 服务器",
+        "summary": "AWS 发布文章介绍，AWS Premier Tier Services Partner New Math Data 为 Senpex 构建了一个运行在 Amazon Bedrock AgentCore 上的 Model Context Protocol（MCP）服务器。",
+        "background": "MCP 是用于连接模型与外部工具或数据的协议；Amazon Bedrock AgentCore 是 AWS 的智能体运行与托管相关服务。该案例展示了物流场景中的 MCP 服务器实现。",
+        "importance": "该案例为在 AgentCore 上构建 MCP 服务器提供了实践参考，但现有证据未给出性能、规模或效果数据。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_3ffe3291b363e9d78ea0"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_c7168b1d201907ff3df7",
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-30T16:32:47Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a247346c2805a11fd6b1",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_71297aa2b3f8897017ee"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_be3257606e054be743ec",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_d75fa38f6be1c8b5a80d"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_71297aa2b3f8897017ee",
+          "article_id": "art_9fa3ae2fe186655014e55fb6",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+          "fetched_at": "2026-12-30T19:25:06.230084Z",
+          "published_at": "2026-12-30T16:32:47Z",
+          "title": "Dropbox transforms product launch process with AWS Quick",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Dropbox, a file sharing and collaboration company serving over 700 million registered users, used AWS Quick to transform the product launch process for its product teams."
+        },
+        {
+          "evidence_id": "ev_d75fa38f6be1c8b5a80d",
+          "article_id": "art_9fa3ae2fe186655014e55fb6",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+          "fetched_at": "2026-12-30T19:25:06.230084Z",
+          "published_at": "2026-12-30T16:32:47Z",
+          "title": "Dropbox transforms product launch process with AWS Quick",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we show how Dropbox used AWS Quick, an AI companion built for work, to build the Launch Readiness Content Orchestration Platform (LRCOP)."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_c7168b1d201907ff3df7",
+        "title": "Dropbox 借助 AWS Quick 改造产品发布流程",
+        "summary": "AWS 发布文章称，拥有超过 700 million 注册用户的文件共享与协作公司 Dropbox 使用 AWS Quick 改造其产品团队的产品发布流程。文章还称，Dropbox 使用 AWS Quick 构建了 Launch Readiness Content Orchestration Platform（LRCOP）。",
+        "background": "AWS Quick 被描述为面向工作的 AI 助手；LRCOP 是 Dropbox 用于产品发布准备内容编排的平台。",
+        "importance": "该案例展示了 AI 助手在大型产品发布流程中的应用，但效果目前仅为发布方报告，缺少独立验证。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_71297aa2b3f8897017ee",
+          "ev_d75fa38f6be1c8b5a80d"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_db7a69b5128793c4bce6",
+      "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-30T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_48932edffa44a616eab9",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_1c95e351935b1225da37"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_1c95e351935b1225da37",
+          "article_id": "art_073a0adcfe9c180f295071f4",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.45398",
+          "fetched_at": "2026-12-30T06:11:28.286634Z",
+          "published_at": "2026-12-30T05:00:00Z",
+          "title": "Beyond Warm Starts: When Does Better Discovery Translate into Better Self-Improvement?",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Evaluating self-improving agents by best-so-far candidates hides whether finite feedback can deploy discoveries or select useful parents."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_db7a69b5128793c4bce6",
+        "title": "超越热启动：更好的发现何时能转化为更好的自我改进？",
+        "summary": "一篇预印本研究指出，以迄今最佳候选来评估自我改进智能体，会掩盖有限反馈能否部署发现或选择有用父代的问题。",
+        "background": "自我改进智能体通常通过候选生成与反馈迭代提升表现；该研究关注评估方式是否真正反映发现能否被部署和利用。",
+        "importance": "该研究提出对自我改进智能体评估方法的质疑，可能影响相关基准设计，但目前仅为预印本。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_1c95e351935b1225da37"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "AWS 相关事件集中在智能体工具链与推理优化，但多数为发布方公告或案例报告，效果数据有限。",
+      "event_ids": [
+        "evt_a5f101dadabc40ed6206",
+        "evt_3e97e5dd4743d8413c85",
+        "evt_c7168b1d201907ff3df7"
+      ]
+    },
+    {
+      "text": "多篇预印本关注智能体评估与路由扩展问题，相关结论应视为初步研究结果。",
+      "event_ids": [
+        "evt_db7a69b5128793c4bce6",
+        "evt_e9893801c1414329d35a"
+      ]
+    }
+  ],
+  "version": "141129-f1f198e7dd27"
+}
