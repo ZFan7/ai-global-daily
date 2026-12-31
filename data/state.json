@@ -1,7 +1,130 @@
 {
-  "updated_at": "2026-12-30T19:25:06.230084Z",
-  "collected_at": "2026-12-30T19:25:06.230084Z",
+  "updated_at": "2026-12-31T00:38:26.210782Z",
+  "collected_at": "2026-12-31T00:38:26.210782Z",
   "articles": [
+    {
+      "event_id": "evt_a5f101dadabc40ed6206",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-30T23:30:18Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_ce4c531f2405ba4ecfbe",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_9b7391a1b62b49fb8a99"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_ff46b4aa063777f7b083",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_9b7391a1b62b49fb8a99"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_9b7391a1b62b49fb8a99",
+          "article_id": "art_610b85876180905a75039f15",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+          "fetched_at": "2026-12-31T00:38:26.210782Z",
+          "published_at": "2026-12-30T23:30:18Z",
+          "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amazon SageMaker Optimized Generative AI inference recommendations runs this loop for you: you bring your model, describe your traffic and choose one goal (maximize throughput, minimize time to first token (TTFT), or lower cost)."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_40950e79986ebe6365e1",
+      "title": "President Trump Signed 65 Congressional Bills Into Law",
+      "category": "policy",
+      "status": "verified_primary",
+      "published_at": "2026-12-30T22:56:31Z",
+      "event_at": null,
+      "updated_at": "2026-12-30T23:02:01Z",
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_a7289392d545b0d97dd0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_4e65a6f04f6fefebc44e"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_4e65a6f04f6fefebc44e",
+          "article_id": "art_bf423dd92444b187a3de34d9",
+          "source_id": "us-white-house",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-65-congressional-bills-into-law/",
+          "fetched_at": "2026-12-31T00:38:26.210782Z",
+          "published_at": "2026-12-30T22:56:31Z",
+          "title": "President Trump Signed 65 Congressional Bills Into Law",
+          "source_name": "美国白宫简报与声明",
+          "tier": "S",
+          "publisher": "us-white-house",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "2306, the “Adams Memorial-Great American Heroes Act,” which authorizes the placement of a memorial on the National Mall to honor President John Adams and his legacy and extends the authority of the Adams Memorial Commission;"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_3e97e5dd4743d8413c85",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-30T19:26:23Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_94c7fe3bba2f8a1e25e0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_3ffe3291b363e9d78ea0"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_3ffe3291b363e9d78ea0",
+          "article_id": "art_6df6252a1e14e6ce946e17b3",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-31T00:38:26.210782Z",
+          "published_at": "2026-12-30T19:26:23Z",
+          "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we describe what New Math Data, an AWS Premier Tier Services Partner, built for Senpex: a Model Context Protocol (MCP) server on Amazon Bedrock AgentCore."
+        }
+      ]
+    },
     {
       "event_id": "evt_c7168b1d201907ff3df7",
       "title": "Dropbox transforms product launch process with AWS Quick",
@@ -24401,71 +24524,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -24473,15 +24596,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -24489,31 +24612,31 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
-      "status": "unavailable",
-      "detail": "robots.txt HTTP 567",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
+      "status": "degraded",
+      "detail": "article redirected outside the configured path ×1",
       "collected": 0,
-      "last_success_at": "2026-12-29T23:26:40.016722Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -24521,159 +24644,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
-      "collected": 2,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "collected": 4,
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
-      "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "collected": 1,
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×2",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -24681,7 +24804,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -24689,7 +24812,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -24697,27 +24820,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2026-12-30T19:25:06.230084Z",
+      "checked_at": "2026-12-31T00:38:26.210782Z",
       "status": "ok",
       "detail": "",
-      "collected": 4,
-      "last_success_at": "2026-12-30T19:25:06.230084Z"
+      "collected": 1,
+      "last_success_at": "2026-12-31T00:38:26.210782Z"
     }
   ],
   "usage": {
