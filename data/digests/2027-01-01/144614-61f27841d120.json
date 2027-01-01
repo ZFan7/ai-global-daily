@@ -1,0 +1,461 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T06:46:14.417359+00:00",
+  "window_start": "2026-12-31T00:17:00+00:00",
+  "window_end": "2027-01-01T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "61f27841d1207fc058fc350d76d4b5fe11069f17449e36c9fbbf43574eead922",
+  "overview": [
+    "evt_2c260c4c03d610ebfda6",
+    "evt_564fcdb5a7d4faeef4e4",
+    "evt_7eb66373de860093887b",
+    "evt_5e13f7976856f277e923",
+    "evt_4bf52ee18bf574207725"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_2c260c4c03d610ebfda6",
+      "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-31T17:56:15Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e7fc55bb00f8435dcbe4",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_89150f4914c377cc43b9"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_89150f4914c377cc43b9",
+          "article_id": "art_35fbddc0792d98f84682d0f0",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
+          "fetched_at": "2026-12-31T22:07:42.274012Z",
+          "published_at": "2026-12-31T17:56:15Z",
+          "title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Amazon EBS Adaptive Volumes, gp3a and io2a , are SSD-backed volumes that bill storage on the data you store, not on the full provisioned volume size."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_2c260c4c03d610ebfda6",
+        "title": "利用Amazon EBS Adaptive Volumes和AWS Transform降低块存储成本",
+        "summary": "AWS宣布Amazon EBS Adaptive Volumes（gp3a和io2a）为SSD-backed卷，按实际存储的数据计费，而非按完整预置卷大小计费。",
+        "background": "Amazon EBS Adaptive Volumes是AWS宣布的SSD-backed卷类型，其计费方式基于实际存储的数据量，而非预置卷的完整大小。",
+        "importance": "按实际存储数据计费可能降低块存储成本，对使用EBS的开发者有实用价值，但具体节省幅度取决于工作负载。",
+        "score": 6,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_89150f4914c377cc43b9"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_564fcdb5a7d4faeef4e4",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "category": "research",
+      "status": "verified_primary",
+      "published_at": "2026-12-31T16:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_47a34565981acf01eea0",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_289bc0ba6a867aaa620e"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        },
+        {
+          "fact_id": "fact_dbe76a6f9da940343c59",
+          "kind": "author_result",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_dd21d6abdd121be73208"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_289bc0ba6a867aaa620e",
+          "article_id": "art_50dd9c0c8210964bf6e2e70e",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+          "fetched_at": "2026-12-31T16:18:21.523814Z",
+          "published_at": "2026-12-31T16:00:00Z",
+          "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Increasing the amount of electric current that such magnets can carry could further reduce the size and cost of not only of fusion reactors, but also particle accelerators, advanced medical imaging machines, and more."
+        },
+        {
+          "evidence_id": "ev_dd21d6abdd121be73208",
+          "article_id": "art_50dd9c0c8210964bf6e2e70e",
+          "source_id": "mit-news",
+          "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+          "fetched_at": "2026-12-31T16:18:21.523814Z",
+          "published_at": "2026-12-31T16:00:00Z",
+          "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+          "source_name": "MIT News 人工智能",
+          "tier": "S",
+          "publisher": "mit",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Now MIT researchers have developed an artificial intelligence-powered approach that quickly simulates the results of thousands of experiments to improve the current density of superconducting magnets."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_564fcdb5a7d4faeef4e4",
+        "title": "AI驱动方法或可解锁更强大的聚变能源磁体",
+        "summary": "MIT News称，增加此类磁体可承载的电流量，可能进一步缩小聚变反应堆以及粒子加速器、先进医学成像设备等的尺寸并降低成本；MIT研究人员开发了一种AI驱动方法，可快速模拟数千次实验的结果，以改善超导磁体的电流密度。",
+        "background": "超导磁体的电流密度是相关性能指标；该报道称AI驱动方法可快速模拟数千次实验的结果，以改善电流密度。",
+        "importance": "该研究可能对聚变磁体及相关设备有潜在影响，但目前为作者报告的方法进展，尚需独立验证。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_289bc0ba6a867aaa620e",
+          "ev_dd21d6abdd121be73208"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_7eb66373de860093887b",
+      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-31T15:38:20Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_e1ccfd4999971dac22ae",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_43bf0e34b3bdfdd1fea1"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_43bf0e34b3bdfdd1fea1",
+          "article_id": "art_0ddddd12221a06dba1219287",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-31T16:18:21.523814Z",
+          "published_at": "2026-12-31T15:38:20Z",
+          "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Samsung Account, which connects approximately 2.1 billion users worldwide to Samsung devices and services, runs a multiagent AIOps system built on Amazon Bedrock AgentCore ."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_7eb66373de860093887b",
+        "title": "Samsung Account AIOps：实际用例与借助Amazon Bedrock AgentCore扩展自主性",
+        "summary": "AWS文章称，连接全球约2.1 billion用户的Samsung Account运行着基于Amazon Bedrock AgentCore构建的多智能体AIOps系统。",
+        "background": "Amazon Bedrock AgentCore是AWS提供的智能体构建平台；该文章称Samsung Account的多智能体AIOps系统基于该平台构建。",
+        "importance": "该案例涉及大规模用户服务的多智能体运维，对智能体平台的实际应用有参考价值。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_43bf0e34b3bdfdd1fea1"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_5e13f7976856f277e923",
+      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "category": "agents",
+      "status": "verified_primary",
+      "published_at": "2026-12-31T15:38:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_21d016c0badfef8d3ad2",
+          "kind": "announcement",
+          "status": "verified_primary",
+          "evidence_ids": [
+            "ev_5e79b74939dfbadd4656"
+          ],
+          "uncertainty": "核实的是机构发布及其表述，性能与行业影响需要另行验证。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_5e79b74939dfbadd4656",
+          "article_id": "art_b7c3f48830caf4524f5555e1",
+          "source_id": "aws",
+          "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+          "fetched_at": "2026-12-31T16:18:21.523814Z",
+          "published_at": "2026-12-31T15:38:00Z",
+          "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+          "source_name": "AWS Artificial Intelligence Blog",
+          "tier": "S",
+          "publisher": "amazon",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "In this post, we introduce the agentic AIOps system that the Samsung Account SRE team built to address that complexity."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_5e13f7976856f277e923",
+        "title": "Samsung Account AIOps：基于Amazon Bedrock AgentCore的多智能体运维自动化之旅",
+        "summary": "AWS发布文章介绍Samsung Account SRE团队构建的智能体AIOps系统，用于应对其运维复杂性。",
+        "background": "AIOps指将AI用于IT运维；该文章介绍Samsung Account SRE团队构建的智能体AIOps系统。",
+        "importance": "该案例展示多智能体AIOps在大型账户服务运维中的应用，对运维自动化实践有参考价值。",
+        "score": 5,
+        "category": "agents",
+        "evidence_ids": [
+          "ev_5e79b74939dfbadd4656"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_e00a91ea073f5f43f834",
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_797b5ed963e21acdfa86",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_05c7e19f27c057558203"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_81b1fff9ee4ccb224a06",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_1d532ddd92b3a623a7e8"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_05c7e19f27c057558203",
+          "article_id": "art_e1200f4444a1e7d62fa8fe02",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47202",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems."
+        },
+        {
+          "evidence_id": "ev_1d532ddd92b3a623a7e8",
+          "article_id": "art_e1200f4444a1e7d62fa8fe02",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47202",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_e00a91ea073f5f43f834",
+        "title": "基准、技能与工作流：面向材料模拟的智能体AI",
+        "summary": "一篇预印本指出，AI智能体已能自主执行从高级软件工程到前沿数学问题等不同复杂度的任务；作者发现智能体已能高精度估计许多性质，但这些计算的效率仍需改进，才能应用于前沿材料模拟。",
+        "background": "该预印本讨论AI智能体在材料模拟中的基准、技能与工作流，并指出智能体在性质估计精度与计算效率之间的现状。",
+        "importance": "该预印本为智能体在材料模拟中的应用提供初步评估，效率限制意味着实际应用仍需改进。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_05c7e19f27c057558203",
+          "ev_1d532ddd92b3a623a7e8"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_345027c779d8b9e64f3f",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_d64c1869039c536adaee",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_c878321149d7f91d4eba"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_4502c2e41ed415e172e5",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_8ad0b98ad8feb1647a28"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_c878321149d7f91d4eba",
+          "article_id": "art_56754c85d34fe5ae64a65302",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47207",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity."
+        },
+        {
+          "evidence_id": "ev_8ad0b98ad8feb1647a28",
+          "article_id": "art_56754c85d34fe5ae64a65302",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47207",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_345027c779d8b9e64f3f",
+        "title": "可执行指南图改善大语言模型在急性髓系白血病中的决策",
+        "summary": "一篇预印本报告称，研究旨在评估大语言模型如何将临床知识转化为病例评估和管理建议，以及可执行指南支持是否改善这种知识到行动的保真度；作者开发了AMLbench（165个问题的指南基准）和Guideline2Action（将临床发现、决策规则和行动分离的可执行指南工具）。",
+        "background": "AMLbench是作者开发的指南基准，Guideline2Action是作者开发的可执行指南工具，用于分离临床发现、决策规则和行动。",
+        "importance": "该预印本探索可执行指南对LLM临床决策的支持，若后续验证，可能对医疗AI的可靠性评估有参考价值。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_c878321149d7f91d4eba",
+          "ev_8ad0b98ad8feb1647a28"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_4bf52ee18bf574207725",
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2026-12-31T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_c0a38a812f65987e577d",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_ad24cfeb61983310287d"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_895c7b7d130d4f6344cc",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_ad24cfeb61983310287d"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_ad24cfeb61983310287d",
+          "article_id": "art_a687e02050296bf7405d9bfb",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.47240",
+          "fetched_at": "2026-12-31T06:10:16.505044Z",
+          "published_at": "2026-12-31T05:00:00Z",
+          "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_4bf52ee18bf574207725",
+        "title": "Dory2.0 4B：一个自我教学的循环语言模型",
+        "summary": "一篇预印本介绍Dory2.0，这是一个4B参数的循环语言模型，作者报告其准确率随每个token的循环次数增加而提高。",
+        "background": "循环语言模型指在生成每个token时多次循环使用模型；该预印本作者报告Dory2.0的准确率随每个token的循环次数增加而提高。",
+        "importance": "该预印本提出循环语言模型设计，作者报告的准确率提升值得关注，但尚需独立验证。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_ad24cfeb61983310287d"
+        ]
+      }
+    }
+  ],
+  "observation": [
+    {
+      "text": "Samsung Account AIOps的两篇AWS文章分别介绍同一多智能体AIOps系统的实际用例与运维自动化历程，可结合观察其平台应用。",
+      "event_ids": [
+        "evt_7eb66373de860093887b",
+        "evt_5e13f7976856f277e923"
+      ]
+    }
+  ],
+  "version": "144614-61f27841d120"
+}

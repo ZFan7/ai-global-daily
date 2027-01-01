@@ -1,7 +1,269 @@
 {
-  "updated_at": "2026-12-31T22:07:42.274012Z",
-  "collected_at": "2027-01-01T03:09:41.555164Z",
+  "updated_at": "2027-01-01T06:45:01.310793Z",
+  "collected_at": "2027-01-01T06:45:01.310793Z",
   "articles": [
+    {
+      "event_id": "evt_0b6614302dc844582bcf",
+      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5a200729d67d3f02a395",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_f68360c30abeed23a4fe"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_48a4b8aefbd8f3bdd1ad",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_0c18a3008d22696ea14f"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f68360c30abeed23a4fe",
+          "article_id": "art_11a9e54cea8a9af86d5140ea",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49225",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We test whether asking language models to structure their explanations improves the probabilities they report for binary events."
+        },
+        {
+          "evidence_id": "ev_0c18a3008d22696ea14f",
+          "article_id": "art_11a9e54cea8a9af86d5140ea",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49225",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Full-benchmark Brier rankings depend on how the recorded confidence field is interpreted."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_198b3fb9f7c45638822c",
+      "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0c569d26620397ad3361",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_d3578a1c19be4210362f"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d3578a1c19be4210362f",
+          "article_id": "art_e5bda347b91f12c7bd1fca8e",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49210",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, inte…"
+        }
+      ]
+    },
+    {
+      "event_id": "evt_1dacada1ccc76b38c9eb",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4f634239e4dddbf99522",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_18cf9e27b89f4d970ae9"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_ee0845e96ad3a14f532a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_3a4aae79a083751b3cf8"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_18cf9e27b89f4d970ae9",
+          "article_id": "art_485af53fde999bc471254416",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49216",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices."
+        },
+        {
+          "evidence_id": "ev_3a4aae79a083751b3cf8",
+          "article_id": "art_485af53fde999bc471254416",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49216",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_5591c00a2b17f390bea0",
+      "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_30dd87bce0fd0afd3e6f",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_562c3b6f4aea656e7d8e"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_562c3b6f4aea656e7d8e",
+          "article_id": "art_16592bead81caffc35af72a9",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49205",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force."
+        }
+      ]
+    },
+    {
+      "event_id": "evt_99ec9bb1f2504079e7cc",
+      "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_9bed3b01b9a9e5c6bdaf",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_76248493c9b86a2b8f10"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_bc36f390ecf9739e476d",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_693927572ac398671439"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_76248493c9b86a2b8f10",
+          "article_id": "art_e8e39a5479742a992b51bd31",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49170",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodiments."
+        },
+        {
+          "evidence_id": "ev_693927572ac398671439",
+          "article_id": "art_e8e39a5479742a992b51bd31",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49170",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "On LIBERO, Neso-Flash achieves $4.17\\times$ higher action throughput than Neso-27B while generating $79.1\\%$ fewer tokens per action, yielding a $2.18\\times$ wall-clock speedup on successful episodes (excluding simulation overhead)."
+        }
+      ]
+    },
     {
       "event_id": "evt_194e3c35962ed4db720e",
       "title": "AI is coming up with math that even experts find strange",
@@ -25085,71 +25347,71 @@
   "sources": [
     {
       "source_id": "openai",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "anthropic",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "deepmind",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "meta-ai",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×5",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "meta-newsroom",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "microsoft-ai",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "deepseek",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×7",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "xai",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "qwen",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "disabled",
       "detail": "入口返回 200，页面由客户端渲染，响应中缺少可供静态解析的文章链接。阿里云 Model Studio 产品文档作为补充入口。",
       "collected": 0,
@@ -25157,15 +25419,15 @@
     },
     {
       "source_id": "alibaba-cloud",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×3",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "baidu-ernie",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "unavailable",
       "detail": "HTTP 404",
       "collected": 0,
@@ -25173,7 +25435,7 @@
     },
     {
       "source_id": "tencent-hunyuan",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "unavailable",
       "detail": "robots.txt HTTP 567",
       "collected": 0,
@@ -25181,23 +25443,23 @@
     },
     {
       "source_id": "arxiv-ai",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 5,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "hugging-face",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "nvidia-research",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "disabled",
       "detail": "开放入口返回 200，当前静态响应未发现单条研究条目链接，等待验证新入口。",
       "collected": 0,
@@ -25205,159 +25467,159 @@
     },
     {
       "source_id": "google-research",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "microsoft-research",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "mit-news",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "stanford-hai",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×1",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "codex",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "claude-code",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "cursor",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "github-copilot",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "windsurf-devin",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "nvidia",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "amd",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "google-cloud-tpu",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "aws",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 1,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "azure",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "us-white-house",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "us-nist",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "european-commission",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "degraded",
       "detail": "URL outside source allowlist ×2",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "china-cac",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "degraded",
       "detail": "article title does not match the listing ×4",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "oecd-ai",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "reuters",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 401，暂停并保留追踪记录。",
       "collected": 0,
@@ -25365,7 +25627,7 @@
     },
     {
       "source_id": "associated-press",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "disabled",
       "detail": "公共入口自动访问返回 HTTP 403，暂停并保留追踪记录。",
       "collected": 0,
@@ -25373,7 +25635,7 @@
     },
     {
       "source_id": "financial-times",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "disabled",
       "detail": "栏目 RSS 可访问，抽查对应原文返回 HTTP 403。禁止以摘要替代原文核验或绕过访问限制。",
       "collected": 0,
@@ -25381,27 +25643,27 @@
     },
     {
       "source_id": "mit-technology-review",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "ars-technica",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 0,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     },
     {
       "source_id": "techcrunch-ai",
-      "checked_at": "2027-01-01T03:09:41.555164Z",
+      "checked_at": "2027-01-01T06:45:01.310793Z",
       "status": "ok",
       "detail": "",
       "collected": 2,
-      "last_success_at": "2027-01-01T03:09:41.555164Z"
+      "last_success_at": "2027-01-01T06:45:01.310793Z"
     }
   ],
   "usage": {
@@ -25607,6 +25869,13 @@
       "prompt_tokens": 2833,
       "completion_tokens": 2626,
       "total_tokens": 5459
+    },
+    "2027-01-01": {
+      "date": "2027-01-01",
+      "requests": 1,
+      "prompt_tokens": 2611,
+      "completion_tokens": 2344,
+      "total_tokens": 4955
     }
   },
   "analysis_cache": {
@@ -28873,6 +29142,129 @@
       "category": "research",
       "evidence_ids": [
         "ev_d54b66aa893bf7821c8f"
+      ]
+    },
+    "3fffc43781ec06931057b41ce0e2362bc361ad6511dab004aa83e6334fd04d62": {
+      "event_id": "evt_194e3c35962ed4db720e",
+      "title": "报道称AI正提出连专家都觉得陌生的数学",
+      "summary": "据TechCrunch报道，关于AI是否真的在提出新想法，现任职于Google AI研究工具Gemini Notebook的作家Steven Johnson向《泰晤士报》指出，大多数想法是对旧想法的重新组合。",
+      "background": "该报道讨论AI在数学领域提出新想法的说法，并引用Steven Johnson关于多数想法是旧想法重新组合的观点。",
+      "importance": "该报道呈现了对AI数学创新能力的审慎观点，但未提供具体数学成果或验证细节，影响范围有限。",
+      "score": 4,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_e38a324b4e18c3410bcf"
+      ]
+    },
+    "caa4b30c75e6ae74f4272fb3dde10768cf52eaac8ac4268179708453aa6d65f3": {
+      "event_id": "evt_2c260c4c03d610ebfda6",
+      "title": "利用Amazon EBS Adaptive Volumes和AWS Transform降低块存储成本",
+      "summary": "AWS宣布Amazon EBS Adaptive Volumes（gp3a和io2a）为SSD-backed卷，按实际存储的数据计费，而非按完整预置卷大小计费。",
+      "background": "Amazon EBS Adaptive Volumes是AWS宣布的SSD-backed卷类型，其计费方式基于实际存储的数据量，而非预置卷的完整大小。",
+      "importance": "按实际存储数据计费可能降低块存储成本，对使用EBS的开发者有实用价值，但具体节省幅度取决于工作负载。",
+      "score": 6,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_89150f4914c377cc43b9"
+      ]
+    },
+    "83e46f17d23f8e2bdff5f41b2ec9e3ea98a30ff53bdbd3fe48477e6f7f1a6561": {
+      "event_id": "evt_345027c779d8b9e64f3f",
+      "title": "可执行指南图改善大语言模型在急性髓系白血病中的决策",
+      "summary": "一篇预印本报告称，研究旨在评估大语言模型如何将临床知识转化为病例评估和管理建议，以及可执行指南支持是否改善这种知识到行动的保真度；作者开发了AMLbench（165个问题的指南基准）和Guideline2Action（将临床发现、决策规则和行动分离的可执行指南工具）。",
+      "background": "AMLbench是作者开发的指南基准，Guideline2Action是作者开发的可执行指南工具，用于分离临床发现、决策规则和行动。",
+      "importance": "该预印本探索可执行指南对LLM临床决策的支持，若后续验证，可能对医疗AI的可靠性评估有参考价值。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_c878321149d7f91d4eba",
+        "ev_8ad0b98ad8feb1647a28"
+      ]
+    },
+    "c808285360ef1faabc37885194676235f1e2c85cc865398d5f231c6e4a25bd74": {
+      "event_id": "evt_461470946fd4a135c5bb",
+      "title": "Looped-RSI：当整合后的整体大于各部分之和",
+      "summary": "一篇预印本指出，递归自我改进（RSI）日益依赖对自我修改智能体群体进行分支搜索。",
+      "background": "递归自我改进（RSI）指系统对自身进行修改并迭代改进；该预印本提到其日益依赖对自我修改智能体群体进行分支搜索。",
+      "importance": "该预印本涉及递归自我改进与智能体搜索，属于前沿研究方向，但当前证据仅提供背景性描述，实际影响尚不明确。",
+      "score": 4,
+      "category": "research",
+      "evidence_ids": [
+        "ev_824c712887bdaac16d5a"
+      ]
+    },
+    "6622050b0696d1601636f64909c8dcbbd835521bff0d6267dd7ae9bfc7402d84": {
+      "event_id": "evt_4bf52ee18bf574207725",
+      "title": "Dory2.0 4B：一个自我教学的循环语言模型",
+      "summary": "一篇预印本介绍Dory2.0，这是一个4B参数的循环语言模型，作者报告其准确率随每个token的循环次数增加而提高。",
+      "background": "循环语言模型指在生成每个token时多次循环使用模型；该预印本作者报告Dory2.0的准确率随每个token的循环次数增加而提高。",
+      "importance": "该预印本提出循环语言模型设计，作者报告的准确率提升值得关注，但尚需独立验证。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_ad24cfeb61983310287d"
+      ]
+    },
+    "2046551456d42e4fe9c8d805dbe6111f2a84b44af9abe37e3bd25a15a69591c7": {
+      "event_id": "evt_5e13f7976856f277e923",
+      "title": "Samsung Account AIOps：基于Amazon Bedrock AgentCore的多智能体运维自动化之旅",
+      "summary": "AWS发布文章介绍Samsung Account SRE团队构建的智能体AIOps系统，用于应对其运维复杂性。",
+      "background": "AIOps指将AI用于IT运维；该文章介绍Samsung Account SRE团队构建的智能体AIOps系统。",
+      "importance": "该案例展示多智能体AIOps在大型账户服务运维中的应用，对运维自动化实践有参考价值。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_5e79b74939dfbadd4656"
+      ]
+    },
+    "1a30b3d7a9f11cea84a3a18b70a55ce6f9c8f6dcc473498911b8ef3f70166a18": {
+      "event_id": "evt_7eb66373de860093887b",
+      "title": "Samsung Account AIOps：实际用例与借助Amazon Bedrock AgentCore扩展自主性",
+      "summary": "AWS文章称，连接全球约2.1 billion用户的Samsung Account运行着基于Amazon Bedrock AgentCore构建的多智能体AIOps系统。",
+      "background": "Amazon Bedrock AgentCore是AWS提供的智能体构建平台；该文章称Samsung Account的多智能体AIOps系统基于该平台构建。",
+      "importance": "该案例涉及大规模用户服务的多智能体运维，对智能体平台的实际应用有参考价值。",
+      "score": 5,
+      "category": "agents",
+      "evidence_ids": [
+        "ev_43bf0e34b3bdfdd1fea1"
+      ]
+    },
+    "206ee2ea3b05e3be603938ae7a92f617b2b1d9e506a5569894a3eedaebe1a3f5": {
+      "event_id": "evt_c0dcab8265d4b5fd2f76",
+      "title": "AI墓地：未成功项目与初创公司的持续清单",
+      "summary": "据TechCrunch报道，对一些AI初创公司而言，这是艰难的一年。",
+      "background": "该报道以清单形式记录未成功的AI项目和初创公司，并指出部分AI初创公司经历了艰难的一年。",
+      "importance": "该报道反映AI初创公司面临的经营压力，但未提供具体公司或数据，影响范围有限。",
+      "score": 3,
+      "category": "industry",
+      "evidence_ids": [
+        "ev_2b772ec44a4ee85de781"
+      ]
+    },
+    "d20d58cac563c7628f4ff71280be85f8b2aea3694daaa62f12ace5cd3803fdf9": {
+      "event_id": "evt_564fcdb5a7d4faeef4e4",
+      "title": "AI驱动方法或可解锁更强大的聚变能源磁体",
+      "summary": "MIT News称，增加此类磁体可承载的电流量，可能进一步缩小聚变反应堆以及粒子加速器、先进医学成像设备等的尺寸并降低成本；MIT研究人员开发了一种AI驱动方法，可快速模拟数千次实验的结果，以改善超导磁体的电流密度。",
+      "background": "超导磁体的电流密度是相关性能指标；该报道称AI驱动方法可快速模拟数千次实验的结果，以改善电流密度。",
+      "importance": "该研究可能对聚变磁体及相关设备有潜在影响，但目前为作者报告的方法进展，尚需独立验证。",
+      "score": 6,
+      "category": "research",
+      "evidence_ids": [
+        "ev_289bc0ba6a867aaa620e",
+        "ev_dd21d6abdd121be73208"
+      ]
+    },
+    "e12da3e9d43602158a66ba6dac6034ac62b4a9c07ee5c37189df9b693caa65b1": {
+      "event_id": "evt_e00a91ea073f5f43f834",
+      "title": "基准、技能与工作流：面向材料模拟的智能体AI",
+      "summary": "一篇预印本指出，AI智能体已能自主执行从高级软件工程到前沿数学问题等不同复杂度的任务；作者发现智能体已能高精度估计许多性质，但这些计算的效率仍需改进，才能应用于前沿材料模拟。",
+      "background": "该预印本讨论AI智能体在材料模拟中的基准、技能与工作流，并指出智能体在性质估计精度与计算效率之间的现状。",
+      "importance": "该预印本为智能体在材料模拟中的应用提供初步评估，效率限制意味着实际应用仍需改进。",
+      "score": 5,
+      "category": "research",
+      "evidence_ids": [
+        "ev_05c7e19f27c057558203",
+        "ev_1d532ddd92b3a623a7e8"
       ]
     }
   }
