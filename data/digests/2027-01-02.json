@@ -1,0 +1,318 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:00:29.299095+00:00",
+  "window_start": "2027-01-01T00:17:00+00:00",
+  "window_end": "2027-01-02T00:17:00+00:00",
+  "model": "deepseek-flash",
+  "fingerprint": "148fb570804c24f3548c2eaffe211d6092ba1a0e85a03ab5ed09f37282c8cd3e",
+  "overview": [
+    "evt_55d383e1fecee6cc79cf",
+    "evt_198b3fb9f7c45638822c",
+    "evt_1dacada1ccc76b38c9eb",
+    "evt_0b6614302dc844582bcf"
+  ],
+  "articles": [
+    {
+      "event_id": "evt_55d383e1fecee6cc79cf",
+      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "category": "industry",
+      "status": "reported",
+      "published_at": "2027-01-01T12:00:59Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_977893c0e30fcd6f87ce",
+          "kind": "publisher_report",
+          "status": "reported",
+          "evidence_ids": [
+            "ev_87dc043ac3c4226c73c7"
+          ],
+          "uncertainty": "可靠媒体报道，正文所述事实仍需独立核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_87dc043ac3c4226c73c7",
+          "article_id": "art_edf7b9567d1f174029369a49",
+          "source_id": "ars-technica",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "fetched_at": "2027-01-01T19:44:52.019999Z",
+          "published_at": "2027-01-01T12:00:59Z",
+          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "source_name": "Ars Technica AI",
+          "tier": "A",
+          "publisher": "conde-nast",
+          "article_kind": "news",
+          "extraction_status": "full",
+          "excerpt": "Such physical AI systems can take the form of robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks on the roads, and delivery drones hovering over neighborhoods."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_55d383e1fecee6cc79cf",
+        "title": "物理 AI 的重要一年伴随可能放缓的警示信号",
+        "summary": "据 Ars Technica 报道，物理 AI 系统可表现为工厂车间里的机械臂、在拥挤仓库或人行道上行驶的轮式机器人、道路上的自动驾驶出租车和卡车，以及在社区上空悬停的配送无人机。",
+        "background": "物理 AI 指在真实物理环境中运行的智能系统，涵盖机械臂、移动机器人、自动驾驶车辆和配送无人机等形态。",
+        "importance": "报道涉及物理 AI 的多种落地形态，并提示可能放缓的迹象，值得关注行业走向。",
+        "score": 6,
+        "category": "industry",
+        "evidence_ids": [
+          "ev_87dc043ac3c4226c73c7"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_1dacada1ccc76b38c9eb",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_4f634239e4dddbf99522",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_18cf9e27b89f4d970ae9"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_ee0845e96ad3a14f532a",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_3a4aae79a083751b3cf8"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_18cf9e27b89f4d970ae9",
+          "article_id": "art_485af53fde999bc471254416",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49216",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices."
+        },
+        {
+          "evidence_id": "ev_3a4aae79a083751b3cf8",
+          "article_id": "art_485af53fde999bc471254416",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49216",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintaining response fidelity relative to full-head inference."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_1dacada1ccc76b38c9eb",
+        "title": "SLMCoach：面向高效小语言模型推理的上下文自适应 LM-Head 缓存与跨轮复用",
+        "summary": "一篇预印本指出，小语言模型被视为边缘设备上隐私保护、低延迟 AI 的有前景方案。作者报告称，在多轮对话基准上的实证评估中，SLMCoach 将 LM-head 占用减少 99.2%、峰值 GPU 内存减少 51.5%，同时相对全头推理保持响应保真度。",
+        "background": "LM-head 是语言模型输出层的组成部分；该工作通过缓存与跨轮复用来降低小模型推理的资源占用，结果以作者报告呈现。",
+        "importance": "若作者报告成立，对边缘设备上的小模型部署有实用价值，但尚属初步研究。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_18cf9e27b89f4d970ae9",
+          "ev_3a4aae79a083751b3cf8"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_198b3fb9f7c45638822c",
+      "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_0c569d26620397ad3361",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_d3578a1c19be4210362f"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_d3578a1c19be4210362f",
+          "article_id": "art_e5bda347b91f12c7bd1fca8e",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49210",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "Ora: Real-Time, Long-Context Robot Intelligence",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, inte…"
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_198b3fb9f7c45638822c",
+        "title": "Ora：实时、长上下文机器人智能",
+        "summary": "一篇预印本介绍 Ora，一个 9B 参数的 Realtime Omni Action Model（ROMA），被描述为多模态、长上下文机器人基础模型的新范式，以文本、图像和视频为输入，在单一集成流程中自回归生成自然语言推理和离散机器人动作。",
+        "background": "机器人基础模型通常需要把感知输入转化为动作；Ora 的设定是将语言推理与离散动作生成放在同一自回归流程中。",
+        "importance": "提出新的机器人基础模型范式，但为预印本，实际效果尚待验证。",
+        "score": 6,
+        "category": "research",
+        "evidence_ids": [
+          "ev_d3578a1c19be4210362f"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_5591c00a2b17f390bea0",
+      "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_30dd87bce0fd0afd3e6f",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_562c3b6f4aea656e7d8e"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_562c3b6f4aea656e7d8e",
+          "article_id": "art_16592bead81caffc35af72a9",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49205",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_5591c00a2b17f390bea0",
+        "title": "PiVLA：面向力敏感操作的物理交互感知视觉-语言-动作策略",
+        "summary": "一篇预印本指出，视觉-语言-动作（VLA）模型能产生语义和几何上正确的运动，但同样的运动可能因抓取力不同而压坏或掉落物体。",
+        "background": "VLA 模型将视觉、语言与动作结合；该工作关注抓取力等物理交互因素对操作结果的影响。",
+        "importance": "触及机器人操作中力控制这一实际问题，但为预印本，证据有限。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_562c3b6f4aea656e7d8e"
+        ]
+      }
+    },
+    {
+      "event_id": "evt_0b6614302dc844582bcf",
+      "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+      "category": "research",
+      "status": "preliminary",
+      "published_at": "2027-01-01T05:00:00Z",
+      "event_at": null,
+      "updated_at": null,
+      "material_update_at": null,
+      "facts": [
+        {
+          "fact_id": "fact_5a200729d67d3f02a395",
+          "kind": "publisher_report",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_f68360c30abeed23a4fe"
+          ],
+          "uncertainty": "预印本。同行评审和独立复现尚未核实。"
+        },
+        {
+          "fact_id": "fact_48a4b8aefbd8f3bdd1ad",
+          "kind": "author_result",
+          "status": "preliminary",
+          "evidence_ids": [
+            "ev_0c18a3008d22696ea14f"
+          ],
+          "uncertainty": "来源报告的结果，独立测试、复现和可比性尚未核实。"
+        }
+      ],
+      "evidence": [
+        {
+          "evidence_id": "ev_f68360c30abeed23a4fe",
+          "article_id": "art_11a9e54cea8a9af86d5140ea",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49225",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "We test whether asking language models to structure their explanations improves the probabilities they report for binary events."
+        },
+        {
+          "evidence_id": "ev_0c18a3008d22696ea14f",
+          "article_id": "art_11a9e54cea8a9af86d5140ea",
+          "source_id": "arxiv-ai",
+          "url": "https://arxiv.org/abs/2612.49225",
+          "fetched_at": "2027-01-01T06:45:01.310793Z",
+          "published_at": "2027-01-01T05:00:00Z",
+          "title": "Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study",
+          "source_name": "arXiv 人工智能、计算语言学、机器学习和机器人",
+          "tier": "S",
+          "publisher": "arxiv",
+          "article_kind": "preprint",
+          "extraction_status": "full",
+          "excerpt": "Full-benchmark Brier rankings depend on how the recorded confidence field is interpreted."
+        }
+      ],
+      "analysis": {
+        "event_id": "evt_0b6614302dc844582bcf",
+        "title": "结构化推理提示能否改善概率估计？一项 Metaculus 回顾性研究",
+        "summary": "一篇预印本研究测试要求语言模型结构化其解释是否能改善其对二元事件报告的概率。作者报告称，全基准 Brier 排名取决于如何解读记录的置信度字段。",
+        "background": "Brier 分数是评估概率预测准确度的常用指标；该研究为回顾性分析，结果以作者报告呈现，尚属初步。",
+        "importance": "对概率预测与提示设计有参考价值，但结论依赖置信度字段的解读方式，需谨慎看待。",
+        "score": 5,
+        "category": "research",
+        "evidence_ids": [
+          "ev_f68360c30abeed23a4fe",
+          "ev_0c18a3008d22696ea14f"
+        ]
+      }
+    }
+  ],
+  "observation": [],
+  "version": "140029-148fb570804c"
+}
